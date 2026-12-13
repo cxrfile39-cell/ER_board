@@ -19,7 +19,7 @@
 3. 約 1 分鐘後網址生效：`https://<你的帳號>.github.io/<repo 名稱>/`
 4. （建議）**Settings → Secrets and variables → Actions** 新增 `NCBI_API_KEY`（NCBI 帳號免費申請）與 `NCBI_EMAIL`，抓取更穩定。
 
-之後每週一 05:37（台北時間）自動更新並重新發布。GitHub 排程偶爾延遲數十分鐘屬正常。
+之後每週一 00:37（台北時間）自動更新並重新發布。GitHub 排程偶爾延遲數十分鐘屬正常。
 
 > 若第一次自動執行顯示 push 權限錯誤：到 **Settings → Actions → General → Workflow permissions** 改為 **Read and write permissions**，再到 Actions 分頁按 **Re-run**。
 

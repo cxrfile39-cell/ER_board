@@ -2,25 +2,25 @@ name: Weekly update
 
 on:
   schedule:
-    # 每週一 05:37（台北時間）= 週日 21:37 UTC
-    # 刻意避開整點：GitHub 整點排程最擁擠，常延遲甚至被略過
-    - cron: "37 21 * * 0"
-    # 歷史資料補抓未完成時，每 6 小時自動接續（完成後此排程不做任何事）
-    - cron: "11 */6 * * *"
-  # 上傳檔案到 main 時自動檢查：缺資料就自動補抓，不需手動執行
+    # 每週一 00:37（台北時間）= 週日 16:37 UTC
+    # GitHub 排程常延遲數小時，提早排程讓早上前能更新完成；避開整點以減少延遲
+    - cron: "37 16 * * 0"
+  # 推送程式或網頁到 main 時自動重新發布（缺資料時也會自動補抓）
   push:
     branches: [main]
   workflow_dispatch:        # 備用：可在 Actions 分頁手動執行
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: weekly-update
   cancel-in-progress: false
 
 jobs:
-  update:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 340
     steps:
@@ -32,27 +32,21 @@ jobs:
         id: check
         run: |
           RUN=true; ARGS=""
-          if [ "${{ github.event.schedule }}" = "11 */6 * * *" ] && [ -f data/backfill_done.txt ]; then
-            RUN=false   # 補抓已完成，6 小時排程不需動作
-          elif [ ! -f data/backfill_done.txt ]; then
-            # 第一次：自動補抓過去 2 年（104 週），已存在的週次會略過
-            ARGS="--backfill 104"
+          if [ ! -f data/backfill_done.txt ]; then
+            ARGS="--backfill 104"          # 歷史資料未補齊 → 補抓過去 2 年（已存在的週次會略過）
           elif [ "${{ github.event_name }}" = "push" ]; then
             if [ ! -f data/journal_metrics.json ]; then ARGS="--metrics-only"
-            elif [ ! -f data/range/730.json ]; then ARGS="--rebuild-only"
-            else RUN=false; fi
+            else RUN=false; fi             # 一般推送：只重新發布，不抓 PubMed
           fi
           echo "run=$RUN"   >> "$GITHUB_OUTPUT"
           echo "args=$ARGS" >> "$GITHUB_OUTPUT"
           echo "→ run=$RUN args=$ARGS"
 
       - uses: actions/setup-python@v5
-        if: steps.check.outputs.run == 'true'
         with:
           python-version: "3.12"
 
       - name: Git identity
-        if: steps.check.outputs.run == 'true'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -67,7 +61,7 @@ jobs:
         run: python -u scripts/fetch_pubmed.py ${{ steps.check.outputs.args }}
 
       - name: Commit data
-        # 即使中途失敗也保存已抓到的部分，下次自動接續
+        # 只存每週文章、index、期刊指標；30天／1年／2年清單不進 repo（見 .gitignore），避免 repo 越來越大
         if: always() && steps.check.outputs.run == 'true'
         run: |
           git add data
@@ -75,3 +69,22 @@ jobs:
           git commit -m "Data update $(TZ=Asia/Taipei date '+%F %H:%M')"
           git pull --rebase --autostash
           git push
+
+      - name: Build range lists (30d / 1y / 2y)
+        run: python -u scripts/fetch_pubmed.py --rebuild-only
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -4,7 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EM Weekly｜急診醫學每週文獻</title>
-<meta name="description" content="每週一自動更新：急診醫學 12 個次專科最新 Journal Article / Review / Guideline">
+<meta name="description" content="每週一自動更新：急診醫學 12 個次專科最新原著、綜論、統合分析與指引，附期刊 IF，可依次專科與 7 天～2 年區間篩選。">
+<meta name="theme-color" content="#0b1218">
+<link rel="canonical" href="https://cxrfile39-cell.github.io/ER_board/">
+<!-- 社群分享預覽（LINE / Facebook / X） -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EM Weekly">
+<meta property="og:title" content="EM Weekly｜急診醫學每週文獻">
+<meta property="og:description" content="每週一自動更新 · 12 個急診次專科 · 原著／綜論／統合分析／指引 · 附期刊 IF">
+<meta property="og:url" content="https://cxrfile39-cell.github.io/ER_board/">
+<meta property="og:image" content="https://cxrfile39-cell.github.io/ER_board/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EM Weekly 急診醫學每週文獻">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EM Weekly｜急診醫學每週文獻">
+<meta name="twitter:description" content="每週一自動更新 · 12 個急診次專科 · 原著／綜論／統合分析／指引 · 附期刊 IF">
+<meta name="twitter:image" content="https://cxrfile39-cell.github.io/ER_board/og-image.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1218'/%3E%3Cpath d='M2 17h7l2-4 3 11 4-18 3 11h9' fill='none' stroke='%2333ff88' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{
@@ -231,7 +249,7 @@ footer a{color:var(--muted)}
 
     <h3>1. 資料來源與時間範圍</h3>
     <ul>
-      <li>來源：<b>PubMed</b>（NCBI E-utilities），每週一 05:37（台北時間）自動執行。</li>
+      <li>來源：<b>PubMed</b>（NCBI E-utilities），每週一 00:37（台北時間）自動執行（GitHub 排程常延遲數小時），並重抓前一週以補齊週末才收錄的文章。</li>
       <li>收錄範圍：執行日前 7 天（上週一至週日）<b>新收錄進 PubMed</b> 的文章（以 Entrez date 為準，不是出版日期），因此線上搶先版（Epub ahead of print）也會收錄。</li>
       <li>時間範圍：可選 <b>7 天</b>（最新一週）、<b>30 天</b>、<b>1 年</b>、<b>2 年</b>（由每週資料彙整，以收錄週次計算），或指定任一週次。首次啟用時會自動往回補抓 2 年資料。長區間清單不含摘要，點「摘要」時才載入。</li>
       <li>排除：Letter、Editorial、Comment、News、Interview、Biography、Congress、Preprint、勘誤（Erratum／Correction）、撤稿（Retraction）、Expression of concern、作者回覆（Reply）。</li>
@@ -472,6 +490,20 @@ function render(){
   }).join("");
 }
 
+// 區間清單為精簡陣列格式（v2），展開成與每週資料相同的物件
+function unpackRange(d){
+  if (d.v !== 2) return d;
+  const f = Object.fromEntries(d.fields.map((k, i) => [k, i]));
+  d.articles = d.rows.map(r => ({
+    pmid: r[f.pmid], title: r[f.title], journal: r[f.journal], date: r[f.date],
+    type: d.types[r[f.type]],
+    cats: [...r[f.cats]].map(ch => d.cats[ch.charCodeAt(0) - 97]).filter(Boolean),
+    doi: r[f.doi], pmc: r[f.pmc] ? "PMC" + r[f.pmc] : "", au: r[f.au], w: d.weeks[r[f.w]],
+  }));
+  delete d.rows;
+  return d;
+}
+
 function setData(d){
   d.articles.forEach(a => a.type = normType(a));
   state.weekData = d; state.open.clear(); state.limit = {};
@@ -512,7 +544,7 @@ async function loadRange(key){
   try {
     const r = await fetch(`data/range/${key}.json`, {cache:"no-cache"});
     if (!r.ok) throw 0;
-    setData(await r.json());
+    setData(unpackRange(await r.json()));
   } catch(e){ state.weekData = null; $("#list").innerHTML = `<div class="empty">此區間資料準備中，請稍後再試</div>`; return; }
   render();
 }
@@ -538,10 +570,10 @@ function fmtTaipei(d){
 function showUpdateTimes(updated){
   const last = updated ? new Date(updated) : null;
   $("#updated").textContent = last && !isNaN(last) ? fmtTaipei(last) + " 台北時間" : "尚未更新";
-  // 排程：每週一 05:37 台北時間 = 週日 21:37 UTC（需與 weekly.yml 的 cron 一致）
+  // 排程：每週一 00:37 台北時間 = 週日 16:37 UTC（需與 weekly.yml 的 cron 一致）
   const now = new Date();
   const due = new Date(now);                       // 最近一次「已到期」的排程時間
-  due.setUTCHours(21,37,0,0);
+  due.setUTCHours(16,37,0,0);
   due.setUTCDate(due.getUTCDate() - due.getUTCDay());
   if (due > now) due.setUTCDate(due.getUTCDate() - 7);
   const next = new Date(due.getTime() + 7*864e5);

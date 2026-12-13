@@ -490,6 +490,9 @@ def backfill_metrics() -> None:
 
 
 RANGES = {"30": 30, "365": 365, "730": 730}   # 網頁可選的區間（天）
+RANGE_FIELDS = ["pmid", "title", "journal", "date", "type", "cats", "doi", "pmc", "au", "w"]
+TYPE_CODES = ["article", "review", "meta", "guideline"]
+CAT_CODES = {c["id"]: "abcdefghijklmnopqrstuvwxyz"[i] for i, c in enumerate(CATEGORIES)}
 RANGE_DIR = DATA / "range"
 
 
@@ -582,6 +585,7 @@ def rebuild_outputs() -> None:
         for key, days in RANGES.items():
             since = latest_end - dt.timedelta(days=days - 1)
             seen, rows, first = set(), [], None
+            week_idx, week_list = {}, []
             for w in weeks:
                 if dt.date.fromisoformat(w["range"][1]) < since:
                     continue
@@ -591,19 +595,23 @@ def rebuild_outputs() -> None:
                         continue
                     seen.add(a["pmid"])
                     au = a.get("authors") or []
-                    rows.append({
-                        "pmid": a["pmid"], "title": a["title"], "journal": a["journal"],
-                        "date": a["date"], "type": classify(a.get("pub_types", []), a["title"]),
-                        "cats": a["cats"], "doi": a.get("doi", ""), "pmc": a.get("pmc", ""),
-                        "au": au[0] + (" et al." if len(au) > 1 else "") if au else "",
-                        "w": w["week"],
-                        **({"zt": z.get("t", ""), "zs": z.get("s", "")}
-                           if (z := zh_all.get(w["week"], {}).get(a["pmid"])) else {}),
-                    })
-            rows.sort(key=lambda a: (a["date"], a["pmid"]), reverse=True)
+                    # 精簡格式（陣列，不含欄位名稱）以縮小檔案；欄位順序見 RANGE_FIELDS
+                    if w["week"] not in week_idx:
+                        week_idx[w["week"]] = len(week_list); week_list.append(w["week"])
+                    rows.append([
+                        a["pmid"], a["title"], a["journal"], a["date"],
+                        TYPE_CODES.index(classify(a.get("pub_types", []), a["title"])),
+                        "".join(CAT_CODES[c] for c in a["cats"] if c in CAT_CODES),
+                        a.get("doi", ""), (a.get("pmc") or "").removeprefix("PMC"),
+                        au[0] + (" et al." if len(au) > 1 else "") if au else "",
+                        week_idx[w["week"]],
+                    ])
+            rows.sort(key=lambda r: (r[3], r[0]), reverse=True)
             (RANGE_DIR / f"{key}.json").write_text(json.dumps(
-                {"days": days, "range": [first, latest_end.isoformat()], "count": len(rows),
-                 "articles": rows}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+                {"v": 2, "days": days, "range": [first, latest_end.isoformat()], "count": len(rows),
+                 "fields": RANGE_FIELDS, "types": TYPE_CODES,
+                 "cats": [c["id"] for c in CATEGORIES], "weeks": week_list,
+                 "rows": rows}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             index["ranges"][key] = {"range": [first, latest_end.isoformat()], "count": len(rows),
                                     "complete": first is not None and
                                     dt.date.fromisoformat(first) <= since + dt.timedelta(days=6)}
@@ -685,6 +693,12 @@ def main() -> None:
                 f"{args.backfill} weeks backfilled at {dt.datetime.now(TZ).isoformat()}\n", encoding="utf-8")
     else:
         run_week(this_monday, args.start, args.end, args.label)
+        if not (args.start or args.end or args.label):
+            # 重抓上一週：補進執行時（美國時間週日）尚未收錄完的文章
+            try:
+                run_week(this_monday - dt.timedelta(weeks=1))
+            except Exception as e:
+                print(f"  ! re-fetch of previous week failed ({e}); kept existing file", file=sys.stderr)
 
     # 本次新文章的期刊指標 + 舊週次缺的期刊（失敗不影響文章資料）
     try:
