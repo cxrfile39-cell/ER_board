@@ -509,7 +509,9 @@ function render(){
   const sort = $("#sort").value;
   const ifv = a => getIF(a.journal)?.v ?? -1;
   const today = new Date(Date.now() + 8*3600e3).toISOString().slice(0, 10);
-  const dk = a => (a.date || "") > today ? today : (a.date || "");   // 期刊預定出刊日在未來者，排序時視為今天
+  // 期刊預定出刊日在未來者（如 2027-01），排序時改用收錄週的第一天，避免一直排在最前面
+  const weekStart = w => new Date(new Date(w + "T00:00:00Z") - 7*864e5).toISOString().slice(0, 10);
+  const dk = a => (a.date || "") > today ? (a.w ? weekStart(a.w) : "") : (a.date || "");
   rows.sort((x,y) =>
     sort === "journal" ? x.journal.localeCompare(y.journal) || dk(y).localeCompare(dk(x)) :
     sort === "if" ? ifv(y) - ifv(x) || dk(y).localeCompare(dk(x)) :
