@@ -136,6 +136,29 @@ details .abs p{margin:0 0 6px}
 .actions button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:.84rem;cursor:pointer}
 .actions button:hover{border-color:var(--accent)}
 .actions button[hidden]{display:none}
+.hdr-install{position:absolute;top:16px;right:20px;border:1px solid rgba(255,255,255,.35);background:rgba(255,82,82,.18);color:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:.86rem;font-weight:700;cursor:pointer;z-index:2}
+.hdr-install:hover{background:rgba(255,82,82,.32)}
+.hdr-install[hidden]{display:none}
+@media (max-width:760px){.hdr-install{position:static;display:inline-block;margin:8px 0 0 0;padding:6px 12px;font-size:.82rem}}
+.modal{position:fixed;inset:0;background:rgba(5,10,14,.6);display:flex;align-items:flex-end;justify-content:center;z-index:100;padding:12px}
+.modal[hidden]{display:none}
+@media (min-width:600px){.modal{align-items:center}}
+.modal-box{background:var(--card);color:var(--ink);width:100%;max-width:440px;border-radius:16px;padding:18px 20px 16px;border-top:5px solid var(--accent);box-shadow:0 10px 40px rgba(0,0,0,.35);max-height:88vh;overflow:auto}
+.modal-hd{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.modal-hd img{width:52px;height:52px;border-radius:12px}
+.modal-hd h3{margin:0;font-size:1.08rem}
+.modal-hd small{display:block;color:var(--muted);font-weight:400;font-size:.8rem}
+.modal-close{margin-left:auto;border:none;background:var(--chip);color:var(--ink);width:32px;height:32px;border-radius:50%;font-size:1.1rem;cursor:pointer;flex:none}
+.modal .who{font-size:.8rem;color:var(--muted);margin:6px 0 10px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:st}
+.steps li{counter-increment:st;display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.93rem;line-height:1.5}
+.steps li:last-child{border-bottom:none}
+.steps li::before{content:counter(st);flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.85rem;margin-top:1px}
+.steps .k{display:inline-block;border:1px solid var(--line);background:var(--chip);border-radius:6px;padding:0 6px;font-weight:700;white-space:nowrap}
+.modal .tip{font-size:.82rem;color:var(--muted);background:var(--chip);border-radius:8px;padding:8px 10px;margin-top:10px}
+.modal .go{display:block;width:100%;margin-top:12px;padding:11px;border:none;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:700;font-size:.95rem;cursor:pointer}
+.modal .go[hidden],.modal .tip[hidden]{display:none}
+.modal .other{display:block;margin:10px auto 0;border:none;background:none;color:var(--muted);font:inherit;font-size:.8rem;text-decoration:underline;cursor:pointer}
 .install-help{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:10px 14px;font-size:.86rem;margin:-4px 0 12px;color:var(--ink)}
 .install-help[hidden]{display:none}
 .install-help p{margin:4px 0}
@@ -204,6 +227,7 @@ footer a{color:var(--muted)}
     <p id="sub">🚑 每週一自動更新 · 來源：PubMed</p>
     <p class="updated">🕒 上次更新：<b id="updated">—</b><span class="sep">　｜　</span><span class="nx">⏭ 下次更新：<span id="next">—</span></span></p>
     <span class="views" id="views" hidden>👁 瀏覽人次 <b id="viewCount">…</b></span>
+    <button class="hdr-install" id="hdrInstall" title="把網站加到手機主畫面，像 App 一樣開啟">📱 加到主畫面</button>
     <p class="credit">製作者：JH CHIU MD · Claude 5.5</p>
   </div>
   <svg class="ecg" id="ecg" viewBox="0 0 1200 56" preserveAspectRatio="none" aria-hidden="true"></svg>
@@ -280,13 +304,24 @@ footer a{color:var(--muted)}
       <button id="btnRis" title="匯出目前篩選結果，可匯入 EndNote／Zotero">📥 匯出 RIS</button>
       <button id="btnInstall">📱 加到主畫面</button>
     </div>
-    <div class="install-help" id="installHelp" hidden>
-      <p><b>📱 加到手機主畫面</b></p>
-      <p><b>iPhone（Safari）：</b>點下方「分享」按鈕 ⬆️ →「加入主畫面」</p>
-      <p><b>Android（Chrome）：</b>點右上角 ⋮ →「加到主畫面」或「安裝應用程式」</p>
-    </div>
+
     <div id="list"></div>
   </main>
+</div>
+<div class="toast" id="toast"></div>
+<div class="modal" id="installModal" hidden role="dialog" aria-modal="true" aria-labelledby="imTitle">
+  <div class="modal-box">
+    <div class="modal-hd">
+      <img src="icon-192.png" alt="">
+      <h3 id="imTitle">加到主畫面<small>像 App 一樣，一點就開啟 EM Weekly</small></h3>
+      <button class="modal-close" id="imClose" aria-label="關閉">✕</button>
+    </div>
+    <div class="who" id="imWho"></div>
+    <ol class="steps" id="imSteps"></ol>
+    <div class="tip" id="imTip" hidden></div>
+    <button class="go" id="imGo" hidden>立即安裝</button>
+    <button class="other" id="imOther">不是這個裝置？看其他裝置的步驟</button>
+  </div>
 </div>
 
 <section class="method" id="method">
@@ -826,13 +861,82 @@ $("#ifTh").addEventListener("change", () => render());
 $("#hlOnly").addEventListener("change", () => render());
 $("#btnShare").addEventListener("click", shareLink);
 $("#btnRis").addEventListener("click", exportRIS);
-// 📱 加到主畫面：Android Chrome 可直接安裝，其他裝置顯示步驟
+// 📱 加到主畫面：依裝置與瀏覽器顯示對應步驟；Android Chrome 可直接安裝
 let installEvt = null;
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; });
-if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) $("#btnInstall").hidden = true;
-$("#btnInstall").addEventListener("click", async () => {
-  if (installEvt){ installEvt.prompt(); await installEvt.userChoice; installEvt = null; return; }
-  $("#installHelp").hidden = !$("#installHelp").hidden;
+addEventListener("appinstalled", () => { closeInstall(); toast("✅ 已加到主畫面"); });
+const UA = navigator.userAgent;
+const ENV = {
+  standalone: matchMedia("(display-mode: standalone)").matches || navigator.standalone === true,
+  ios: /iPhone|iPad|iPod/.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1),
+  android: /Android/.test(UA),
+  inapp: /Line\/|FBAN|FBAV|Instagram|MicroMessenger|; wv\)/i.test(UA),
+  iosChrome: /CriOS/.test(UA), iosFirefox: /FxiOS/.test(UA),
+  samsung: /SamsungBrowser/.test(UA), edge: /Edg\//.test(UA),
+};
+const K = t => `<span class="k">${t}</span>`;
+const GUIDES = {
+  inapp: {who:"你正在 LINE／Facebook 等 App 內建的瀏覽器中，需要先換到手機的瀏覽器",
+    steps:[`點右上角或右下角的 ${K("⋯")} 或 ${K("⋮")}`,
+           `選 ${K("用預設瀏覽器開啟")}（iPhone 會用 Safari，Android 會用 Chrome）`,
+           `在新開的瀏覽器裡，再按一次 ${K("📱 加到主畫面")}`],
+    tip:"App 內建瀏覽器無法加到主畫面，換到 Safari／Chrome 才可以。"},
+  ios: {who:"偵測到：iPhone／iPad · Safari",
+    steps:[`點畫面下方中間的 ${K("分享 ⬆️")}（iPad 在右上角）`,
+           `往下滑，點 ${K("加入主畫面")}`,
+           `右上角點 ${K("新增")}，主畫面就會出現 EM Weekly 圖示`],
+    tip:"找不到「加入主畫面」？在分享選單最下方點「編輯動作」把它加進來。"},
+  iosOther: {who:"偵測到：iPhone／iPad · Chrome 或其他瀏覽器",
+    steps:[`點網址列右側的 ${K("分享 ⬆️")}`,
+           `選 ${K("加入主畫面")}`,
+           `點 ${K("新增")}`],
+    tip:"如果選單裡沒有「加入主畫面」，請改用 Safari 打開本網站。"},
+  android: {who:"偵測到：Android · Chrome",
+    steps:[`點右上角 ${K("⋮")}`,
+           `選 ${K("加到主畫面")} 或 ${K("安裝應用程式")}`,
+           `點 ${K("安裝")}／${K("新增")}，主畫面就會出現 EM Weekly 圖示`]},
+  samsung: {who:"偵測到：Android · Samsung 網際網路",
+    steps:[`點右下角 ${K("☰")}`, `選 ${K("新增頁面至")} → ${K("主畫面")}`, `點 ${K("新增")}`]},
+  desktop: {who:"偵測到：電腦瀏覽器",
+    steps:[`Chrome／Edge：點網址列右側的 ${K("安裝 ⊕")} 圖示（或選單 ⋮ → ${K("投放、儲存及分享")} → ${K("安裝網頁為應用程式")}）`,
+           `點 ${K("安裝")}，之後可從桌面或開始選單開啟`,
+           `Mac Safari：選單列 ${K("檔案")} → ${K("加入 Dock")}`],
+    tip:"手機上使用更方便：用手機打開本網站，再按「📱 加到主畫面」。"},
+};
+function pickGuide(){
+  if (ENV.inapp) return "inapp";
+  if (ENV.ios) return (ENV.iosChrome || ENV.iosFirefox) ? "iosOther" : "ios";
+  if (ENV.android) return ENV.samsung ? "samsung" : "android";
+  return "desktop";
+}
+let guideOrder = ["ios","android","iosOther","samsung","inapp","desktop"], guideIdx = 0, guideKey = "";
+function showGuide(key){
+  guideKey = key;
+  const g = GUIDES[key];
+  $("#imWho").textContent = g.who;
+  $("#imSteps").innerHTML = g.steps.map(x => `<li><span>${x}</span></li>`).join("");
+  $("#imTip").hidden = !g.tip; $("#imTip").textContent = g.tip || "";
+  $("#imGo").hidden = !(installEvt && (key === "android" || key === "desktop" || key === "samsung"));
+}
+function openInstall(){
+  showGuide(pickGuide());
+  $("#installModal").hidden = false;
+}
+function closeInstall(){ $("#installModal").hidden = true; }
+if (ENV.standalone){ $("#btnInstall").hidden = true; $("#hdrInstall").hidden = true; }
+$("#btnInstall").addEventListener("click", openInstall);
+$("#hdrInstall").addEventListener("click", openInstall);
+$("#imClose").addEventListener("click", closeInstall);
+$("#installModal").addEventListener("click", e => { if (e.target.id === "installModal") closeInstall(); });
+addEventListener("keydown", e => { if (e.key === "Escape") closeInstall(); });
+$("#imGo").addEventListener("click", async () => {
+  if (!installEvt) return;
+  installEvt.prompt(); const r = await installEvt.userChoice; installEvt = null;
+  if (r.outcome === "accepted") closeInstall();
+});
+$("#imOther").addEventListener("click", () => {
+  guideIdx = (guideOrder.indexOf(guideKey) + 1) % guideOrder.length;
+  showGuide(guideOrder[guideIdx]);
 });
 let qTimer; $("#q").addEventListener("input", () => { clearTimeout(qTimer); qTimer = setTimeout(render, 200); });
 $("#list").addEventListener("click", e => {
@@ -885,6 +989,6 @@ init();
     }).catch(() => {});
 })();
 </script>
-<div class="toast" id="toast"></div>
+
 </body>
 </html>
