@@ -23,6 +23,11 @@
 <meta name="twitter:description" content="每週一自動更新 · 12 個急診次專科 · 原著／綜論／統合分析／指引 · 附期刊 IF">
 <meta name="twitter:image" content="https://cxrfile39-cell.github.io/ER_board/og-image.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="EM Weekly">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1218'/%3E%3Cpath d='M2 17h7l2-4 3 11 4-18 3 11h9' fill='none' stroke='%2333ff88' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{
@@ -119,6 +124,26 @@ details .abs p{margin:0 0 6px}
 .empty{text-align:center;color:var(--muted);padding:40px 10px}
 .more{display:block;margin:10px auto;padding:10px 20px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;cursor:pointer}
 .more[hidden]{display:none}
+.card{position:relative}
+.card h3{padding-right:34px}
+.star{position:absolute;top:10px;right:10px;width:34px;height:34px;border:none;background:transparent;font-size:1.35rem;line-height:1;cursor:pointer;color:var(--muted);border-radius:50%}
+.star:hover{background:var(--chip)}
+.star.on{color:#f9a825}
+.flag{display:inline-block;margin-left:6px;font-size:.72rem;font-weight:700;padding:2px 7px;border-radius:4px;vertical-align:1px}
+.flag.hot{background:#ffebee;color:#c62828}.flag.new{background:#e8f5e9;color:#2e7d32}
+@media (prefers-color-scheme:dark){.flag.hot{background:#3a1c1c;color:#ff8a80}.flag.new{background:#1b3320;color:#81c784}}
+.actions{display:flex;flex-wrap:wrap;gap:6px;margin:-2px 0 12px}
+.actions button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:.84rem;cursor:pointer}
+.actions button:hover{border-color:var(--accent)}
+.actions button[hidden]{display:none}
+.install-help{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:10px 14px;font-size:.86rem;margin:-4px 0 12px;color:var(--ink)}
+.install-help[hidden]{display:none}
+.install-help p{margin:4px 0}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#0b1218;color:#cfffe3;border:1px solid rgba(51,255,136,.4);padding:10px 16px;border-radius:8px;font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.hl-opt{display:flex;align-items:center;gap:8px;font-size:.88rem;margin-top:8px;cursor:pointer}
+.hl-opt input{accent-color:var(--accent)}
+.fav-n{font-size:.7rem;opacity:.8;margin-left:1px}
 .sec{margin-bottom:18px}
 .sec-hd{width:100%;display:flex;align-items:center;gap:10px;padding:10px 14px;border:none;border-radius:10px;background:var(--mon-bg);color:#fff;cursor:pointer;font:inherit;text-align:left;border-left:6px solid var(--c)}
 .sec-hd:hover{filter:brightness(1.15)}
@@ -134,7 +159,7 @@ details .abs p{margin:0 0 6px}
 .sec-more{display:block;width:100%;padding:10px;border:1px dashed var(--c);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer;font:inherit;font-size:.9rem}
 .sec-more:hover{background:var(--chip)}
 .sec-actions{display:flex;gap:8px}.sec-actions .sec-more{flex:1}
-.ranges{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-bottom:10px}
+.ranges{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-bottom:10px}
 .ranges button{padding:8px 0;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:6px;cursor:pointer;font:inherit;font-size:.88rem;font-weight:600}
 .ranges button.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .ranges button:disabled{opacity:.4;cursor:not-allowed}
@@ -197,10 +222,21 @@ footer a{color:var(--muted)}
         <button data-range="30">30天</button>
         <button data-range="365">1年</button>
         <button data-range="730">2年</button>
+        <button data-range="fav" title="我的收藏">⭐<span class="fav-n" id="favN"></span></button>
       </div>
       <div class="sublabel">或選擇特定週次</div>
       <select id="week"><option value="">—</option></select>
       <p class="range-note" id="rangeNote"></p>
+    </div>
+
+    <div class="panel">
+      <h2>標示</h2>
+      <label class="hl-opt">🔥 高 IF 門檻
+        <select id="ifTh" style="width:auto;margin-left:auto">
+          <option value="0">不標示</option><option value="5">IF ≥ 5</option>
+          <option value="10" selected>IF ≥ 10</option><option value="20">IF ≥ 20</option>
+        </select></label>
+      <label class="hl-opt"><input type="checkbox" id="hlOnly"> 只看 🔥 高 IF／🆕 新指引</label>
     </div>
 
     <div class="panel">
@@ -239,6 +275,16 @@ footer a{color:var(--muted)}
       <div class="vital guideline"><div class="lbl">GUIDELINE 指引</div><div class="val" id="v-guideline">--</div></div>
     </div>
     <div class="status" id="status">載入中…</div>
+    <div class="actions">
+      <button id="btnShare" title="網址會記住目前的篩選，傳給別人點開就是同樣的畫面">🔗 分享此篩選</button>
+      <button id="btnRis" title="匯出目前篩選結果，可匯入 EndNote／Zotero">📥 匯出 RIS</button>
+      <button id="btnInstall">📱 加到主畫面</button>
+    </div>
+    <div class="install-help" id="installHelp" hidden>
+      <p><b>📱 加到手機主畫面</b></p>
+      <p><b>iPhone（Safari）：</b>點下方「分享」按鈕 ⬆️ →「加入主畫面」</p>
+      <p><b>Android（Chrome）：</b>點右上角 ⋮ →「加到主畫面」或「安裝應用程式」</p>
+    </div>
     <div id="list"></div>
   </main>
 </div>
@@ -338,6 +384,12 @@ const STORE = "emweekly-filters-v2";
 const $ = s => document.querySelector(s);
 const state = {cats:[], weekData:null, open:new Set(), limit:{}, ifmap:{}, index:null, mode:"7", weekCache:{}};
 const STEP = 100;   // 展開後每次顯示篇數
+const FAV_KEY = "emweekly-favs-v1";
+let favs = {};
+try { favs = JSON.parse(localStorage.getItem(FAV_KEY) || "{}"); } catch(e) {}
+function saveFavs(){ try { localStorage.setItem(FAV_KEY, JSON.stringify(favs)); } catch(e) {} updateFavN(); }
+function updateFavN(){ const n = Object.keys(favs).length; $("#favN").textContent = n ? n : ""; }
+function toast(msg){ const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove("show"), 2200); }
 let saved = {};
 try { saved = JSON.parse(localStorage.getItem(STORE) || "{}"); } catch(e) {}
 
@@ -361,7 +413,8 @@ function checked(group){
 
 function persist(){
   try {
-    localStorage.setItem(STORE, JSON.stringify({type:checked("type"), cat:checked("cat"), sort:$("#sort").value}));
+    localStorage.setItem(STORE, JSON.stringify({type:checked("type"), cat:checked("cat"), sort:$("#sort").value,
+      ifTh:$("#ifTh").value, hlOnly:$("#hlOnly").checked}));
   } catch(e) {}
 }
 
@@ -406,6 +459,11 @@ async function getWeek(w){
 
 const showZh = () => false;   // 中文敘述功能已停用
 
+// 🔥 高 IF／🆕 新指引（最新一週的指引）
+const isHot = a => { const th = +$("#ifTh").value; const m = getIF(a.journal); return th > 0 && m && m.v >= th; };
+const isNewGuide = a => a.type === "guideline" && a.w && a.w === state.index?.weeks?.[0]?.week;
+const flagsHTML = a => (isNewGuide(a) ? `<span class="flag new">🆕 新指引</span>` : "") + (isHot(a) ? `<span class="flag hot">🔥 高 IF</span>` : "");
+
 function cardHTML(a, terms, catName){
   const t = TYPES.find(t => t.id === a.type);
   const authors = a.authors || (a.au ? [a.au] : []);
@@ -413,8 +471,10 @@ function cardHTML(a, terms, catName){
   const abs = a.abstract
     ? (a.abstract.length ? `<details><summary>摘要</summary><div class="abs">${absHTML(a.abstract, terms)}</div></details>` : "")
     : (a.w ? `<details class="lazy" data-pmid="${esc(a.pmid)}" data-week="${esc(a.w)}"><summary>摘要</summary><div class="abs">載入中…</div></details>` : "");
+  const fav = !!favs[a.pmid];
   return `<article class="card ${a.type}">
-    <span class="badge ${a.type}">${t.short}</span>
+    <button class="star${fav ? " on" : ""}" data-star="${esc(a.pmid)}" title="${fav ? "取消收藏" : "收藏"}" aria-label="收藏">${fav ? "★" : "☆"}</button>
+    <span class="badge ${a.type}">${t.short}</span>${flagsHTML(a)}
     <h3><a href="https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/" target="_blank" rel="noopener">${highlight(a.title, terms)}</a></h3>
     ${showZh() && a.zt ? `<div class="zh-t">${highlight(a.zt, terms)}</div>` : ""}
     <div class="meta"><b>${esc(a.journal)}</b>${ifHTML(a.journal)} · ${esc(a.date)}${au ? " · " + esc(au) : ""}</div>
@@ -438,6 +498,7 @@ function render(){
   const catName = Object.fromEntries(state.cats.map(c => [c.id, c.name]));
 
   let rows = arts.filter(a => types.has(a.type) && a.cats.some(c => cats.has(c)));
+  if ($("#hlOnly").checked) rows = rows.filter(a => isHot(a) || isNewGuide(a));
   if (terms.length){
     rows = rows.filter(a => {
       const hay = [a.title, a.zt || "", a.zs || "", a.journal, a.journal_full, a.authors.join(" "),
@@ -447,19 +508,25 @@ function render(){
   }
   const sort = $("#sort").value;
   const ifv = a => getIF(a.journal)?.v ?? -1;
+  const today = new Date(Date.now() + 8*3600e3).toISOString().slice(0, 10);
+  const dk = a => (a.date || "") > today ? today : (a.date || "");   // 期刊預定出刊日在未來者，排序時視為今天
   rows.sort((x,y) =>
-    sort === "journal" ? x.journal.localeCompare(y.journal) || y.date.localeCompare(x.date) :
-    sort === "if" ? ifv(y) - ifv(x) || y.date.localeCompare(x.date) :
-    y.date.localeCompare(x.date));
+    sort === "journal" ? x.journal.localeCompare(y.journal) || dk(y).localeCompare(dk(x)) :
+    sort === "if" ? ifv(y) - ifv(x) || dk(y).localeCompare(dk(x)) :
+    dk(y).localeCompare(dk(x)));
 
+  state.rows = rows; updateHash();
+  $("#btnRis").textContent = `📥 匯出 RIS（${rows.length} 篇）`;
   const groups = Object.fromEntries(TYPES.map(t => [t.id, []]));
   rows.forEach(a => groups[a.type].push(a));
   $("#vTotal").textContent = rows.length;
   TYPES.forEach(t => $("#v-" + t.id).textContent = types.has(t.id) ? groups[t.id].length : "–");
 
   const w = state.weekData;
-  const label = {"7":"近 7 天","30":"近 30 天","365":"近 1 年","730":"近 2 年","week":"指定週次"}[state.mode];
-  status.textContent = w ? `${label}：${w.range[0]} ～ ${w.range[1]} 收錄 · 顯示 ${rows.length} / ${arts.length} 篇` : "";
+  const label = {"7":"近 7 天","30":"近 30 天","365":"近 1 年","730":"近 2 年","week":"指定週次","fav":"⭐ 我的收藏"}[state.mode];
+  status.textContent = !w ? "" : state.mode === "fav"
+    ? `${label}：共 ${arts.length} 篇（存在這台裝置的瀏覽器）· 顯示 ${rows.length} 篇`
+    : `${label}：${w.range[0]} ～ ${w.range[1]} 收錄 · 顯示 ${rows.length} / ${arts.length} 篇`;
 
   if (!cats.size || !types.size){
     list.innerHTML = `<div class="empty">${!cats.size ? "請至少選擇一個次專科" : "請至少選擇一種文章類型"}</div>`;
@@ -485,7 +552,7 @@ function render(){
         ${n > PREVIEW ? `<span class="sec-arrow">▾</span>` : ""}
       </button>
       <div class="sec-body">${shown.map(a => cardHTML(a, terms, catName)).join("")}</div>
-      ${n ? more : `<div class="sec-empty">此區間無符合條件的文章</div>`}
+      ${n ? more : `<div class="sec-empty">${state.mode === "fav" ? "沒有符合條件的收藏" : "此區間無符合條件的文章"}</div>`}
     </section>`;
   }).join("");
 }
@@ -505,7 +572,8 @@ function unpackRange(d){
 }
 
 function setData(d){
-  d.articles.forEach(a => a.type = normType(a));
+  d.articles.forEach(a => { a.type = normType(a); if (!a.w && d.week) a.w = d.week; });
+  state.byPmid = Object.fromEntries(d.articles.map(a => [a.pmid, a]));
   state.weekData = d; state.open.clear(); state.limit = {};
 }
 
@@ -526,7 +594,21 @@ async function loadWeek(week){
   render();
 }
 
+function loadFav(){
+  state.mode = "fav"; syncControls();
+  const arts = Object.values(favs).map(a => ({...a}));
+  const dates = arts.map(a => a.date).sort();
+  setData({articles: arts, range: [dates[0] || "—", dates.at(-1) || "—"]});
+  if (!arts.length){
+    render();
+    $("#list").innerHTML = `<div class="empty">⭐ 還沒有收藏<br><br>在文章右上角點 ☆ 即可收藏，收藏會存在這台裝置的瀏覽器，下次打開還在。</div>`;
+    return;
+  }
+  render();
+}
+
 async function loadRange(key){
+  if (key === "fav") return loadFav();
   const idx = state.index;
   if (key !== "7" && !idx.ranges?.[key]){
     state.mode = key; syncControls(); state.weekData = null;
@@ -557,7 +639,80 @@ function syncControls(week){
     ? `⏳ 歷史資料補抓中，目前涵蓋 ${info.range[0]} 起` : "";
   $("#q").placeholder = ["30","365","730"].includes(state.mode)
     ? "搜尋標題、期刊、作者…（長區間不含摘要）" : "搜尋標題、摘要、期刊、作者…";
-  history.replaceState(null, "", "#" + (state.mode === "week" ? week : state.mode));
+  state.week = state.mode === "week" ? week : null;
+}
+
+// ---------- 分享：網址記住篩選 ----------
+function updateHash(){
+  const p = new URLSearchParams();
+  if (state.mode === "week") p.set("w", state.week); else p.set("r", state.mode);
+  const t = checked("type"), c = checked("cat");
+  if (t.length !== TYPES.length) p.set("t", t.join(","));
+  if (c.length !== state.cats.length) p.set("c", c.join(","));
+  const q = $("#q").value.trim(); if (q) p.set("q", q);
+  if ($("#sort").value !== "date") p.set("s", $("#sort").value);
+  if ($("#ifTh").value !== "10") p.set("th", $("#ifTh").value);
+  if ($("#hlOnly").checked) p.set("hl", "1");
+  history.replaceState(null, "", "#" + p.toString().replace(/%2C/g, ","));
+}
+function applyHash(){
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (!h) return {};
+  if (!h.includes("=")) return /^\d{4}-\d{2}-\d{2}$/.test(h) ? {w:h} : {r:h};   // 舊格式 #30、#2026-11-16
+  const p = new URLSearchParams(h);
+  const setGroup = (g, v) => { if (v == null) return; const on = new Set(v.split(",").filter(Boolean));
+    document.querySelectorAll(`input[data-group="${g}"]`).forEach(i => i.checked = on.has(i.value)); };
+  setGroup("type", p.get("t")); setGroup("cat", p.get("c"));
+  if (p.has("q")) $("#q").value = p.get("q");
+  if (p.has("s")) $("#sort").value = p.get("s");
+  if (p.has("th")) $("#ifTh").value = p.get("th");
+  if (p.has("hl")) $("#hlOnly").checked = p.get("hl") === "1";
+  return {r: p.get("r"), w: p.get("w")};
+}
+async function shareLink(){
+  updateHash();
+  const url = location.href, title = "EM Weekly｜急診醫學每週文獻";
+  if (navigator.share && matchMedia("(pointer:coarse)").matches){
+    try { await navigator.share({title, url}); return; } catch(e){ if (e.name === "AbortError") return; }
+  }
+  try { await navigator.clipboard.writeText(url); toast("🔗 已複製連結，貼給別人就能看到同樣的篩選"); }
+  catch(e){ prompt("複製這個連結：", url); }
+}
+
+// ---------- 匯出 RIS（EndNote／Zotero） ----------
+async function exportRIS(){
+  const rows = state.rows || [];
+  if (!rows.length){ toast("目前沒有可匯出的文章"); return; }
+  // 長區間清單只有第一作者、沒有摘要；週數不多時補抓完整資料
+  const weeks = [...new Set(rows.filter(a => !a.authors && a.w).map(a => a.w))];
+  const full = {};
+  if (weeks.length && weeks.length <= 12){
+    toast("準備匯出資料中…");
+    for (const w of weeks){ try { (await getWeek(w)).articles.forEach(a => full[a.pmid] = a); } catch(e) {} }
+  }
+  const catName = Object.fromEntries(state.cats.map(c => [c.id, c.name]));
+  const L = (k, v) => v ? `${k}  - ${String(v).replace(/\s+/g, " ").trim()}\r\n` : "";
+  const out = rows.map(r => {
+    const a = {...r, ...(full[r.pmid] || {})};
+    const authors = a.authors || (a.au ? [a.au.replace(/ et al\.$/, "")] : []);
+    const [y, m, d] = (a.date || "").split("-");
+    const m2 = getIF(a.journal);
+    return "TY  - JOUR\r\n" + L("TI", a.title) + authors.map(x => L("AU", x)).join("") +
+      L("JO", a.journal) + L("T2", a.journal_full || a.journal) + L("PY", y) +
+      L("DA", [y, m, d].filter(Boolean).join("/")) + L("DO", a.doi) +
+      L("UR", `https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`) + L("AN", `PMID:${a.pmid}`) +
+      L("AB", (a.abstract || []).map(p => (p.label ? p.label + ": " : "") + p.text).join(" ")) +
+      L("KW", TYPES.find(t => t.id === a.type)?.name) + a.cats.map(c => L("KW", catName[c])).join("") +
+      L("N1", m2 ? `${m2.official ? "JIF" : "IF≈"} ${m2.v.toFixed(1)}（EM Weekly）` : "") + "ER  - \r\n";
+  }).join("\r\n");
+  const stamp = new Date(Date.now() + 8*3600e3).toISOString().slice(0,10).replace(/-/g, "");
+  const blob = new Blob([out], {type: "application/x-research-info-systems;charset=utf-8"});
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob); link.download = `EM-Weekly-${stamp}-${rows.length}.ris`;
+  document.body.appendChild(link); link.click(); link.remove();
+  setTimeout(() => URL.revokeObjectURL(link.href), 4000);
+  const partial = weeks.length > 12;
+  toast(`📥 已匯出 ${rows.length} 篇（RIS）${partial ? "；範圍較大，未含摘要與完整作者" : ""}`);
 }
 
 // 以台北時間 (UTC+8) 顯示
@@ -621,6 +776,9 @@ async function init(){
   buildOptions($("#types"), TYPES, "type");
   buildOptions($("#cats"), state.cats, "cat");
   if (saved.sort) $("#sort").value = saved.sort;
+  if (saved.ifTh != null) $("#ifTh").value = saved.ifTh;
+  if (saved.hlOnly) $("#hlOnly").checked = true;
+  updateFavN();
   showUpdateTimes(index?.updated);
 
   if (!index || !index.weeks?.length){
@@ -631,9 +789,9 @@ async function init(){
   state.index = index;
   $("#week").innerHTML = `<option value="">—</option>` + index.weeks.map(w =>
     `<option value="${esc(w.week)}">${esc(w.week)} 週（${w.count} 篇）</option>`).join("");
-  const h = decodeURIComponent(location.hash.slice(1));
-  if (index.weeks.some(w => w.week === h)) await loadWeek(h);
-  else if (index.ranges?.[h]) await loadRange(h);
+  const h = applyHash();
+  if (h.w && index.weeks.some(w => w.week === h.w)) await loadWeek(h.w);
+  else if (h.r === "fav" || index.ranges?.[h.r]) await loadRange(h.r);
   else await loadRange("7");
 }
 
@@ -662,8 +820,35 @@ document.addEventListener("toggle", async e => {
   } catch(err){ d.querySelector(".abs").textContent = "摘要載入失敗"; delete d.dataset.loaded; }
 }, true);
 $("#sort").addEventListener("change", () => render());
+$("#ifTh").addEventListener("change", () => render());
+$("#hlOnly").addEventListener("change", () => render());
+$("#btnShare").addEventListener("click", shareLink);
+$("#btnRis").addEventListener("click", exportRIS);
+// 📱 加到主畫面：Android Chrome 可直接安裝，其他裝置顯示步驟
+let installEvt = null;
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; });
+if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) $("#btnInstall").hidden = true;
+$("#btnInstall").addEventListener("click", async () => {
+  if (installEvt){ installEvt.prompt(); await installEvt.userChoice; installEvt = null; return; }
+  $("#installHelp").hidden = !$("#installHelp").hidden;
+});
 let qTimer; $("#q").addEventListener("input", () => { clearTimeout(qTimer); qTimer = setTimeout(render, 200); });
 $("#list").addEventListener("click", e => {
+  const st = e.target.closest("[data-star]");
+  if (st){
+    const id = st.dataset.star, a = state.byPmid?.[id] || favs[id];
+    if (favs[id]){ delete favs[id]; toast("已取消收藏"); }
+    else if (a){
+      favs[id] = {pmid:a.pmid, title:a.title, journal:a.journal, journal_full:a.journal_full || "", date:a.date,
+        type:a.type, cats:a.cats, doi:a.doi || "", pmc:a.pmc || "", w:a.w || "",
+        authors: a.authors ? a.authors.slice(0, 30) : undefined, au: a.au || "", savedAt: Date.now()};
+      toast("⭐ 已收藏（點上方 ⭐ 查看）");
+    }
+    saveFavs();
+    if (state.mode === "fav") loadFav();
+    else { const on = !!favs[id]; st.classList.toggle("on", on); st.textContent = on ? "★" : "☆"; st.title = on ? "取消收藏" : "收藏"; }
+    return;
+  }
   const m = e.target.closest("[data-more]");
   if (m){ const id = m.dataset.more; state.limit[id] = (state.limit[id] || STEP) + STEP; render(); return; }
   const b = e.target.closest("[data-sec]"); if (!b) return;
@@ -698,5 +883,6 @@ init();
     }).catch(() => {});
 })();
 </script>
+<div class="toast" id="toast"></div>
 </body>
 </html>

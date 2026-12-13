@@ -12,6 +12,13 @@
 - 摘要展開、PubMed / DOI / PMC 免費全文連結
 - 篩選設定會記在瀏覽器；支援手機與深色模式
 
+## 小工具
+- ⭐ 收藏：點文章右上角星號，收藏存在瀏覽器（localStorage），點時間範圍的 ⭐ 查看
+- 📥 匯出 RIS：匯出目前篩選結果，可匯入 EndNote／Zotero
+- 🔗 分享此篩選：網址記住篩選條件（例：`#r=365&t=guideline&c=pediatric&s=if`）
+- 📱 加到主畫面：manifest + 圖示，像 App 一樣開啟
+- 🔥 高 IF／🆕 新指引：IF 門檻可選，可只看標示文章
+
 ## 部署步驟
 1. 在 GitHub 建立新的 **Public** repo（例如 `em-weekly`），把本資料夾所有檔案上傳到 `main` 分支（包含 `.github` 資料夾與 `.nojekyll`）。
    上傳後 Actions 會**自動**抓取第一週資料並 commit 回 repo（約 1–3 分鐘），不需手動執行。

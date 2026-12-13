@@ -1,0 +1,16 @@
+{
+  "name": "EM Weekly｜急診醫學每週文獻",
+  "short_name": "EM Weekly",
+  "description": "每週一自動更新的急診醫學文獻：12 個次專科、原著／綜論／統合分析／指引，附期刊 IF。",
+  "lang": "zh-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1218",
+  "theme_color": "#0b1218",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
