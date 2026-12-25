@@ -347,9 +347,21 @@ def _date(el: ET.Element | None) -> str:
     return y
 
 
+GUIDE_DEMOTE = re.compile(
+    r"guidelines?[- ](adherence|compliance|concordance|deviation|discordance|implementation|uptake|awareness|knowledge|use)|"
+    r"(adherence|compliance|concordance|deviation|uptake|awareness|knowledge|according|conformity) (to|of|with) .{0,60}guidelines?|"
+    r"retrospective|cohort study|cross-sectional|case-control|case report|registry|survey|randomi[sz]ed|trial\b", re.I)
+GUIDE_KEEP = re.compile(
+    r"consensus|position statement|policy statement|scientific statement|clinical policy|"
+    r"recommendations? (for|on)|practice guideline|guideline (for|on) ", re.I)
+
+
 def classify(pub_types: list[str], title: str) -> str:
     pts = set(pub_types)
-    if pts & GUIDELINE_PT or GUIDELINE_TITLE.search(title):
+    if pts & GUIDELINE_PT:
+        return "guideline"
+    # 標題含 guideline 等字，但其實是「研究指引遵從度」之類的研究 → 不算指引
+    if GUIDELINE_TITLE.search(title) and (GUIDE_KEEP.search(title) or not GUIDE_DEMOTE.search(title)):
         return "guideline"
     if pts & META_PT or META_TITLE.search(title):
         return "meta"
