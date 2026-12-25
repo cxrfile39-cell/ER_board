@@ -392,7 +392,7 @@ footer a{color:var(--muted)}
     <ul>
       <li>「7 天」與指定週次模式，在文章列表最上方顯示「🚨 本週焦點」，符合以下<b>任一</b>條件即列入：
         ① <b>共識／指引</b>（即「Consensus / Guideline」區的文章，判定方式見第 3 點）；
-        ② <b>高 IF 期刊</b>：IF ≥ 10（有填官方 JIF 者用官方數值，其餘用 OpenAlex 2 年平均被引次數）。</li>
+        ② <b>高 IF 期刊</b>：IF ≥ 15（有填官方 JIF 者用官方數值，其餘用 OpenAlex 2 年平均被引次數）。</li>
       <li>排序：指引在前，其餘依 IF 由高到低；預設顯示 5 篇，可按「顯示全部」展開。</li>
       <li>會跟著左側勾選的次專科、文章類型與搜尋關鍵字變動；30 天／1 年／2 年與「我的收藏」不顯示此區塊。</li>
     </ul>
@@ -421,7 +421,7 @@ const TYPES = [
   {id:"guideline", name:"Consensus / Guideline",             short:"Guideline",      zh:"共識 / 指引"},
 ];
 const PREVIEW = 3;   // 每區預設顯示篇數
-const FOCUS_IF = 10;      // 本週焦點：IF 門檻
+const FOCUS_IF = 15;      // 本週焦點：IF 門檻
 const FOCUS_PREVIEW = 5;  // 本週焦點：預設顯示篇數
 const META_PT = ["Meta-Analysis","Systematic Review","Network Meta-Analysis"];
 const META_TITLE = /systematic review|meta-?analy|umbrella review|pooled analysis/i;
