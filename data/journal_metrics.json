@@ -59,6 +59,12 @@
   "issn": "2470-1343",
   "updated": "2026-11-23"
  },
+ "ACS Sens": {
+  "if": 11.26,
+  "h": 166,
+  "issn": "2379-3694",
+  "updated": "2026-12-28"
+ },
  "AEM Educ Train": {
   "if": 1.66,
   "h": 43,
@@ -155,11 +161,23 @@
   "issn": "1925-3621",
   "updated": "2026-12-21"
  },
+ "Acad Med": {
+  "if": 2.97,
+  "h": 282,
+  "issn": "1040-2446",
+  "updated": "2026-12-28"
+ },
  "Acad Pediatr": {
   "if": 2.34,
   "h": 115,
   "issn": "1876-2859",
   "updated": "2026-11-30"
+ },
+ "Acad Radiol": {
+  "if": 3.99,
+  "h": 138,
+  "issn": "1076-6332",
+  "updated": "2026-12-28"
  },
  "Acc Chem Res": {
   "if": 16.7,
@@ -239,6 +257,12 @@
   "issn": "0125-9326",
   "updated": "2026-12-21"
  },
+ "Acta Med Okayama": {
+  "if": 0.0,
+  "h": 19,
+  "issn": "0386-300X",
+  "updated": "2026-12-28"
+ },
  "Acta Med Philipp": {
   "if": 0.91,
   "h": 21,
@@ -262,6 +286,12 @@
   "h": 155,
   "issn": "0001-6268",
   "updated": "2026-11-30"
+ },
+ "Acta Neurochir Suppl": {
+  "if": 1.2,
+  "h": 72,
+  "issn": "0065-1419",
+  "updated": "2026-12-28"
  },
  "Acta Neurol Belg": {
   "if": 1.61,
@@ -287,6 +317,12 @@
   "issn": "0001-6357",
   "updated": "2026-11-30"
  },
+ "Acta Oncol": {
+  "if": 2.97,
+  "h": 163,
+  "issn": "0284-186X",
+  "updated": "2026-12-28"
+ },
  "Acta Orthop": {
   "if": 3.91,
   "h": 148,
@@ -299,6 +335,12 @@
   "issn": "1017-995X",
   "updated": "2026-12-21"
  },
+ "Acta Ortop Bras": {
+  "if": 1.42,
+  "h": 56,
+  "issn": "1413-7852",
+  "updated": "2026-12-28"
+ },
  "Acta Paediatr": {
   "if": 1.87,
   "h": 215,
@@ -310,6 +352,12 @@
   "h": 203,
   "issn": "0001-6918",
   "updated": "2026-12-21"
+ },
+ "Acta Radiol": {
+  "if": 1.41,
+  "h": 116,
+  "issn": "0284-1851",
+  "updated": "2026-12-28"
  },
  "Acta Trop": {
   "if": 3.3,
@@ -334,6 +382,12 @@
   "h": 36,
   "issn": "2586-6052",
   "updated": "2026-12-14"
+ },
+ "Acute Med": {
+  "if": 0.44,
+  "h": 20,
+  "issn": "1747-4884",
+  "updated": "2026-12-28"
  },
  "Acute Med Surg": {
   "if": 1.97,
@@ -365,6 +419,12 @@
   "issn": "0965-2140",
   "updated": "2026-12-07"
  },
+ "Adm Policy Ment Health": {
+  "if": 3.61,
+  "h": 120,
+  "issn": "0894-587X",
+  "updated": "2026-12-28"
+ },
  "Adolesc Health Med Ther": {
   "if": 8.46,
   "h": 58,
@@ -383,11 +443,23 @@
   "issn": "1899-5276",
   "updated": "2026-12-21"
  },
+ "Adv Compos Hybrid Mater": {
+  "if": 16.24,
+  "h": 123,
+  "issn": "2522-0136",
+  "updated": "2026-12-28"
+ },
  "Adv Emerg Nurs J": {
   "if": 0.82,
   "h": 36,
   "issn": "1931-4485",
   "updated": "2026-11-23"
+ },
+ "Adv Exp Med Biol": {
+  "if": 2.55,
+  "h": 228,
+  "issn": "0065-2598",
+  "updated": "2026-12-28"
  },
  "Adv Health Sci Educ Theory Pract": {
   "if": 4.7,
@@ -406,6 +478,12 @@
   "h": 21,
   "issn": "2949-8139",
   "updated": "2026-12-21"
+ },
+ "Adv Mar Biol": {
+  "if": 1.41,
+  "h": 128,
+  "issn": "0065-2881",
+  "updated": "2026-12-28"
  },
  "Adv Mater": {
   "if": 26.75,
@@ -467,6 +545,12 @@
   "issn": "1527-7941",
   "updated": "2026-12-21"
  },
+ "Adv Tech Stand Neurosurg": {
+  "if": 1.1,
+  "h": 52,
+  "issn": "0095-4829",
+  "updated": "2026-12-28"
+ },
  "Adv Ther": {
   "if": 5.59,
   "h": 126,
@@ -526,6 +610,12 @@
   "h": 12,
   "issn": "2617-2798",
   "updated": "2026-12-14"
+ },
+ "Afr J Reprod Health": {
+  "if": 1.54,
+  "h": 80,
+  "issn": "1118-4841",
+  "updated": "2026-12-28"
  },
  "Afr J Thorac Crit Care Med": {
   "if": 0.84,
@@ -593,6 +683,12 @@
   "issn": "0105-4538",
   "updated": "2026-12-14"
  },
+ "Allergy Asthma Clin Immunol": {
+  "if": 3.79,
+  "h": 83,
+  "issn": "1710-1484",
+  "updated": "2026-12-28"
+ },
  "Allergy Asthma Proc": {
   "if": 2.23,
   "h": 82,
@@ -611,11 +707,23 @@
   "issn": "1552-5260",
   "updated": "2026-11-23"
  },
+ "Alzheimers Dement (Amst)": {
+  "if": 5.79,
+  "h": 99,
+  "issn": "2352-8729",
+  "updated": "2026-12-28"
+ },
  "Alzheimers Dement (N Y)": {
   "if": 7.94,
   "h": 92,
   "issn": "2352-8737",
   "updated": "2026-11-30"
+ },
+ "Alzheimers Dement Behav Socioecon Aging": {
+  "if": 1.0,
+  "h": 7,
+  "issn": "2997-3805",
+  "updated": "2026-12-28"
  },
  "Am Fam Physician": {
   "if": 0.0,
@@ -683,6 +791,12 @@
   "issn": "1932-149X",
   "updated": "2026-11-30"
  },
+ "Am J Drug Alcohol Abuse": {
+  "if": 3.23,
+  "h": 127,
+  "issn": "0095-2990",
+  "updated": "2026-12-28"
+ },
  "Am J Emerg Med": {
   "if": 2.5,
   "h": 162,
@@ -713,11 +827,23 @@
   "issn": "1064-7481",
   "updated": "2026-11-23"
  },
+ "Am J Health Promot": {
+  "if": 2.52,
+  "h": 154,
+  "issn": "0890-1171",
+  "updated": "2026-12-28"
+ },
  "Am J Health Syst Pharm": {
   "if": 1.39,
   "h": 162,
   "issn": "1079-2082",
   "updated": "2026-11-23"
+ },
+ "Am J Hematol": {
+  "if": 6.78,
+  "h": 185,
+  "issn": "0361-8609",
+  "updated": "2026-12-28"
  },
  "Am J Hosp Palliat Care": {
   "if": 2.14,
@@ -736,6 +862,12 @@
   "h": 189,
   "issn": "0196-6553",
   "updated": "2026-11-23"
+ },
+ "Am J Kidney Dis": {
+  "if": 1.99,
+  "h": 309,
+  "issn": "0272-6386",
+  "updated": "2026-12-28"
  },
  "Am J Law Med": {
   "if": 1.26,
@@ -773,6 +905,12 @@
   "issn": "2667-0364",
   "updated": "2026-12-07"
  },
+ "Am J Med Qual": {
+  "if": 1.22,
+  "h": 84,
+  "issn": "1062-8606",
+  "updated": "2026-12-28"
+ },
  "Am J Med Sci": {
   "if": 0.36,
   "h": 185,
@@ -808,6 +946,12 @@
   "h": 294,
   "issn": "0002-9394",
   "updated": "2026-12-21"
+ },
+ "Am J Ophthalmol Case Rep": {
+  "if": 1.13,
+  "h": 37,
+  "issn": "2451-9936",
+  "updated": "2026-12-28"
  },
  "Am J Otolaryngol": {
   "if": 2.2,
@@ -983,6 +1127,12 @@
   "issn": "0939-2661",
   "updated": "2026-11-23"
  },
+ "Anat Rec (Hoboken)": {
+  "if": 2.37,
+  "h": 111,
+  "issn": "1932-8486",
+  "updated": "2026-12-28"
+ },
  "Anatol J Cardiol": {
   "if": 1.62,
   "h": 50,
@@ -1019,6 +1169,12 @@
   "issn": "1932-2275",
   "updated": "2026-11-30"
  },
+ "Anesthesiol Res Pract": {
+  "if": 2.79,
+  "h": 47,
+  "issn": "1687-6962",
+  "updated": "2026-12-28"
+ },
  "Anesthesiology": {
   "if": 3.51,
   "h": 395,
@@ -1042,6 +1198,12 @@
   "h": 59,
   "issn": "0975-5764",
   "updated": "2026-11-23"
+ },
+ "Ann Agric Environ Med": {
+  "if": 2.32,
+  "h": 65,
+  "issn": "1232-1966",
+  "updated": "2026-12-28"
  },
  "Ann Allergy Asthma Immunol": {
   "if": 1.35,
@@ -1067,6 +1229,12 @@
   "issn": "1592-9558",
   "updated": "2026-12-07"
  },
+ "Ann Card Anaesth": {
+  "if": 1.41,
+  "h": 57,
+  "issn": "0971-9784",
+  "updated": "2026-12-28"
+ },
  "Ann Cardiol Angeiol (Paris)": {
   "if": 0.38,
   "h": 33,
@@ -1079,6 +1247,12 @@
   "issn": "0004-5632",
   "updated": "2026-11-23"
  },
+ "Ann Clin Epidemiol": {
+  "if": 6.07,
+  "h": 22,
+  "issn": "2434-4338",
+  "updated": "2026-12-28"
+ },
  "Ann Clin Microbiol Antimicrob": {
   "if": 6.88,
   "h": 107,
@@ -1090,6 +1264,12 @@
   "h": 104,
   "issn": "2328-9503",
   "updated": "2026-12-14"
+ },
+ "Ann Dermatol Venereol": {
+  "if": 1.04,
+  "h": 45,
+  "issn": "0151-9638",
+  "updated": "2026-12-28"
  },
  "Ann Emerg Med": {
   "if": 0.97,
@@ -1151,6 +1331,12 @@
   "issn": "0003-4819",
   "updated": "2026-11-30"
  },
+ "Ann Ital Chir": {
+  "if": 1.53,
+  "h": 11,
+  "issn": "0003-469X",
+  "updated": "2026-12-28"
+ },
  "Ann Jt": {
   "if": 3.08,
   "h": 27,
@@ -1192,6 +1378,12 @@
   "h": 180,
   "issn": "0003-4894",
   "updated": "2026-11-30"
+ },
+ "Ann Palliat Med": {
+  "if": 2.7,
+  "h": 66,
+  "issn": "2224-5820",
+  "updated": "2026-12-28"
  },
  "Ann Pediatr Endocrinol Metab": {
   "if": 2.38,
@@ -1271,6 +1463,12 @@
   "issn": "2398-7308",
   "updated": "2026-12-21"
  },
+ "Annu Int Conf IEEE Eng Med Biol Soc": {
+  "if": 1.44,
+  "h": 151,
+  "issn": "2375-7477",
+  "updated": "2026-12-28"
+ },
  "Annu Rev Psychol": {
   "if": 28.58,
   "h": 446,
@@ -1330,6 +1528,12 @@
   "h": 57,
   "issn": "2327-9095",
   "updated": "2026-12-21"
+ },
+ "Appl Physiol Nutr Metab": {
+  "if": 3.35,
+  "h": 146,
+  "issn": "1715-5312",
+  "updated": "2026-12-28"
  },
  "Appl Spectrosc": {
   "if": 2.31,
@@ -1397,6 +1601,12 @@
   "issn": "2359-3997",
   "updated": "2026-11-23"
  },
+ "Arch Environ Occup Health": {
+  "if": 1.8,
+  "h": 58,
+  "issn": "1933-8244",
+  "updated": "2026-12-28"
+ },
  "Arch Esp Urol": {
   "if": 1.62,
   "h": 25,
@@ -1408,6 +1618,12 @@
   "h": 155,
   "issn": "0167-4943",
   "updated": "2026-12-21"
+ },
+ "Arch Gynecol Obstet": {
+  "if": 3.31,
+  "h": 135,
+  "issn": "0932-0067",
+  "updated": "2026-12-28"
  },
  "Arch Ital Urol Androl": {
   "if": 1.8,
@@ -1456,6 +1672,12 @@
   "h": 89,
   "issn": "0778-7367",
   "updated": "2026-11-30"
+ },
+ "Arch Rehabil Res Clin Transl": {
+  "if": 3.05,
+  "h": 35,
+  "issn": "2590-1095",
+  "updated": "2026-12-28"
  },
  "Arch Soc Esp Oftalmol (Engl Ed)": {
   "if": 0.67,
@@ -1510,6 +1732,12 @@
   "h": 167,
   "issn": "0933-3657",
   "updated": "2026-12-14"
+ },
+ "Artif Organs": {
+  "if": 2.06,
+  "h": 113,
+  "issn": "0160-564X",
+  "updated": "2026-12-28"
  },
  "Asia Pac J Sports Med Arthrosc Rehabil Technol": {
   "if": 2.48,
@@ -1594,6 +1822,12 @@
   "h": 109,
   "issn": "0004-8666",
   "updated": "2026-12-21"
+ },
+ "Aust N Z J Psychiatry": {
+  "if": 3.78,
+  "h": 196,
+  "issn": "0004-8674",
+  "updated": "2026-12-28"
  },
  "Aust N Z J Public Health": {
   "if": 3.09,
@@ -1691,6 +1925,12 @@
   "issn": "2474-9842",
   "updated": "2026-12-07"
  },
+ "BJU Int": {
+  "if": 3.0,
+  "h": 208,
+  "issn": "1464-4096",
+  "updated": "2026-12-28"
+ },
  "BMC Anesthesiol": {
   "if": 4.35,
   "h": 86,
@@ -1780,6 +2020,12 @@
   "h": 108,
   "issn": "1472-6939",
   "updated": "2026-11-23"
+ },
+ "BMC Med Genomics": {
+  "if": 3.26,
+  "h": 110,
+  "issn": "1755-8794",
+  "updated": "2026-12-28"
  },
  "BMC Med Imaging": {
   "if": 6.58,
@@ -1913,6 +2159,18 @@
   "issn": "1471-2482",
   "updated": "2026-12-14"
  },
+ "BMC Urol": {
+  "if": 3.25,
+  "h": 78,
+  "issn": "1471-2490",
+  "updated": "2026-12-28"
+ },
+ "BMC Vet Res": {
+  "if": 4.19,
+  "h": 126,
+  "issn": "1746-6148",
+  "updated": "2026-12-28"
+ },
  "BMC Womens Health": {
   "if": 5.81,
   "h": 130,
@@ -1954,6 +2212,12 @@
   "h": 44,
   "issn": "2754-0413",
   "updated": "2026-11-23"
+ },
+ "BMJ Ment Health": {
+  "if": 8.49,
+  "h": 34,
+  "issn": "2755-9734",
+  "updated": "2026-12-28"
  },
  "BMJ Mil Health": {
   "if": 1.37,
@@ -2021,6 +2285,12 @@
   "issn": "2146-3123",
   "updated": "2026-11-30"
  },
+ "Basic Clin Pharmacol Toxicol": {
+  "if": 3.58,
+  "h": 126,
+  "issn": "1742-7835",
+  "updated": "2026-12-28"
+ },
  "Behav Brain Res": {
   "if": 3.62,
   "h": 281,
@@ -2045,6 +2315,12 @@
   "issn": "2076-328X",
   "updated": "2026-11-23"
  },
+ "Beijing Da Xue Xue Bao Yi Xue Ban": {
+  "if": 0.0,
+  "h": 12,
+  "issn": "1671-167X",
+  "updated": "2026-12-28"
+ },
  "Belitung Nurs J": {
   "if": 5.51,
   "h": 37,
@@ -2056,6 +2332,12 @@
   "h": 156,
   "issn": "1521-6934",
   "updated": "2026-11-23"
+ },
+ "BioData Min": {
+  "if": 13.9,
+  "h": 61,
+  "issn": "1756-0381",
+  "updated": "2026-12-28"
  },
  "BioDrugs": {
   "if": 10.25,
@@ -2087,11 +2369,23 @@
   "issn": "0300-5127",
   "updated": "2026-12-21"
  },
+ "Biochim Biophys Acta Gen Subj": {
+  "if": 3.2,
+  "h": 261,
+  "issn": "0304-4165",
+  "updated": "2026-12-28"
+ },
  "Biodivers Data J": {
   "if": 1.68,
   "h": 47,
   "issn": "1314-2828",
   "updated": "2026-12-21"
+ },
+ "Bioeng Transl Med": {
+  "if": 7.1,
+  "h": 79,
+  "issn": "2380-6761",
+  "updated": "2026-12-28"
  },
  "Bioengineering (Basel)": {
   "if": 6.61,
@@ -2141,6 +2435,12 @@
   "issn": "2079-7737",
   "updated": "2026-11-30"
  },
+ "Biomacromolecules": {
+  "if": 6.33,
+  "h": 313,
+  "issn": "1525-7797",
+  "updated": "2026-12-28"
+ },
  "Biomark Med": {
   "if": 2.32,
   "h": 75,
@@ -2177,6 +2477,12 @@
   "issn": "0142-9612",
   "updated": "2026-12-14"
  },
+ "Biomed Eng Lett": {
+  "if": 5.33,
+  "h": 68,
+  "issn": "2093-9868",
+  "updated": "2026-12-28"
+ },
  "Biomed Eng Online": {
   "if": 7.29,
   "h": 133,
@@ -2188,6 +2494,12 @@
   "h": 115,
   "issn": "1748-6041",
   "updated": "2026-12-14"
+ },
+ "Biomed Opt Express": {
+  "if": 3.84,
+  "h": 141,
+  "issn": "2156-7085",
+  "updated": "2026-12-28"
  },
  "Biomedica": {
   "if": 1.68,
@@ -2225,17 +2537,35 @@
   "issn": "1947-5543",
   "updated": "2026-12-07"
  },
+ "Biopsychosoc Sci Med": {
+  "if": 2.39,
+  "h": 318,
+  "issn": "2998-8748",
+  "updated": "2026-12-28"
+ },
  "Biosci Rep": {
   "if": 3.46,
   "h": 139,
   "issn": "0144-8463",
   "updated": "2026-12-07"
  },
+ "Biosens Bioelectron": {
+  "if": 11.69,
+  "h": 302,
+  "issn": "0956-5663",
+  "updated": "2026-12-28"
+ },
  "Biosensors (Basel)": {
   "if": 7.66,
   "h": 135,
   "issn": "2079-6374",
   "updated": "2026-11-23"
+ },
+ "Biostatistics": {
+  "if": 2.15,
+  "h": 135,
+  "issn": "1465-4644",
+  "updated": "2026-12-28"
  },
  "Biotechnol Biofuels Bioprod": {
   "if": 7.78,
@@ -2266,6 +2596,12 @@
   "h": 98,
   "issn": "0957-5235",
   "updated": "2026-12-07"
+ },
+ "Blood Purif": {
+  "if": 2.48,
+  "h": 93,
+  "issn": "0253-5068",
+  "updated": "2026-12-28"
  },
  "Blood Rev": {
   "if": 8.55,
@@ -2309,6 +2645,12 @@
   "issn": "0007-0920",
   "updated": "2026-11-30"
  },
+ "Br J Cardiol": {
+  "if": 1.2,
+  "h": 19,
+  "issn": "0969-6113",
+  "updated": "2026-12-28"
+ },
  "Br J Clin Pharmacol": {
   "if": 3.16,
   "h": 238,
@@ -2320,6 +2662,12 @@
   "h": 137,
   "issn": "0960-1643",
   "updated": "2026-11-23"
+ },
+ "Br J Haematol": {
+  "if": 3.0,
+  "h": 282,
+  "issn": "0007-1048",
+  "updated": "2026-12-28"
  },
  "Br J Hosp Med (Lond)": {
   "if": 2.25,
@@ -2338,6 +2686,12 @@
   "h": 103,
   "issn": "0966-0461",
   "updated": "2026-11-23"
+ },
+ "Br J Pharmacol": {
+  "if": 7.19,
+  "h": 346,
+  "issn": "0007-1188",
+  "updated": "2026-12-28"
  },
  "Br J Psychiatry": {
   "if": 3.41,
@@ -2369,6 +2723,18 @@
   "issn": "1478-4726",
   "updated": "2026-12-14"
  },
+ "Brachytherapy": {
+  "if": 0.54,
+  "h": 69,
+  "issn": "1538-4721",
+  "updated": "2026-12-28"
+ },
+ "Brain": {
+  "if": 11.34,
+  "h": 546,
+  "issn": "0006-8950",
+  "updated": "2026-12-28"
+ },
  "Brain Behav": {
   "if": 3.62,
   "h": 100,
@@ -2392,6 +2758,12 @@
   "h": 41,
   "issn": "2394-8108",
   "updated": "2026-11-23"
+ },
+ "Brain Commun": {
+  "if": 4.94,
+  "h": 74,
+  "issn": "2632-1297",
+  "updated": "2026-12-28"
  },
  "Brain Dev": {
   "if": 1.38,
@@ -2446,6 +2818,12 @@
   "h": 63,
   "issn": "0102-7638",
   "updated": "2026-12-14"
+ },
+ "Braz J Infect Dis": {
+  "if": 0.4,
+  "h": 90,
+  "issn": "1413-8670",
+  "updated": "2026-12-28"
  },
  "Breast Cancer Res Treat": {
   "if": 3.83,
@@ -2549,11 +2927,29 @@
   "issn": "1092-8529",
   "updated": "2026-11-23"
  },
+ "Calcif Tissue Int": {
+  "if": 4.0,
+  "h": 216,
+  "issn": "0171-967X",
+  "updated": "2026-12-28"
+ },
  "Can Assoc Radiol J": {
   "if": 3.05,
   "h": 59,
   "issn": "0846-5371",
   "updated": "2026-11-23"
+ },
+ "Can Fam Physician": {
+  "if": 0.99,
+  "h": 61,
+  "issn": "0008-350X",
+  "updated": "2026-12-28"
+ },
+ "Can Geriatr J": {
+  "if": 2.1,
+  "h": 43,
+  "issn": "1925-8348",
+  "updated": "2026-12-28"
  },
  "Can J Aging": {
   "if": 1.69,
@@ -2650,6 +3046,12 @@
   "h": 48,
   "issn": "1715-1635",
   "updated": "2026-12-07"
+ },
+ "Can Urol Assoc J": {
+  "if": 1.29,
+  "h": 71,
+  "issn": "1911-6470",
+  "updated": "2026-12-28"
  },
  "Can Vet J": {
   "if": 0.0,
@@ -2759,6 +3161,12 @@
   "issn": "1878-0938",
   "updated": "2026-12-14"
  },
+ "Cardiovasc Ultrasound": {
+  "if": 2.58,
+  "h": 72,
+  "issn": "1476-7120",
+  "updated": "2026-12-28"
+ },
  "Case Rep Anesthesiol": {
   "if": 1.37,
   "h": 21,
@@ -2849,6 +3257,12 @@
   "issn": "2090-6811",
   "updated": "2026-12-07"
  },
+ "Case Rep Perinat Med": {
+  "if": 0.65,
+  "h": 8,
+  "issn": "2192-8932",
+  "updated": "2026-12-28"
+ },
  "Case Rep Psychiatry": {
   "if": 1.15,
   "h": 27,
@@ -2872,6 +3286,12 @@
   "h": 20,
   "issn": "2090-6595",
   "updated": "2026-12-14"
+ },
+ "Case Reports Immunol": {
+  "if": 1.13,
+  "h": 17,
+  "issn": "2090-6617",
+  "updated": "2026-12-28"
  },
  "Case Reports Plast Surg Hand Surg": {
   "if": 0.82,
@@ -2915,6 +3335,12 @@
   "issn": "1664-5456",
   "updated": "2026-12-07"
  },
+ "Ceska Slov Farm": {
+  "if": 0.89,
+  "h": 17,
+  "issn": "1210-7816",
+  "updated": "2026-12-28"
+ },
  "Chem Biol Interact": {
   "if": 5.64,
   "h": 200,
@@ -2926,6 +3352,12 @@
   "h": 421,
   "issn": "1359-7345",
   "updated": "2026-12-21"
+ },
+ "Chem Sci": {
+  "if": 8.41,
+  "h": 298,
+  "issn": "2041-6520",
+  "updated": "2026-12-28"
  },
  "ChemSusChem": {
   "if": 5.8,
@@ -2951,11 +3383,23 @@
   "issn": "0145-2134",
   "updated": "2026-12-07"
  },
+ "Child Adolesc Psychiatry Ment Health": {
+  "if": 7.5,
+  "h": 110,
+  "issn": "1753-2000",
+  "updated": "2026-12-28"
+ },
  "Child Care Health Dev": {
   "if": 3.04,
   "h": 152,
   "issn": "0305-1862",
   "updated": "2026-11-23"
+ },
+ "Child Kidney Dis": {
+  "if": 1.41,
+  "h": 14,
+  "issn": "2384-0242",
+  "updated": "2026-12-28"
  },
  "Child Maltreat": {
   "if": 2.59,
@@ -3053,6 +3497,12 @@
   "issn": "0009-7322",
   "updated": "2026-11-23"
  },
+ "Cleft Palate Craniofac J": {
+  "if": 2.24,
+  "h": 135,
+  "issn": "1055-6656",
+  "updated": "2026-12-28"
+ },
  "Clin Appl Thromb Hemost": {
   "if": 2.63,
   "h": 82,
@@ -3070,6 +3520,12 @@
   "h": 162,
   "issn": "0009-9120",
   "updated": "2026-11-30"
+ },
+ "Clin Biomech (Bristol)": {
+  "if": 2.32,
+  "h": 213,
+  "issn": "0268-0033",
+  "updated": "2026-12-28"
  },
  "Clin Cardiol": {
   "if": 3.32,
@@ -3131,6 +3587,12 @@
   "issn": "1178-7023",
   "updated": "2026-12-21"
  },
+ "Clin Exp Nephrol": {
+  "if": 2.75,
+  "h": 88,
+  "issn": "1342-1751",
+  "updated": "2026-12-28"
+ },
  "Clin Exp Optom": {
   "if": 1.74,
   "h": 100,
@@ -3155,6 +3617,12 @@
   "issn": "1542-3565",
   "updated": "2026-12-21"
  },
+ "Clin Hemorheol Microcirc": {
+  "if": 2.47,
+  "h": 70,
+  "issn": "1386-0291",
+  "updated": "2026-12-28"
+ },
  "Clin Imaging": {
   "if": 2.41,
   "h": 78,
@@ -3166,6 +3634,12 @@
   "h": 519,
   "issn": "1058-4838",
   "updated": "2026-11-23"
+ },
+ "Clin Interv Aging": {
+  "if": 5.26,
+  "h": 155,
+  "issn": "1176-9092",
+  "updated": "2026-12-28"
  },
  "Clin J Am Soc Nephrol": {
   "if": 4.59,
@@ -3287,6 +3761,12 @@
   "issn": "2287-3732",
   "updated": "2026-11-23"
  },
+ "Clin Obstet Gynecol": {
+  "if": 1.85,
+  "h": 142,
+  "issn": "0009-9201",
+  "updated": "2026-12-28"
+ },
  "Clin Ophthalmol": {
   "if": 3.28,
   "h": 113,
@@ -3305,11 +3785,23 @@
   "issn": "0009-921X",
   "updated": "2026-11-30"
  },
+ "Clin Orthop Surg": {
+  "if": 3.09,
+  "h": 70,
+  "issn": "2005-291X",
+  "updated": "2026-12-28"
+ },
  "Clin Pediatr (Phila)": {
   "if": 1.04,
   "h": 116,
   "issn": "0009-9228",
   "updated": "2026-11-23"
+ },
+ "Clin Pharmacol Ther": {
+  "if": 4.64,
+  "h": 293,
+  "issn": "0009-9236",
+  "updated": "2026-12-28"
  },
  "Clin Pract": {
   "if": 4.46,
@@ -3346,6 +3838,12 @@
   "h": 68,
   "issn": "1752-6981",
   "updated": "2026-12-07"
+ },
+ "Clin Rheumatol": {
+  "if": 2.9,
+  "h": 139,
+  "issn": "0770-3198",
+  "updated": "2026-12-28"
  },
  "Clin Shoulder Elb": {
   "if": 2.94,
@@ -3388,6 +3886,12 @@
   "h": 124,
   "issn": "1556-3650",
   "updated": "2026-11-23"
+ },
+ "Clin Transl Gastroenterol": {
+  "if": 4.22,
+  "h": 84,
+  "issn": "2155-384X",
+  "updated": "2026-12-28"
  },
  "Clin Transl Immunology": {
   "if": 4.13,
@@ -3437,6 +3941,12 @@
   "issn": "2399-3642",
   "updated": "2026-11-23"
  },
+ "Commun Dis Intell (2018)": {
+  "if": 1.44,
+  "h": 57,
+  "issn": "2209-6051",
+  "updated": "2026-12-28"
+ },
  "Commun Earth Environ": {
   "if": 12.02,
   "h": 122,
@@ -3454,6 +3964,12 @@
   "h": 68,
   "issn": "2730-664X",
   "updated": "2026-11-30"
+ },
+ "Community Dent Oral Epidemiol": {
+  "if": 3.57,
+  "h": 191,
+  "issn": "0301-5661",
+  "updated": "2026-12-28"
  },
  "Community Ment Health J": {
   "if": 3.16,
@@ -3484,6 +4000,18 @@
   "h": 8,
   "issn": "1548-8578",
   "updated": "2026-11-30"
+ },
+ "Compr Child Adolesc Nurs": {
+  "if": 1.88,
+  "h": 31,
+  "issn": "2469-4207",
+  "updated": "2026-12-28"
+ },
+ "Compr Psychiatry": {
+  "if": 7.29,
+  "h": 199,
+  "issn": "0010-440X",
+  "updated": "2026-12-28"
  },
  "Compr Rev Food Sci Food Saf": {
   "if": 18.11,
@@ -3593,6 +4121,12 @@
   "issn": "0279-5442",
   "updated": "2026-11-30"
  },
+ "Crit Care Res Pract": {
+  "if": 3.19,
+  "h": 56,
+  "issn": "2090-1305",
+  "updated": "2026-12-28"
+ },
  "Crit Care Resusc": {
   "if": 2.95,
   "h": 60,
@@ -3611,11 +4145,29 @@
   "issn": "1535-2811",
   "updated": "2026-12-07"
  },
+ "Crit Rev Biomed Eng": {
+  "if": 1.96,
+  "h": 72,
+  "issn": "0278-940X",
+  "updated": "2026-12-28"
+ },
  "Cureus": {
   "if": 2.5,
   "h": 174,
   "issn": "2168-8184",
   "updated": "2026-11-23"
+ },
+ "Curr Aging Sci": {
+  "if": 1.5,
+  "h": 58,
+  "issn": "1874-6098",
+  "updated": "2026-12-28"
+ },
+ "Curr Biol": {
+  "if": 6.23,
+  "h": 505,
+  "issn": "0960-9822",
+  "updated": "2026-12-28"
  },
  "Curr Cardiol Rep": {
   "if": 5.7,
@@ -3629,6 +4181,12 @@
   "issn": "1573-3998",
   "updated": "2026-12-21"
  },
+ "Curr Environ Health Rep": {
+  "if": 11.27,
+  "h": 111,
+  "issn": "2196-5412",
+  "updated": "2026-12-28"
+ },
  "Curr Gastroenterol Rep": {
   "if": 5.62,
   "h": 104,
@@ -3640,6 +4198,12 @@
   "h": 0,
   "issn": "2067-0656",
   "updated": "2026-11-30"
+ },
+ "Curr Hypertens Rep": {
+  "if": 8.98,
+  "h": 130,
+  "issn": "1522-6417",
+  "updated": "2026-12-28"
  },
  "Curr Med Chem": {
   "if": 3.38,
@@ -3671,6 +4235,12 @@
   "issn": "1570-159X",
   "updated": "2026-12-21"
  },
+ "Curr Neurovasc Res": {
+  "if": 1.87,
+  "h": 73,
+  "issn": "1567-2026",
+  "updated": "2026-12-28"
+ },
  "Curr Oncol": {
   "if": 4.78,
   "h": 106,
@@ -3695,6 +4265,12 @@
   "issn": "1070-5295",
   "updated": "2026-11-30"
  },
+ "Curr Opin Neurol": {
+  "if": 5.56,
+  "h": 181,
+  "issn": "1350-7540",
+  "updated": "2026-12-28"
+ },
  "Curr Opin Otolaryngol Head Neck Surg": {
   "if": 2.03,
   "h": 104,
@@ -3718,6 +4294,24 @@
   "h": 92,
   "issn": "0146-2806",
   "updated": "2026-11-30"
+ },
+ "Curr Probl Diagn Radiol": {
+  "if": 1.84,
+  "h": 57,
+  "issn": "0363-0188",
+  "updated": "2026-12-28"
+ },
+ "Curr Probl Pediatr Adolesc Health Care": {
+  "if": 1.72,
+  "h": 80,
+  "issn": "1538-3199",
+  "updated": "2026-12-28"
+ },
+ "Curr Probl Surg": {
+  "if": 2.4,
+  "h": 84,
+  "issn": "0011-3840",
+  "updated": "2026-12-28"
  },
  "Curr Protoc": {
   "if": 2.96,
@@ -3755,6 +4349,12 @@
   "issn": "1537-890X",
   "updated": "2026-11-23"
  },
+ "Curr Urol Rep": {
+  "if": 4.92,
+  "h": 76,
+  "issn": "1527-2737",
+  "updated": "2026-12-28"
+ },
  "Curr Zool": {
   "if": 2.32,
   "h": 75,
@@ -3767,6 +4367,12 @@
   "issn": "1556-9527",
   "updated": "2026-12-21"
  },
+ "DEN Open": {
+  "if": 1.88,
+  "h": 23,
+  "issn": "2692-4609",
+  "updated": "2026-12-28"
+ },
  "Dan Med J": {
   "if": 1.46,
   "h": 22,
@@ -3778,6 +4384,12 @@
   "h": 92,
   "issn": "2352-3409",
   "updated": "2026-11-23"
+ },
+ "Death Stud": {
+  "if": 3.05,
+  "h": 133,
+  "issn": "0748-1187",
+  "updated": "2026-12-28"
  },
  "Dela J Public Health": {
   "if": 2.04,
@@ -3845,11 +4457,29 @@
   "issn": "0742-3071",
   "updated": "2026-12-07"
  },
+ "Diabetes Care": {
+  "if": 19.94,
+  "h": 562,
+  "issn": "0149-5992",
+  "updated": "2026-12-28"
+ },
  "Diabetes Metab": {
   "if": 4.97,
   "h": 134,
   "issn": "1262-3636",
   "updated": "2026-12-21"
+ },
+ "Diabetes Metab Syndr": {
+  "if": 5.51,
+  "h": 130,
+  "issn": "1871-4021",
+  "updated": "2026-12-28"
+ },
+ "Diabetes Obes Cardiometab CARE": {
+  "if": 0.0,
+  "h": 5,
+  "issn": "3067-3518",
+  "updated": "2026-12-28"
  },
  "Diabetes Obes Metab": {
   "if": 6.36,
@@ -3862,6 +4492,12 @@
   "h": 198,
   "issn": "0168-8227",
   "updated": "2026-11-30"
+ },
+ "Diabetes Technol Ther": {
+  "if": 7.75,
+  "h": 140,
+  "issn": "1520-9156",
+  "updated": "2026-12-28"
  },
  "Diagn Cytopathol": {
   "if": 1.05,
@@ -3886,6 +4522,12 @@
   "h": 134,
   "issn": "0732-8893",
   "updated": "2026-12-14"
+ },
+ "Diagn Progn Res": {
+  "if": 6.42,
+  "h": 37,
+  "issn": "2397-7523",
+  "updated": "2026-12-28"
  },
  "Diagnosis (Berl)": {
   "if": 2.12,
@@ -3923,6 +4565,12 @@
   "issn": "0730-4625",
   "updated": "2026-11-30"
  },
+ "Dis Esophagus": {
+  "if": 0.62,
+  "h": 98,
+  "issn": "1120-8694",
+  "updated": "2026-12-28"
+ },
  "Dis Mon": {
   "if": 1.74,
   "h": 80,
@@ -3946,6 +4594,12 @@
   "h": 89,
   "issn": "1935-7893",
   "updated": "2026-11-23"
+ },
+ "Disasters": {
+  "if": 4.2,
+  "h": 131,
+  "issn": "0361-3666",
+  "updated": "2026-12-28"
  },
  "Discov Med": {
   "if": 3.2,
@@ -4043,6 +4697,12 @@
   "issn": "2589-5370",
   "updated": "2026-11-30"
  },
+ "EJHaem": {
+  "if": 1.54,
+  "h": 25,
+  "issn": "2688-6146",
+  "updated": "2026-12-28"
+ },
  "EJIFCC": {
   "if": 0.0,
   "h": 12,
@@ -4121,6 +4781,12 @@
   "issn": "2045-7758",
   "updated": "2026-11-23"
  },
+ "Ecology": {
+  "if": 4.3,
+  "h": 561,
+  "issn": "0012-9658",
+  "updated": "2026-12-28"
+ },
  "Ecotoxicol Environ Saf": {
   "if": 7.98,
   "h": 256,
@@ -4138,6 +4804,12 @@
   "h": 36,
   "issn": "1110-2608",
   "updated": "2026-11-30"
+ },
+ "Einstein (Sao Paulo)": {
+  "if": 1.49,
+  "h": 77,
+  "issn": "1679-4508",
+  "updated": "2026-12-28"
  },
  "Electronics (Basel)": {
   "if": 5.69,
@@ -4205,6 +4877,12 @@
   "issn": "0160-9327",
   "updated": "2026-11-30"
  },
+ "Endocr Metab Immune Disord Drug Targets": {
+  "if": 2.27,
+  "h": 75,
+  "issn": "1871-5303",
+  "updated": "2026-12-28"
+ },
  "Endocr Pract": {
   "if": 1.35,
   "h": 134,
@@ -4265,6 +4943,12 @@
   "issn": "0091-6765",
   "updated": "2026-12-21"
  },
+ "Environ Health Prev Med": {
+  "if": 3.76,
+  "h": 90,
+  "issn": "1342-078X",
+  "updated": "2026-12-28"
+ },
  "Environ Int": {
   "if": 12.0,
   "h": 358,
@@ -4294,6 +4978,12 @@
   "h": 637,
   "issn": "0013-936X",
   "updated": "2026-11-23"
+ },
+ "Epidemiol Psychiatr Sci": {
+  "if": 6.82,
+  "h": 113,
+  "issn": "2045-7960",
+  "updated": "2026-12-28"
  },
  "Epidemiol Rev": {
   "if": 10.22,
@@ -4409,6 +5099,12 @@
   "issn": "1018-8827",
   "updated": "2026-11-30"
  },
+ "Eur Clin Respir J": {
+  "if": 2.5,
+  "h": 36,
+  "issn": "2001-8525",
+  "updated": "2026-12-28"
+ },
  "Eur Geriatr Med": {
   "if": 4.33,
   "h": 73,
@@ -4462,6 +5158,12 @@
   "h": 59,
   "issn": "2058-1742",
   "updated": "2026-11-23"
+ },
+ "Eur J Anaesthesiol": {
+  "if": 5.47,
+  "h": 128,
+  "issn": "0265-0215",
+  "updated": "2026-12-28"
  },
  "Eur J Appl Physiol": {
   "if": 3.51,
@@ -4564,6 +5266,12 @@
   "h": 193,
   "issn": "1351-5101",
   "updated": "2026-12-07"
+ },
+ "Eur J Nucl Med Mol Imaging": {
+  "if": 6.28,
+  "h": 240,
+  "issn": "1619-7070",
+  "updated": "2026-12-28"
  },
  "Eur J Obstet Gynecol Reprod Biol": {
   "if": 2.25,
@@ -4745,11 +5453,23 @@
   "issn": "1367-6539",
   "updated": "2026-12-14"
  },
+ "Evid Based Pract Child Adolesc Ment Health": {
+  "if": 1.67,
+  "h": 28,
+  "issn": "2379-4925",
+  "updated": "2026-12-28"
+ },
  "Evidance Health Sci": {
   "if": 0.0,
   "h": 1,
   "issn": "3122-3354",
   "updated": "2026-12-21"
+ },
+ "Evolution": {
+  "if": 3.15,
+  "h": 374,
+  "issn": "0014-3820",
+  "updated": "2026-12-28"
  },
  "Exp Brain Res": {
   "if": 2.99,
@@ -4787,6 +5507,12 @@
   "issn": "1792-0981",
   "updated": "2026-12-07"
  },
+ "Expert Opin Drug Saf": {
+  "if": 3.46,
+  "h": 120,
+  "issn": "1474-0338",
+  "updated": "2026-12-28"
+ },
  "Expert Opin Pharmacother": {
   "if": 4.08,
   "h": 128,
@@ -4798,6 +5524,18 @@
   "h": 140,
   "issn": "1478-7210",
   "updated": "2026-11-23"
+ },
+ "Expert Rev Cardiovasc Ther": {
+  "if": 3.3,
+  "h": 82,
+  "issn": "1477-9072",
+  "updated": "2026-12-28"
+ },
+ "Expert Rev Gastroenterol Hepatol": {
+  "if": 4.13,
+  "h": 92,
+  "issn": "1747-4124",
+  "updated": "2026-12-28"
  },
  "Expert Rev Hematol": {
   "if": 3.15,
@@ -4817,11 +5555,23 @@
   "issn": "1473-7175",
   "updated": "2026-11-23"
  },
+ "Expert Rev Respir Med": {
+  "if": 4.03,
+  "h": 84,
+  "issn": "1747-6348",
+  "updated": "2026-12-28"
+ },
  "Explor Res Clin Soc Pharm": {
   "if": 4.27,
   "h": 34,
   "issn": "2667-2766",
   "updated": "2026-11-23"
+ },
+ "Exploration (Beijing)": {
+  "if": 22.94,
+  "h": 93,
+  "issn": "2766-2098",
+  "updated": "2026-12-28"
  },
  "Eye (Lond)": {
   "if": 3.88,
@@ -4852,6 +5602,12 @@
   "h": 10,
   "issn": "2159-3000",
   "updated": "2026-11-30"
+ },
+ "Facial Plast Surg": {
+  "if": 1.95,
+  "h": 75,
+  "issn": "0736-6825",
+  "updated": "2026-12-28"
  },
  "Facial Plast Surg Aesthet Med": {
   "if": 1.81,
@@ -4948,6 +5704,12 @@
   "h": 74,
   "issn": "1268-7731",
   "updated": "2026-12-14"
+ },
+ "Forensic Sci Int": {
+  "if": 3.39,
+  "h": 201,
+  "issn": "0379-0738",
+  "updated": "2026-12-28"
  },
  "Forensic Sci Med Pathol": {
   "if": 2.0,
@@ -5075,6 +5837,12 @@
   "issn": "2813-4338",
   "updated": "2026-12-14"
  },
+ "Front Neuroergon": {
+  "if": 4.35,
+  "h": 30,
+  "issn": "2673-6195",
+  "updated": "2026-12-28"
+ },
  "Front Neurol": {
   "if": 4.19,
   "h": 180,
@@ -5171,6 +5939,12 @@
   "issn": "2296-9144",
   "updated": "2026-12-14"
  },
+ "Front Sleep": {
+  "if": 2.56,
+  "h": 18,
+  "issn": "2813-2890",
+  "updated": "2026-12-28"
+ },
  "Front Sociol": {
   "if": 4.93,
   "h": 71,
@@ -5225,6 +5999,12 @@
   "issn": "0767-3981",
   "updated": "2026-12-21"
  },
+ "Fungal Genet Biol": {
+  "if": 3.02,
+  "h": 169,
+  "issn": "1087-1845",
+  "updated": "2026-12-28"
+ },
  "Future Cardiol": {
   "if": 1.34,
   "h": 54,
@@ -5236,6 +6016,12 @@
   "h": 45,
   "issn": "2514-6645",
   "updated": "2026-11-30"
+ },
+ "Future Med Chem": {
+  "if": 3.47,
+  "h": 119,
+  "issn": "1756-8919",
+  "updated": "2026-12-28"
  },
  "G Ital Cardiol (Rome)": {
   "if": 0.55,
@@ -5255,6 +6041,12 @@
   "issn": "2366-5017",
   "updated": "2026-12-21"
  },
+ "Gac Sanit": {
+  "if": 2.75,
+  "h": 104,
+  "issn": "0213-9111",
+  "updated": "2026-12-28"
+ },
  "Gait Posture": {
   "if": 1.74,
   "h": 250,
@@ -5267,11 +6059,29 @@
   "issn": "2322-2379",
   "updated": "2026-12-21"
  },
+ "Gan To Kagaku Ryoho": {
+  "if": 0.0,
+  "h": 10,
+  "issn": "0385-0684",
+  "updated": "2026-12-28"
+ },
  "Gastro Hep Adv": {
   "if": 1.99,
   "h": 25,
   "issn": "2772-5723",
   "updated": "2026-11-23"
+ },
+ "Gastroenterol Hepatol (N Y)": {
+  "if": 0.0,
+  "h": 0,
+  "issn": "1554-7914",
+  "updated": "2026-12-28"
+ },
+ "Gastroenterol Res Pract": {
+  "if": 2.06,
+  "h": 89,
+  "issn": "1687-6121",
+  "updated": "2026-12-28"
  },
  "Gels": {
   "if": 7.93,
@@ -5375,6 +6185,12 @@
   "issn": "0941-3790",
   "updated": "2026-11-30"
  },
+ "Gland Surg": {
+  "if": 2.31,
+  "h": 61,
+  "issn": "2227-684X",
+  "updated": "2026-12-28"
+ },
  "Glob Cardiol Sci Pract": {
   "if": 2.15,
   "h": 45,
@@ -5387,11 +6203,23 @@
   "issn": "1654-9880",
   "updated": "2026-11-30"
  },
+ "Glob Health Sci Pract": {
+  "if": 4.13,
+  "h": 72,
+  "issn": "2169-575X",
+  "updated": "2026-12-28"
+ },
  "Glob Heart": {
   "if": 8.47,
   "h": 80,
   "issn": "2211-8160",
   "updated": "2026-12-14"
+ },
+ "Glob Pediatr Health": {
+  "if": 2.05,
+  "h": 49,
+  "issn": "2333-794X",
+  "updated": "2026-12-28"
  },
  "Glob Public Health": {
   "if": 3.95,
@@ -5531,6 +6359,12 @@
   "issn": "1386-9620",
   "updated": "2026-11-30"
  },
+ "Health Care Manage Rev": {
+  "if": 3.54,
+  "h": 104,
+  "issn": "0361-6274",
+  "updated": "2026-12-28"
+ },
  "Health Care Sci": {
   "if": 7.71,
   "h": 23,
@@ -5567,17 +6401,35 @@
   "issn": "2047-2501",
   "updated": "2026-12-07"
  },
+ "Health Info Libr J": {
+  "if": 1.82,
+  "h": 72,
+  "issn": "1471-1834",
+  "updated": "2026-12-28"
+ },
  "Health Justice": {
   "if": 4.08,
   "h": 44,
   "issn": "2194-7899",
   "updated": "2026-11-23"
  },
+ "Health Place": {
+  "if": 5.66,
+  "h": 202,
+  "issn": "1353-8292",
+  "updated": "2026-12-28"
+ },
  "Health Policy": {
   "if": 6.08,
   "h": 182,
   "issn": "0168-8510",
   "updated": "2026-11-23"
+ },
+ "Health Policy Plan": {
+  "if": 5.19,
+  "h": 179,
+  "issn": "0268-1080",
+  "updated": "2026-12-28"
  },
  "Health Promot Chronic Dis Prev Can": {
   "if": 3.0,
@@ -5590,6 +6442,18 @@
   "h": 291,
   "issn": "0278-6133",
   "updated": "2026-11-23"
+ },
+ "Health Psychol Rep": {
+  "if": 2.66,
+  "h": 33,
+  "issn": "2353-5571",
+  "updated": "2026-12-28"
+ },
+ "Health SA": {
+  "if": 2.83,
+  "h": 51,
+  "issn": "1025-9848",
+  "updated": "2026-12-28"
  },
  "Health Sci Rep": {
   "if": 4.42,
@@ -5747,6 +6611,12 @@
   "issn": "0363-0269",
   "updated": "2026-12-21"
  },
+ "Hepatol Commun": {
+  "if": 6.42,
+  "h": 88,
+  "issn": "2471-254X",
+  "updated": "2026-12-28"
+ },
  "Hepatology": {
   "if": 13.38,
   "h": 505,
@@ -5765,6 +6635,12 @@
   "issn": "0018-1994",
   "updated": "2026-11-30"
  },
+ "Hip Int": {
+  "if": 1.56,
+  "h": 67,
+  "issn": "1120-7000",
+  "updated": "2026-12-28"
+ },
  "Hosp Pediatr": {
   "if": 2.21,
   "h": 60,
@@ -5777,17 +6653,35 @@
   "issn": "0018-5787",
   "updated": "2026-11-23"
  },
+ "Hosp Pract (1995)": {
+  "if": 1.68,
+  "h": 52,
+  "issn": "2154-8331",
+  "updated": "2026-12-28"
+ },
  "Hosp Top": {
   "if": 1.38,
   "h": 43,
   "issn": "0018-5868",
   "updated": "2026-11-23"
  },
+ "Hu Li Za Zhi": {
+  "if": 0.61,
+  "h": 22,
+  "issn": "3105-1049",
+  "updated": "2026-12-28"
+ },
  "Hum Factors": {
   "if": 5.32,
   "h": 233,
   "issn": "0018-7208",
   "updated": "2026-12-14"
+ },
+ "Hum Immunol": {
+  "if": 0.89,
+  "h": 136,
+  "issn": "0198-8859",
+  "updated": "2026-12-28"
  },
  "Hum Resour Health": {
   "if": 8.79,
@@ -5831,6 +6725,12 @@
   "issn": "2168-2194",
   "updated": "2026-12-21"
  },
+ "IEEE Open J Eng Med Biol": {
+  "if": 4.39,
+  "h": 37,
+  "issn": "2644-1276",
+  "updated": "2026-12-28"
+ },
  "IEEE Rev Biomed Eng": {
   "if": 24.31,
   "h": 112,
@@ -5843,11 +6743,23 @@
   "issn": "0018-9294",
   "updated": "2026-12-21"
  },
+ "IEEE Trans Cybern": {
+  "if": 11.94,
+  "h": 257,
+  "issn": "2168-2267",
+  "updated": "2026-12-28"
+ },
  "IEEE Trans Image Process": {
   "if": 17.54,
   "h": 420,
   "issn": "1057-7149",
   "updated": "2026-11-30"
+ },
+ "IEEE Trans Med Imaging": {
+  "if": 14.47,
+  "h": 352,
+  "issn": "0278-0062",
+  "updated": "2026-12-28"
  },
  "IEEE Trans Neural Syst Rehabil Eng": {
   "if": 8.94,
@@ -5897,6 +6809,12 @@
   "issn": "3005-7590",
   "updated": "2026-12-14"
  },
+ "ISA Trans": {
+  "if": 7.0,
+  "h": 147,
+  "issn": "0019-0578",
+  "updated": "2026-12-28"
+ },
  "Ibrain": {
   "if": 3.43,
   "h": 19,
@@ -5908,6 +6826,12 @@
   "h": 17,
   "issn": "0019-1442",
   "updated": "2026-11-30"
+ },
+ "Immunol Res": {
+  "if": 3.12,
+  "h": 132,
+  "issn": "0257-277X",
+  "updated": "2026-12-28"
  },
  "Implement Sci Commun": {
   "if": 4.55,
@@ -5975,6 +6899,12 @@
   "issn": "0301-4738",
   "updated": "2026-12-07"
  },
+ "Indian J Orthop": {
+  "if": 2.16,
+  "h": 78,
+  "issn": "0019-5413",
+  "updated": "2026-12-28"
+ },
  "Indian J Otolaryngol Head Neck Surg": {
   "if": 0.84,
   "h": 62,
@@ -5993,6 +6923,12 @@
   "issn": "0970-0358",
   "updated": "2026-11-30"
  },
+ "Indian J Psychiatry": {
+  "if": 3.21,
+  "h": 110,
+  "issn": "0019-5545",
+  "updated": "2026-12-28"
+ },
  "Indian J Psychol Med": {
   "if": 2.48,
   "h": 80,
@@ -6004,6 +6940,12 @@
   "h": 58,
   "issn": "0019-557X",
   "updated": "2026-11-30"
+ },
+ "Indian J Radiol Imaging": {
+  "if": 1.52,
+  "h": 64,
+  "issn": "0970-2016",
+  "updated": "2026-12-28"
  },
  "Indian J Thorac Cardiovasc Surg": {
   "if": 0.74,
@@ -6040,6 +6982,12 @@
   "h": 115,
   "issn": "2374-4243",
   "updated": "2026-11-23"
+ },
+ "Infect Dis Health": {
+  "if": 1.15,
+  "h": 33,
+  "issn": "2468-0451",
+  "updated": "2026-12-28"
  },
  "Infect Dis Model": {
   "if": 4.34,
@@ -6094,6 +7042,12 @@
   "h": 127,
   "issn": "0300-8126",
   "updated": "2026-12-07"
+ },
+ "Inflamm Bowel Dis": {
+  "if": 3.4,
+  "h": 228,
+  "issn": "1078-0998",
+  "updated": "2026-12-28"
  },
  "Influenza Other Respir Viruses": {
   "if": 3.95,
@@ -6263,6 +7217,12 @@
   "issn": "2772-4875",
   "updated": "2026-12-07"
  },
+ "Int J Cardiol Congenit Heart Dis": {
+  "if": 2.34,
+  "h": 21,
+  "issn": "2666-6685",
+  "updated": "2026-12-28"
+ },
  "Int J Cardiol Heart Vasc": {
   "if": 3.35,
   "h": 55,
@@ -6293,6 +7253,12 @@
   "issn": "0946-1965",
   "updated": "2026-12-21"
  },
+ "Int J Clin Trials": {
+  "if": 0.64,
+  "h": 19,
+  "issn": "2349-3240",
+  "updated": "2026-12-28"
+ },
  "Int J Colorectal Dis": {
   "if": 3.58,
   "h": 136,
@@ -6304,6 +7270,18 @@
   "h": 97,
   "issn": "1861-6410",
   "updated": "2026-12-21"
+ },
+ "Int J Crit Illn Inj Sci": {
+  "if": 1.47,
+  "h": 53,
+  "issn": "2229-5151",
+  "updated": "2026-12-28"
+ },
+ "Int J Dermatol": {
+  "if": 1.87,
+  "h": 158,
+  "issn": "0011-9059",
+  "updated": "2026-12-28"
  },
  "Int J Drug Policy": {
   "if": 4.83,
@@ -6358,6 +7336,18 @@
   "h": 208,
   "issn": "0885-6230",
   "updated": "2026-12-14"
+ },
+ "Int J Gynaecol Obstet": {
+  "if": 3.27,
+  "h": 181,
+  "issn": "0020-7292",
+  "updated": "2026-12-28"
+ },
+ "Int J Gynecol Cancer": {
+  "if": 0.84,
+  "h": 136,
+  "issn": "1048-891X",
+  "updated": "2026-12-28"
  },
  "Int J Health Care Qual Assur": {
   "if": 4.8,
@@ -6467,6 +7457,12 @@
   "issn": "1176-9114",
   "updated": "2026-11-23"
  },
+ "Int J Nephrol Renovasc Dis": {
+  "if": 3.92,
+  "h": 61,
+  "issn": "1178-7058",
+  "updated": "2026-12-28"
+ },
  "Int J Nurs Pract": {
   "if": 3.87,
   "h": 118,
@@ -6496,6 +7492,18 @@
   "h": 78,
   "issn": "1232-1087",
   "updated": "2026-12-14"
+ },
+ "Int J Occup Saf Ergon": {
+  "if": 2.76,
+  "h": 84,
+  "issn": "1080-3548",
+  "updated": "2026-12-28"
+ },
+ "Int J Older People Nurs": {
+  "if": 2.84,
+  "h": 75,
+  "issn": "1748-3735",
+  "updated": "2026-12-28"
  },
  "Int J Oral Maxillofac Surg": {
   "if": 0.84,
@@ -6527,6 +7535,12 @@
   "issn": "2399-4908",
   "updated": "2026-12-14"
  },
+ "Int J Prev Med": {
+  "if": 2.26,
+  "h": 70,
+  "issn": "2008-7802",
+  "updated": "2026-12-28"
+ },
  "Int J Psychiatry Med": {
   "if": 2.56,
   "h": 105,
@@ -6551,17 +7565,41 @@
   "issn": "0955-3002",
   "updated": "2026-11-23"
  },
+ "Int J Radiat Oncol Biol Phys": {
+  "if": 1.09,
+  "h": 366,
+  "issn": "0360-3016",
+  "updated": "2026-12-28"
+ },
+ "Int J Rheum Dis": {
+  "if": 1.49,
+  "h": 84,
+  "issn": "1756-1841",
+  "updated": "2026-12-28"
+ },
  "Int J STD AIDS": {
   "if": 2.0,
   "h": 103,
   "issn": "0956-4624",
   "updated": "2026-12-21"
  },
+ "Int J Soc Determinants Health Health Serv": {
+  "if": 3.78,
+  "h": 20,
+  "issn": "2755-1938",
+  "updated": "2026-12-28"
+ },
  "Int J Soc Psychiatry": {
   "if": 3.85,
   "h": 133,
   "issn": "0020-7640",
   "updated": "2026-12-07"
+ },
+ "Int J Spine Surg": {
+  "if": 2.56,
+  "h": 55,
+  "issn": "2211-4599",
+  "updated": "2026-12-28"
  },
  "Int J Sports Phys Ther": {
   "if": 3.66,
@@ -6587,11 +7625,23 @@
   "issn": "2210-2612",
   "updated": "2026-11-23"
  },
+ "Int J Surg Pathol": {
+  "if": 1.18,
+  "h": 69,
+  "issn": "1066-8969",
+  "updated": "2026-12-28"
+ },
  "Int J Womens Health": {
   "if": 4.13,
   "h": 111,
   "issn": "1179-1411",
   "updated": "2026-12-14"
+ },
+ "Int J Yoga Therap": {
+  "if": 1.69,
+  "h": 38,
+  "issn": "1531-2054",
+  "updated": "2026-12-28"
  },
  "Int Marit Health": {
   "if": 1.83,
@@ -6610,6 +7660,12 @@
   "h": 123,
   "issn": "0020-8132",
   "updated": "2026-12-14"
+ },
+ "Int Ophthalmol": {
+  "if": 2.31,
+  "h": 85,
+  "issn": "0165-5701",
+  "updated": "2026-12-28"
  },
  "Int Orthop": {
   "if": 2.93,
@@ -6701,6 +7757,12 @@
   "issn": "1591-0199",
   "updated": "2026-11-23"
  },
+ "Interv Pain Med": {
+  "if": 1.14,
+  "h": 16,
+  "issn": "2772-5944",
+  "updated": "2026-12-28"
+ },
  "Interv Radiol (Higashimatsuyama)": {
   "if": 1.49,
   "h": 13,
@@ -6713,6 +7775,12 @@
   "issn": "0021-1265",
   "updated": "2026-11-23"
  },
+ "Ir J Psychol Med": {
+  "if": 1.31,
+  "h": 52,
+  "issn": "0790-9667",
+  "updated": "2026-12-28"
+ },
  "Ir Med J": {
   "if": 0.0,
   "h": 11,
@@ -6724,6 +7792,12 @@
   "h": 38,
   "issn": "1735-4668",
   "updated": "2026-12-07"
+ },
+ "Iran J Nurs Midwifery Res": {
+  "if": 2.87,
+  "h": 59,
+  "issn": "1735-9066",
+  "updated": "2026-12-28"
  },
  "Iran J Otorhinolaryngol": {
   "if": 0.0,
@@ -6821,6 +7895,12 @@
   "issn": "1088-4602",
   "updated": "2026-11-23"
  },
+ "J Adolesc": {
+  "if": 4.88,
+  "h": 242,
+  "issn": "0140-1971",
+  "updated": "2026-12-28"
+ },
  "J Adolesc Health": {
   "if": 2.89,
   "h": 288,
@@ -6880,6 +7960,12 @@
   "h": 15,
   "issn": "0090-7421",
   "updated": "2026-11-30"
+ },
+ "J Alzheimers Dis Rep": {
+  "if": 4.25,
+  "h": 45,
+  "issn": "2542-4823",
+  "updated": "2026-12-28"
  },
  "J Am Acad Child Adolesc Psychiatry": {
   "if": 0.53,
@@ -6947,6 +8033,12 @@
   "issn": "0744-8481",
   "updated": "2026-12-21"
  },
+ "J Am Coll Radiol": {
+  "if": 3.37,
+  "h": 117,
+  "issn": "1546-1440",
+  "updated": "2026-12-28"
+ },
  "J Am Coll Surg": {
   "if": 1.37,
   "h": 250,
@@ -6995,6 +8087,18 @@
   "issn": "1930-8264",
   "updated": "2026-12-07"
  },
+ "J Am Psychoanal Assoc": {
+  "if": 0.39,
+  "h": 111,
+  "issn": "0003-0651",
+  "updated": "2026-12-28"
+ },
+ "J Am Soc Mass Spectrom": {
+  "if": 2.96,
+  "h": 179,
+  "issn": "1044-0305",
+  "updated": "2026-12-28"
+ },
  "J Am Vet Med Assoc": {
   "if": 2.19,
   "h": 206,
@@ -7013,11 +8117,23 @@
   "issn": "0146-4760",
   "updated": "2026-12-07"
  },
+ "J Anat": {
+  "if": 2.19,
+  "h": 181,
+  "issn": "0021-8782",
+  "updated": "2026-12-28"
+ },
  "J Anesth Analg Crit Care": {
   "if": 5.32,
   "h": 31,
   "issn": "2731-3786",
   "updated": "2026-11-23"
+ },
+ "J Anesth Transl Med": {
+  "if": 1.85,
+  "h": 10,
+  "issn": "2957-3912",
+  "updated": "2026-12-28"
  },
  "J Anim Ecol": {
   "if": 3.94,
@@ -7048,6 +8164,12 @@
   "h": 125,
   "issn": "1360-2322",
   "updated": "2026-12-07"
+ },
+ "J Appl Stat": {
+  "if": 1.61,
+  "h": 107,
+  "issn": "0266-4763",
+  "updated": "2026-12-28"
  },
  "J Appl Toxicol": {
   "if": 3.57,
@@ -7115,17 +8237,35 @@
   "issn": "1094-3412",
   "updated": "2026-11-23"
  },
+ "J Behav Med": {
+  "if": 3.62,
+  "h": 194,
+  "issn": "0160-7715",
+  "updated": "2026-12-28"
+ },
  "J Biol Chem": {
   "if": 2.21,
   "h": 844,
   "issn": "0021-9258",
   "updated": "2026-11-23"
  },
+ "J Biomech": {
+  "if": 3.77,
+  "h": 362,
+  "issn": "0021-9290",
+  "updated": "2026-12-28"
+ },
  "J Biomed Inform": {
   "if": 8.86,
   "h": 189,
   "issn": "1532-0464",
   "updated": "2026-12-21"
+ },
+ "J Biomed Semantics": {
+  "if": 6.56,
+  "h": 67,
+  "issn": "2041-1480",
+  "updated": "2026-12-28"
  },
  "J Bodyw Mov Ther": {
   "if": 2.17,
@@ -7145,11 +8285,29 @@
   "issn": "0101-2800",
   "updated": "2026-12-07"
  },
+ "J Brown Hosp Med": {
+  "if": 0.8,
+  "h": 12,
+  "issn": "2994-5593",
+  "updated": "2026-12-28"
+ },
  "J Burn Care Res": {
   "if": 0.95,
   "h": 101,
   "issn": "1559-047X",
   "updated": "2026-11-23"
+ },
+ "J Bus Contin Emer Plan": {
+  "if": 0.95,
+  "h": 32,
+  "issn": "1749-9216",
+  "updated": "2026-12-28"
+ },
+ "J Cachexia Sarcopenia Muscle": {
+  "if": 10.32,
+  "h": 162,
+  "issn": "2190-5991",
+  "updated": "2026-12-28"
  },
  "J Cancer Res Clin Oncol": {
   "if": 4.01,
@@ -7174,6 +8332,12 @@
   "h": 89,
   "issn": "0914-5087",
   "updated": "2026-11-30"
+ },
+ "J Cardiol Cases": {
+  "if": 0.68,
+  "h": 21,
+  "issn": "1878-5409",
+  "updated": "2026-12-28"
  },
  "J Cardiothorac Surg": {
   "if": 2.15,
@@ -7265,11 +8429,23 @@
   "issn": "0021-9630",
   "updated": "2026-12-21"
  },
+ "J Child Sex Abus": {
+  "if": 2.39,
+  "h": 93,
+  "issn": "1053-8712",
+  "updated": "2026-12-28"
+ },
  "J Chin Med Assoc": {
   "if": 2.61,
   "h": 70,
   "issn": "1726-4901",
   "updated": "2026-12-07"
+ },
+ "J Chiropr Med": {
+  "if": 1.52,
+  "h": 49,
+  "issn": "1556-3707",
+  "updated": "2026-12-28"
  },
  "J Chromatogr B Analyt Technol Biomed Life Sci": {
   "if": 2.69,
@@ -7319,6 +8495,12 @@
   "issn": "1524-6175",
   "updated": "2026-12-21"
  },
+ "J Clin Imaging Sci": {
+  "if": 1.82,
+  "h": 46,
+  "issn": "2156-5597",
+  "updated": "2026-12-28"
+ },
  "J Clin Lab Anal": {
   "if": 2.49,
   "h": 91,
@@ -7336,6 +8518,12 @@
   "h": 75,
   "issn": "1918-3003",
   "updated": "2026-12-07"
+ },
+ "J Clin Microbiol": {
+  "if": 5.18,
+  "h": 404,
+  "issn": "0095-1137",
+  "updated": "2026-12-28"
  },
  "J Clin Monit Comput": {
   "if": 3.49,
@@ -7379,11 +8567,29 @@
   "issn": "0160-6689",
   "updated": "2026-12-07"
  },
+ "J Clin Psychol": {
+  "if": 3.89,
+  "h": 236,
+  "issn": "0021-9762",
+  "updated": "2026-12-28"
+ },
  "J Clin Psychopharmacol": {
   "if": 1.68,
   "h": 175,
   "issn": "0271-0749",
   "updated": "2026-11-23"
+ },
+ "J Clin Rheumatol": {
+  "if": 1.42,
+  "h": 83,
+  "issn": "1076-1608",
+  "updated": "2026-12-28"
+ },
+ "J Clin Transl Sci": {
+  "if": 1.16,
+  "h": 51,
+  "issn": "2059-8661",
+  "updated": "2026-12-28"
  },
  "J Clin Ultrasound": {
   "if": 1.31,
@@ -7402,6 +8608,12 @@
   "h": 4,
   "issn": "2960-110X",
   "updated": "2026-12-07"
+ },
+ "J Coll Physicians Surg Pak": {
+  "if": 1.01,
+  "h": 37,
+  "issn": "1022-386X",
+  "updated": "2026-12-28"
  },
  "J Colloid Interface Sci": {
   "if": 9.9,
@@ -7498,6 +8710,12 @@
   "h": 45,
   "issn": "2452-2325",
   "updated": "2026-11-23"
+ },
+ "J Dent Anesth Pain Med": {
+  "if": 3.17,
+  "h": 42,
+  "issn": "2383-9309",
+  "updated": "2026-12-28"
  },
  "J Dent Child (Chic)": {
   "if": 0.0,
@@ -7648,6 +8866,12 @@
   "h": 123,
   "issn": "0917-5040",
   "updated": "2026-11-30"
+ },
+ "J Epidemiol Community Health": {
+  "if": 1.45,
+  "h": 286,
+  "issn": "0143-005X",
+  "updated": "2026-12-28"
  },
  "J Epidemiol Glob Health": {
   "if": 5.74,
@@ -7805,17 +9029,53 @@
   "issn": "0884-8734",
   "updated": "2026-11-23"
  },
+ "J Geriatr Cardiol": {
+  "if": 3.21,
+  "h": 52,
+  "issn": "1671-5411",
+  "updated": "2026-12-28"
+ },
+ "J Geriatr Emerg Med": {
+  "if": 0.96,
+  "h": 7,
+  "issn": "2694-4715",
+  "updated": "2026-12-28"
+ },
  "J Geriatr Oncol": {
   "if": 1.17,
   "h": 79,
   "issn": "1879-4068",
   "updated": "2026-12-07"
  },
+ "J Geriatr Phys Ther": {
+  "if": 1.93,
+  "h": 80,
+  "issn": "1539-8412",
+  "updated": "2026-12-28"
+ },
+ "J Gerontol A Biol Sci Med Sci": {
+  "if": 4.97,
+  "h": 302,
+  "issn": "1079-5006",
+  "updated": "2026-12-28"
+ },
  "J Gerontol Nurs": {
   "if": 1.54,
   "h": 92,
   "issn": "0098-9134",
   "updated": "2026-12-21"
+ },
+ "J Glaucoma": {
+  "if": 2.42,
+  "h": 128,
+  "issn": "1057-0829",
+  "updated": "2026-12-28"
+ },
+ "J Glob Antimicrob Resist": {
+  "if": 2.69,
+  "h": 79,
+  "issn": "2213-7165",
+  "updated": "2026-12-28"
  },
  "J Glob Health": {
   "if": 7.11,
@@ -7907,6 +9167,12 @@
   "issn": "1477-7266",
   "updated": "2026-12-21"
  },
+ "J Health Psychol": {
+  "if": 3.07,
+  "h": 171,
+  "issn": "1359-1053",
+  "updated": "2026-12-28"
+ },
  "J Health Serv Res Policy": {
   "if": 3.43,
   "h": 115,
@@ -7930,6 +9196,24 @@
   "h": 23,
   "issn": "2603-6479",
   "updated": "2026-11-23"
+ },
+ "J Healthc Risk Manag": {
+  "if": 0.7,
+  "h": 33,
+  "issn": "1074-4797",
+  "updated": "2026-12-28"
+ },
+ "J Hematop": {
+  "if": 0.95,
+  "h": 25,
+  "issn": "1865-5785",
+  "updated": "2026-12-28"
+ },
+ "J Hist Med Allied Sci": {
+  "if": 0.7,
+  "h": 71,
+  "issn": "0022-5045",
+  "updated": "2026-12-28"
  },
  "J Hosp Infect": {
   "if": 3.76,
@@ -7997,6 +9281,12 @@
   "issn": "1341-321X",
   "updated": "2026-11-30"
  },
+ "J Infect Dis": {
+  "if": 4.66,
+  "h": 398,
+  "issn": "0022-1899",
+  "updated": "2026-12-28"
+ },
  "J Infect Public Health": {
   "if": 5.9,
   "h": 111,
@@ -8027,6 +9317,12 @@
   "issn": "2156-3977",
   "updated": "2026-11-23"
  },
+ "J Insect Sci": {
+  "if": 2.96,
+  "h": 91,
+  "issn": "1536-2442",
+  "updated": "2026-12-28"
+ },
  "J Int Adv Otol": {
   "if": 1.53,
   "h": 37,
@@ -8044,6 +9340,12 @@
   "h": 194,
   "issn": "1355-6177",
   "updated": "2026-11-30"
+ },
+ "J Int Soc Sports Nutr": {
+  "if": 7.9,
+  "h": 116,
+  "issn": "1550-2783",
+  "updated": "2026-12-28"
  },
  "J Integr Neurosci": {
   "if": 4.2,
@@ -8093,6 +9395,12 @@
   "issn": "1042-3931",
   "updated": "2026-12-21"
  },
+ "J Investig Med": {
+  "if": 2.3,
+  "h": 94,
+  "issn": "1081-5589",
+  "updated": "2026-12-28"
+ },
  "J Investig Med High Impact Case Rep": {
   "if": 1.17,
   "h": 35,
@@ -8122,6 +9430,12 @@
   "h": 9,
   "issn": "2951-0805",
   "updated": "2026-12-14"
+ },
+ "J Man Manip Ther": {
+  "if": 2.67,
+  "h": 77,
+  "issn": "1066-9817",
+  "updated": "2026-12-28"
  },
  "J Manag Care Spec Pharm": {
   "if": 3.6,
@@ -8213,6 +9527,18 @@
   "issn": "0022-2615",
   "updated": "2026-12-07"
  },
+ "J Med Radiat Sci": {
+  "if": 2.03,
+  "h": 48,
+  "issn": "2051-3895",
+  "updated": "2026-12-28"
+ },
+ "J Med Surg Public Health": {
+  "if": 23.45,
+  "h": 33,
+  "issn": "2949-916X",
+  "updated": "2026-12-28"
+ },
  "J Med Syst": {
   "if": 12.25,
   "h": 155,
@@ -8237,6 +9563,12 @@
   "issn": "0146-6615",
   "updated": "2026-11-23"
  },
+ "J Microbiol Immunol Infect": {
+  "if": 4.16,
+  "h": 94,
+  "issn": "1684-1182",
+  "updated": "2026-12-28"
+ },
  "J Midwifery Womens Health": {
   "if": 2.85,
   "h": 114,
@@ -8248,6 +9580,12 @@
   "h": 26,
   "issn": "2368-7924",
   "updated": "2026-11-23"
+ },
+ "J Minim Access Surg": {
+  "if": 1.36,
+  "h": 52,
+  "issn": "1998-3921",
+  "updated": "2026-12-28"
  },
  "J Mol Diagn": {
   "if": 3.18,
@@ -8273,6 +9611,18 @@
   "issn": "1178-2390",
   "updated": "2026-11-23"
  },
+ "J Mycol Med": {
+  "if": 2.65,
+  "h": 64,
+  "issn": "1156-5233",
+  "updated": "2026-12-28"
+ },
+ "J Nanobiotechnology": {
+  "if": 16.69,
+  "h": 186,
+  "issn": "1477-3155",
+  "updated": "2026-12-28"
+ },
  "J Natl Compr Canc Netw": {
   "if": 8.35,
   "h": 206,
@@ -8284,6 +9634,12 @@
   "h": 80,
   "issn": "0027-9684",
   "updated": "2026-12-07"
+ },
+ "J Neonatal Perinatal Med": {
+  "if": 1.26,
+  "h": 42,
+  "issn": "1878-4429",
+  "updated": "2026-12-28"
  },
  "J Nepal Health Res Counc": {
   "if": 1.23,
@@ -8345,6 +9701,12 @@
   "issn": "0022-3050",
   "updated": "2026-12-21"
  },
+ "J Neurol Phys Ther": {
+  "if": 3.01,
+  "h": 91,
+  "issn": "1557-0576",
+  "updated": "2026-12-28"
+ },
  "J Neurol Sci": {
   "if": 0.9,
   "h": 234,
@@ -8356,6 +9718,18 @@
   "h": 93,
   "issn": "1070-8022",
   "updated": "2026-12-07"
+ },
+ "J Neuroradiol": {
+  "if": 1.16,
+  "h": 61,
+  "issn": "0150-9861",
+  "updated": "2026-12-28"
+ },
+ "J Neurosci": {
+  "if": 5.0,
+  "h": 710,
+  "issn": "0270-6474",
+  "updated": "2026-12-28"
  },
  "J Neurosurg": {
   "if": 3.76,
@@ -8429,6 +9803,12 @@
   "issn": "1682-3141",
   "updated": "2026-12-21"
  },
+ "J Nutr Health Aging": {
+  "if": 5.2,
+  "h": 140,
+  "issn": "1279-7707",
+  "updated": "2026-12-28"
+ },
  "J Obstet Gynaecol Can": {
   "if": 1.19,
   "h": 119,
@@ -8458,6 +9838,12 @@
   "h": 180,
   "issn": "1076-2752",
   "updated": "2026-12-21"
+ },
+ "J Occup Health": {
+  "if": 5.23,
+  "h": 108,
+  "issn": "1341-9145",
+  "updated": "2026-12-28"
  },
  "J Occup Med Toxicol": {
   "if": 6.71,
@@ -8495,6 +9881,18 @@
   "issn": "2250-0685",
   "updated": "2026-12-21"
  },
+ "J Orthop Exp Innov": {
+  "if": 0.82,
+  "h": 11,
+  "issn": "2691-6541",
+  "updated": "2026-12-28"
+ },
+ "J Orthop Rep": {
+  "if": 0.73,
+  "h": 13,
+  "issn": "2773-157X",
+  "updated": "2026-12-28"
+ },
  "J Orthop Sci": {
   "if": 1.79,
   "h": 110,
@@ -8524,6 +9922,12 @@
   "h": 200,
   "issn": "0890-5339",
   "updated": "2026-11-23"
+ },
+ "J Orthop Traumatol": {
+  "if": 5.93,
+  "h": 78,
+  "issn": "1590-9921",
+  "updated": "2026-12-28"
  },
  "J Osteopath Med": {
   "if": 1.67,
@@ -8620,6 +10024,12 @@
   "h": 128,
   "issn": "0021-7557",
   "updated": "2026-11-30"
+ },
+ "J Pediatr Adolesc Gynecol": {
+  "if": 0.87,
+  "h": 101,
+  "issn": "1083-3188",
+  "updated": "2026-12-28"
  },
  "J Pediatr Clin Pract": {
   "if": 1.31,
@@ -8831,6 +10241,12 @@
   "issn": "1741-3842",
   "updated": "2026-11-30"
  },
+ "J Public Health Afr": {
+  "if": 2.89,
+  "h": 42,
+  "issn": "2038-9922",
+  "updated": "2026-12-28"
+ },
  "J Public Health Manag Pract": {
   "if": 1.58,
   "h": 85,
@@ -8873,11 +10289,29 @@
   "issn": "0743-684X",
   "updated": "2026-12-21"
  },
+ "J Rehabil Med": {
+  "if": 3.54,
+  "h": 164,
+  "issn": "1650-1977",
+  "updated": "2026-12-28"
+ },
+ "J Relig Health": {
+  "if": 3.51,
+  "h": 117,
+  "issn": "0022-4197",
+  "updated": "2026-12-28"
+ },
  "J Reprod Infertil": {
   "if": 2.9,
   "h": 26,
   "issn": "2228-5482",
   "updated": "2026-12-21"
+ },
+ "J Res Med Sci": {
+  "if": 2.49,
+  "h": 61,
+  "issn": "1735-1995",
+  "updated": "2026-12-28"
  },
  "J Res Nurs": {
   "if": 1.86,
@@ -8951,6 +10385,12 @@
   "issn": "0022-4510",
   "updated": "2026-12-14"
  },
+ "J Soc Cardiovasc Angiogr Interv": {
+  "if": 1.25,
+  "h": 37,
+  "issn": "2772-9303",
+  "updated": "2026-12-28"
+ },
  "J Spec Oper Med": {
   "if": 0.94,
   "h": 39,
@@ -8992,6 +10432,12 @@
   "h": 277,
   "issn": "1064-8011",
   "updated": "2026-12-07"
+ },
+ "J Stroke": {
+  "if": 9.9,
+  "h": 84,
+  "issn": "2287-6391",
+  "updated": "2026-12-28"
  },
  "J Stroke Cerebrovasc Dis": {
   "if": 2.4,
@@ -9059,11 +10505,23 @@
   "issn": "2072-1439",
   "updated": "2026-12-14"
  },
+ "J Thromb Haemost": {
+  "if": 4.83,
+  "h": 263,
+  "issn": "1538-7836",
+  "updated": "2026-12-28"
+ },
  "J Tissue Viability": {
   "if": 3.64,
   "h": 67,
   "issn": "0965-206X",
   "updated": "2026-11-23"
+ },
+ "J Toxicol": {
+  "if": 4.37,
+  "h": 70,
+  "issn": "1687-8191",
+  "updated": "2026-12-28"
  },
  "J Transl Med": {
   "if": 10.7,
@@ -9101,6 +10559,18 @@
   "issn": "1195-1982",
   "updated": "2026-11-23"
  },
+ "J Trop Pediatr": {
+  "if": 1.69,
+  "h": 90,
+  "issn": "0142-6338",
+  "updated": "2026-12-28"
+ },
+ "J Ultrason": {
+  "if": 2.13,
+  "h": 38,
+  "issn": "2084-8404",
+  "updated": "2026-12-28"
+ },
  "J Ultrasound": {
   "if": 2.27,
   "h": 59,
@@ -9131,6 +10601,12 @@
   "issn": "1129-7298",
   "updated": "2026-12-07"
  },
+ "J Vasc Nurs": {
+  "if": 1.29,
+  "h": 43,
+  "issn": "1062-0303",
+  "updated": "2026-12-28"
+ },
  "J Vasc Surg": {
   "if": 1.1,
   "h": 288,
@@ -9142,6 +10618,12 @@
   "h": 23,
   "issn": "2468-4287",
   "updated": "2026-11-23"
+ },
+ "J Venom Anim Toxins Incl Trop Dis": {
+  "if": 3.43,
+  "h": 65,
+  "issn": "1678-9180",
+  "updated": "2026-12-28"
  },
  "J Vet Emerg Crit Care (San Antonio)": {
   "if": 1.71,
@@ -9167,6 +10649,12 @@
   "issn": "0892-1997",
   "updated": "2026-12-07"
  },
+ "J West Afr Coll Surg": {
+  "if": 1.65,
+  "h": 16,
+  "issn": "2276-6944",
+  "updated": "2026-12-28"
+ },
  "J Womens Health (Larchmt)": {
   "if": 2.39,
   "h": 159,
@@ -9178,6 +10666,12 @@
   "h": 112,
   "issn": "0969-0700",
   "updated": "2026-12-14"
+ },
+ "J Wound Ostomy Continence Nurs": {
+  "if": 1.69,
+  "h": 94,
+  "issn": "1071-5754",
+  "updated": "2026-12-28"
  },
  "J Xenobiot": {
   "if": 6.87,
@@ -9275,6 +10769,12 @@
   "issn": "2168-6149",
   "updated": "2026-11-30"
  },
+ "JAMA Oncol": {
+  "if": 10.69,
+  "h": 265,
+  "issn": "2374-2437",
+  "updated": "2026-12-28"
+ },
  "JAMA Pediatr": {
   "if": 6.95,
   "h": 323,
@@ -9323,6 +10823,12 @@
   "issn": "2160-2204",
   "updated": "2026-12-21"
  },
+ "JBJS Rev": {
+  "if": 4.03,
+  "h": 66,
+  "issn": "2329-9185",
+  "updated": "2026-12-28"
+ },
  "JCEM Case Rep": {
   "if": 1.09,
   "h": 14,
@@ -9352,6 +10858,12 @@
   "h": 6,
   "issn": "2773-2320",
   "updated": "2026-12-21"
+ },
+ "JGH Open": {
+  "if": 2.17,
+  "h": 42,
+  "issn": "2397-9070",
+  "updated": "2026-12-28"
  },
  "JHEP Rep": {
   "if": 7.73,
@@ -9383,6 +10895,18 @@
   "issn": "2817-1705",
   "updated": "2026-11-30"
  },
+ "JMIR Aging": {
+  "if": 7.56,
+  "h": 58,
+  "issn": "2561-7605",
+  "updated": "2026-12-28"
+ },
+ "JMIR Cardio": {
+  "if": 4.11,
+  "h": 34,
+  "issn": "2561-1011",
+  "updated": "2026-12-28"
+ },
  "JMIR Diabetes": {
   "if": 4.59,
   "h": 40,
@@ -9400,6 +10924,12 @@
   "h": 65,
   "issn": "2292-9495",
   "updated": "2026-11-23"
+ },
+ "JMIR Infodemiology": {
+  "if": 6.62,
+  "h": 31,
+  "issn": "2564-1891",
+  "updated": "2026-12-28"
  },
  "JMIR Med Educ": {
   "if": 21.74,
@@ -9491,6 +11021,12 @@
   "issn": "2352-5878",
   "updated": "2026-12-07"
  },
+ "JSAMS Plus": {
+  "if": 1.75,
+  "h": 12,
+  "issn": "2772-6967",
+  "updated": "2026-12-28"
+ },
  "JSES Int": {
   "if": 1.7,
   "h": 35,
@@ -9508,6 +11044,18 @@
   "h": 28,
   "issn": "2666-2736",
   "updated": "2026-12-07"
+ },
+ "Jpn J Infect Dis": {
+  "if": 1.45,
+  "h": 81,
+  "issn": "1344-6304",
+  "updated": "2026-12-28"
+ },
+ "Jpn J Radiol": {
+  "if": 5.74,
+  "h": 63,
+  "issn": "1867-1071",
+  "updated": "2026-12-28"
  },
  "Jt Comm J Qual Patient Saf": {
   "if": 2.06,
@@ -9545,6 +11093,12 @@
   "issn": "0022-9032",
   "updated": "2026-11-30"
  },
+ "Kardiologiia": {
+  "if": 1.27,
+  "h": 36,
+  "issn": "0022-9040",
+  "updated": "2026-12-28"
+ },
  "Kathmandu Univ Med J (KUMJ)": {
   "if": 1.09,
   "h": 47,
@@ -9562,6 +11116,12 @@
   "h": 51,
   "issn": "2590-0595",
   "updated": "2026-11-30"
+ },
+ "Kidney360": {
+  "if": 2.83,
+  "h": 51,
+  "issn": "2641-7650",
+  "updated": "2026-12-28"
  },
  "Klin Monbl Augenheilkd": {
   "if": 0.79,
@@ -9605,6 +11165,12 @@
   "issn": "2234-8999",
   "updated": "2026-12-21"
  },
+ "Korean J Radiol": {
+  "if": 5.1,
+  "h": 107,
+  "issn": "1229-6929",
+  "updated": "2026-12-28"
+ },
  "Kurume Med J": {
   "if": 0.57,
   "h": 32,
@@ -9628,6 +11194,12 @@
   "h": 10,
   "issn": "0023-7205",
   "updated": "2026-11-23"
+ },
+ "Lancet": {
+  "if": 20.23,
+  "h": 1318,
+  "issn": "0140-6736",
+  "updated": "2026-12-28"
  },
  "Lancet Child Adolesc Health": {
   "if": 6.24,
@@ -9689,6 +11261,12 @@
   "issn": "2213-2600",
   "updated": "2026-11-23"
  },
+ "Lancet Rheumatol": {
+  "if": 14.07,
+  "h": 92,
+  "issn": "2665-9913",
+  "updated": "2026-12-28"
+ },
  "Langenbecks Arch Surg": {
   "if": 2.96,
   "h": 123,
@@ -9718,6 +11296,12 @@
   "h": 69,
   "issn": "1751-1879",
   "updated": "2026-12-21"
+ },
+ "Learn Health Syst": {
+  "if": 2.74,
+  "h": 41,
+  "issn": "2379-6146",
+  "updated": "2026-12-28"
  },
  "Leg Med (Tokyo)": {
   "if": 1.95,
@@ -9754,6 +11338,12 @@
   "h": 49,
   "issn": "2214-5524",
   "updated": "2026-12-21"
+ },
+ "Linacre Q": {
+  "if": 0.53,
+  "h": 32,
+  "issn": "0024-3639",
+  "updated": "2026-12-28"
  },
  "Lit Med": {
   "if": 0.12,
@@ -9839,11 +11429,23 @@
   "issn": "2051-6347",
   "updated": "2026-12-07"
  },
+ "Mater Sociomed": {
+  "if": 2.17,
+  "h": 58,
+  "issn": "1512-7680",
+  "updated": "2026-12-28"
+ },
  "Mater Today Bio": {
   "if": 12.31,
   "h": 109,
   "issn": "2590-0064",
   "updated": "2026-12-14"
+ },
+ "Materials (Basel)": {
+  "if": 4.69,
+  "h": 281,
+  "issn": "1996-1944",
+  "updated": "2026-12-28"
  },
  "Matern Child Health J": {
   "if": 2.99,
@@ -9886,6 +11488,12 @@
   "h": 36,
   "issn": "1933-6586",
   "updated": "2026-11-23"
+ },
+ "Med Anthropol Q": {
+  "if": 0.84,
+  "h": 116,
+  "issn": "0745-5194",
+  "updated": "2026-12-28"
  },
  "Med Arch": {
   "if": 2.45,
@@ -9947,6 +11555,12 @@
   "issn": "1840-0132",
   "updated": "2026-11-30"
  },
+ "Med Health Care Philos": {
+  "if": 5.54,
+  "h": 89,
+  "issn": "1386-7423",
+  "updated": "2026-12-28"
+ },
  "Med Int (Lond)": {
   "if": 2.42,
   "h": 17,
@@ -9959,6 +11573,12 @@
   "issn": "2173-5727",
   "updated": "2026-11-23"
  },
+ "Med J (Ft Sam Houst Tex)": {
+  "if": 0.0,
+  "h": 0,
+  "issn": "2694-3581",
+  "updated": "2026-12-28"
+ },
  "Med J Armed Forces India": {
   "if": 1.11,
   "h": 77,
@@ -9970,6 +11590,12 @@
   "h": 276,
   "issn": "0025-729X",
   "updated": "2026-11-23"
+ },
+ "Med J Islam Repub Iran": {
+  "if": 1.7,
+  "h": 50,
+  "issn": "1016-1430",
+  "updated": "2026-12-28"
  },
  "Med J Malaysia": {
   "if": 0.0,
@@ -10012,6 +11638,12 @@
   "h": 27,
   "issn": "2375-1916",
   "updated": "2026-12-14"
+ },
+ "Med Rev (2021)": {
+  "if": 7.37,
+  "h": 35,
+  "issn": "2749-9642",
+  "updated": "2026-12-28"
  },
  "Med Sci (Basel)": {
   "if": 8.49,
@@ -10060,6 +11692,18 @@
   "h": 48,
   "issn": "2374-8265",
   "updated": "2026-11-23"
+ },
+ "MedEdPublish (2016)": {
+  "if": 1.49,
+  "h": 38,
+  "issn": "2312-7996",
+  "updated": "2026-12-28"
+ },
+ "Medeni Med J": {
+  "if": 1.98,
+  "h": 23,
+  "issn": "2149-4606",
+  "updated": "2026-12-28"
  },
  "Mediators Inflamm": {
   "if": 5.81,
@@ -10114,6 +11758,12 @@
   "h": 44,
   "issn": "2409-9279",
   "updated": "2026-12-21"
+ },
+ "Mhealth": {
+  "if": 5.35,
+  "h": 52,
+  "issn": "2306-9740",
+  "updated": "2026-12-28"
  },
  "Microbiome": {
   "if": 16.8,
@@ -10193,11 +11843,23 @@
   "issn": "2724-5691",
   "updated": "2026-11-30"
  },
+ "Minerva Urol Nephrol": {
+  "if": 3.93,
+  "h": 40,
+  "issn": "2724-6051",
+  "updated": "2026-12-28"
+ },
  "Mo Med": {
   "if": 0.0,
   "h": 32,
   "issn": "0026-6620",
   "updated": "2026-12-21"
+ },
+ "Mol Biol Evol": {
+  "if": 8.02,
+  "h": 345,
+  "issn": "0737-4038",
+  "updated": "2026-12-28"
  },
  "Mol Clin Oncol": {
   "if": 2.47,
@@ -10216,6 +11878,12 @@
   "h": 158,
   "issn": "1096-7192",
   "updated": "2026-11-23"
+ },
+ "Mol Med": {
+  "if": 9.72,
+  "h": 171,
+  "issn": "1076-1551",
+  "updated": "2026-12-28"
  },
  "Mol Med Rep": {
   "if": 4.66,
@@ -10367,6 +12035,24 @@
   "issn": "2516-0230",
   "updated": "2026-12-07"
  },
+ "Narra J": {
+  "if": 4.9,
+  "h": 33,
+  "issn": "2807-2618",
+  "updated": "2026-12-28"
+ },
+ "Nat Biomed Eng": {
+  "if": 21.67,
+  "h": 213,
+  "issn": "2157-846X",
+  "updated": "2026-12-28"
+ },
+ "Nat Chem": {
+  "if": 18.54,
+  "h": 379,
+  "issn": "1755-4330",
+  "updated": "2026-12-28"
+ },
  "Nat Commun": {
   "if": 20.72,
   "h": 795,
@@ -10384,6 +12070,12 @@
   "h": 816,
   "issn": "1078-8956",
   "updated": "2026-11-30"
+ },
+ "Nat Ment Health": {
+  "if": 7.59,
+  "h": 49,
+  "issn": "2731-6076",
+  "updated": "2026-12-28"
  },
  "Nat Rev Urol": {
   "if": 5.81,
@@ -10451,17 +12143,35 @@
   "issn": "1526-9906",
   "updated": "2026-12-14"
  },
+ "Nepal J Ophthalmol": {
+  "if": 0.42,
+  "h": 30,
+  "issn": "2072-6805",
+  "updated": "2026-12-28"
+ },
  "Nephrol Nurs J": {
   "if": 0.71,
   "h": 19,
   "issn": "1526-744X",
   "updated": "2026-11-23"
  },
+ "Nephrol Ther": {
+  "if": 0.58,
+  "h": 40,
+  "issn": "1769-7255",
+  "updated": "2026-12-28"
+ },
  "Nephrology (Carlton)": {
   "if": 1.64,
   "h": 100,
   "issn": "1320-5358",
   "updated": "2026-11-23"
+ },
+ "Nervenarzt": {
+  "if": 1.24,
+  "h": 73,
+  "issn": "0028-2804",
+  "updated": "2026-12-28"
  },
  "Neural Regen Res": {
   "if": 5.91,
@@ -10493,6 +12203,12 @@
   "issn": "0969-9961",
   "updated": "2026-12-21"
  },
+ "Neurochirurgie": {
+  "if": 1.54,
+  "h": 49,
+  "issn": "0028-3770",
+  "updated": "2026-12-28"
+ },
  "Neurocrit Care": {
   "if": 4.0,
   "h": 127,
@@ -10523,11 +12239,29 @@
   "issn": "1941-8744",
   "updated": "2026-11-30"
  },
+ "Neuroimage": {
+  "if": 7.17,
+  "h": 568,
+  "issn": "1053-8119",
+  "updated": "2026-12-28"
+ },
+ "Neurol Clin": {
+  "if": 3.88,
+  "h": 141,
+  "issn": "0733-8619",
+  "updated": "2026-12-28"
+ },
  "Neurol Clin Pract": {
   "if": 3.79,
   "h": 64,
   "issn": "2163-0402",
   "updated": "2026-11-23"
+ },
+ "Neurol Educ": {
+  "if": 1.57,
+  "h": 12,
+  "issn": "2771-9979",
+  "updated": "2026-12-28"
  },
  "Neurol Genet": {
   "if": 3.01,
@@ -10547,6 +12281,12 @@
   "issn": "2035-8385",
   "updated": "2026-12-07"
  },
+ "Neurol Med Chir (Tokyo)": {
+  "if": 2.19,
+  "h": 89,
+  "issn": "0470-8105",
+  "updated": "2026-12-28"
+ },
  "Neurol Res": {
   "if": 2.21,
   "h": 113,
@@ -10564,6 +12304,12 @@
   "h": 123,
   "issn": "1590-1874",
   "updated": "2026-11-23"
+ },
+ "Neurol Ther": {
+  "if": 5.42,
+  "h": 64,
+  "issn": "2193-6536",
+  "updated": "2026-12-28"
  },
  "Neurologia (Engl Ed)": {
   "if": 2.89,
@@ -10588,6 +12334,12 @@
   "h": 50,
   "issn": "2054-2577",
   "updated": "2026-11-23"
+ },
+ "Neuroophthalmology": {
+  "if": 0.9,
+  "h": 43,
+  "issn": "0165-8107",
+  "updated": "2026-12-28"
  },
  "Neuropsychiatr Dis Treat": {
   "if": 4.18,
@@ -10643,11 +12395,23 @@
   "issn": "0733-2467",
   "updated": "2026-12-07"
  },
+ "New Microbes New Infect": {
+  "if": 1.86,
+  "h": 66,
+  "issn": "2052-2975",
+  "updated": "2026-12-28"
+ },
  "New Microbiol": {
   "if": 0.0,
   "h": 11,
   "issn": "1121-7138",
   "updated": "2026-11-23"
+ },
+ "Next Res": {
+  "if": 3.29,
+  "h": 27,
+  "issn": "3050-4759",
+  "updated": "2026-12-28"
  },
  "Niger J Clin Pract": {
   "if": 1.64,
@@ -10715,6 +12479,18 @@
   "issn": "2536-4553",
   "updated": "2026-11-23"
  },
+ "Npj Health Syst": {
+  "if": 4.5,
+  "h": 19,
+  "issn": "3005-1959",
+  "updated": "2026-12-28"
+ },
+ "Nucleic Acids Res": {
+  "if": 18.24,
+  "h": 906,
+  "issn": "0305-1048",
+  "updated": "2026-12-28"
+ },
  "Nurs Clin North Am": {
   "if": 1.45,
   "h": 75,
@@ -10763,6 +12539,12 @@
   "issn": "2054-1058",
   "updated": "2026-11-23"
  },
+ "Nurs Outlook": {
+  "if": 3.94,
+  "h": 118,
+  "issn": "0029-6554",
+  "updated": "2026-12-28"
+ },
  "Nurs Philos": {
   "if": 2.69,
   "h": 83,
@@ -10780,6 +12562,12 @@
   "h": 192,
   "issn": "0029-6562",
   "updated": "2026-12-14"
+ },
+ "Nurs Womens Health": {
+  "if": 1.07,
+  "h": 42,
+  "issn": "1751-4851",
+  "updated": "2026-12-28"
  },
  "Nurse Educ Pract": {
   "if": 7.17,
@@ -10883,6 +12671,12 @@
   "issn": "0962-7480",
   "updated": "2026-11-30"
  },
+ "Occup Ther Health Care": {
+  "if": 1.14,
+  "h": 50,
+  "issn": "0738-0577",
+  "updated": "2026-12-28"
+ },
  "Ochsner J": {
   "if": 2.31,
   "h": 38,
@@ -10943,11 +12737,29 @@
   "issn": "2391-5463",
   "updated": "2026-12-21"
  },
+ "Open Res Eur": {
+  "if": 2.33,
+  "h": 38,
+  "issn": "2732-5121",
+  "updated": "2026-12-28"
+ },
  "Open Respir Arch": {
   "if": 1.51,
   "h": 18,
   "issn": "2659-6636",
   "updated": "2026-12-07"
+ },
+ "Ophthalmic Epidemiol": {
+  "if": 1.99,
+  "h": 101,
+  "issn": "0928-6586",
+  "updated": "2026-12-28"
+ },
+ "Ophthalmic Plast Reconstr Surg": {
+  "if": 1.39,
+  "h": 98,
+  "issn": "0740-9303",
+  "updated": "2026-12-28"
  },
  "Ophthalmol Sci": {
   "if": 5.42,
@@ -10966,6 +12778,18 @@
   "h": 371,
   "issn": "1094-4087",
   "updated": "2026-12-21"
+ },
+ "Oral Dis": {
+  "if": 3.54,
+  "h": 159,
+  "issn": "1354-523X",
+  "updated": "2026-12-28"
+ },
+ "Oral Maxillofac Surg": {
+  "if": 2.59,
+  "h": 71,
+  "issn": "1865-1550",
+  "updated": "2026-12-28"
  },
  "Org Lett": {
   "if": 4.86,
@@ -11002,6 +12826,12 @@
   "h": 58,
   "issn": "2035-8164",
   "updated": "2026-11-23"
+ },
+ "Orthop Surg": {
+  "if": 3.28,
+  "h": 67,
+  "issn": "1757-7853",
+  "updated": "2026-12-28"
  },
  "Orthop Traumatol Surg Res": {
   "if": 2.53,
@@ -11075,11 +12905,23 @@
   "issn": "2772-6282",
   "updated": "2026-12-21"
  },
+ "PLOS Digit Health": {
+  "if": 13.54,
+  "h": 68,
+  "issn": "2767-3170",
+  "updated": "2026-12-28"
+ },
  "PLOS Glob Public Health": {
   "if": 4.37,
   "h": 64,
   "issn": "2767-3375",
   "updated": "2026-11-23"
+ },
+ "PLOS Ment Health": {
+  "if": 3.21,
+  "h": 21,
+  "issn": "2837-8156",
+  "updated": "2026-12-28"
  },
  "PLoS Med": {
   "if": 11.67,
@@ -11123,6 +12965,12 @@
   "issn": "2369-8543",
   "updated": "2026-12-14"
  },
+ "Pac Symp Biocomput": {
+  "if": 0.0,
+  "h": 3,
+  "issn": "2335-6928",
+  "updated": "2026-12-28"
+ },
  "Paediatr Anaesth": {
   "if": 1.34,
   "h": 133,
@@ -11134,6 +12982,18 @@
   "h": 96,
   "issn": "1205-7088",
   "updated": "2026-11-23"
+ },
+ "Paediatr Int Child Health": {
+  "if": 2.39,
+  "h": 52,
+  "issn": "2046-9047",
+  "updated": "2026-12-28"
+ },
+ "Paediatr Neonatal Pain": {
+  "if": 2.69,
+  "h": 22,
+  "issn": "2637-3807",
+  "updated": "2026-12-28"
  },
  "Paediatr Respir Rev": {
   "if": 4.39,
@@ -11171,6 +13031,12 @@
   "issn": "2768-5152",
   "updated": "2026-12-21"
  },
+ "Pain Physician": {
+  "if": 3.85,
+  "h": 137,
+  "issn": "1533-3159",
+  "updated": "2026-12-28"
+ },
  "Pain Rep": {
   "if": 5.23,
   "h": 68,
@@ -11183,6 +13049,12 @@
   "issn": "1203-6765",
   "updated": "2026-12-07"
  },
+ "Pain Ther": {
+  "if": 6.01,
+  "h": 66,
+  "issn": "2193-8237",
+  "updated": "2026-12-28"
+ },
  "Pak J Med Sci": {
   "if": 2.25,
   "h": 86,
@@ -11194,6 +13066,12 @@
   "h": 47,
   "issn": "1011-601X",
   "updated": "2026-11-30"
+ },
+ "Palliat Care Soc Pract": {
+  "if": 4.43,
+  "h": 33,
+  "issn": "2632-3524",
+  "updated": "2026-12-28"
  },
  "Palliat Med": {
   "if": 8.27,
@@ -11218,6 +13096,18 @@
   "h": 149,
   "issn": "0885-3177",
   "updated": "2026-12-14"
+ },
+ "Pancreatology": {
+  "if": 0.89,
+  "h": 117,
+  "issn": "1424-3903",
+  "updated": "2026-12-28"
+ },
+ "Paramedicine": {
+  "if": 3.0,
+  "h": 13,
+  "issn": "2753-6386",
+  "updated": "2026-12-28"
  },
  "Parasit Vectors": {
   "if": 4.9,
@@ -11261,6 +13151,12 @@
   "issn": "1177-889X",
   "updated": "2026-11-23"
  },
+ "Patient Relat Outcome Meas": {
+  "if": 3.66,
+  "h": 47,
+  "issn": "1179-271X",
+  "updated": "2026-12-28"
+ },
  "Patient Saf Surg": {
   "if": 5.22,
   "h": 57,
@@ -11272,6 +13168,12 @@
   "h": 158,
   "issn": "1545-5009",
   "updated": "2026-11-30"
+ },
+ "Pediatr Cardiol": {
+  "if": 1.64,
+  "h": 112,
+  "issn": "0172-0643",
+  "updated": "2026-12-28"
  },
  "Pediatr Clin North Am": {
   "if": 2.21,
@@ -11308,6 +13210,12 @@
   "h": 0,
   "issn": "1549-9650",
   "updated": "2026-11-30"
+ },
+ "Pediatr Gastroenterol Hepatol Nutr": {
+  "if": 2.13,
+  "h": 46,
+  "issn": "2234-8840",
+  "updated": "2026-12-28"
  },
  "Pediatr Infect Dis J": {
   "if": 2.05,
@@ -11519,6 +13427,12 @@
   "issn": "2226-4787",
   "updated": "2026-12-14"
  },
+ "Pharmazie": {
+  "if": 0.94,
+  "h": 68,
+  "issn": "0031-7144",
+  "updated": "2026-12-28"
+ },
  "Philos Trans R Soc Lond B Biol Sci": {
   "if": 6.59,
   "h": 466,
@@ -11567,6 +13481,18 @@
   "issn": "1094-8341",
   "updated": "2026-12-21"
  },
+ "Physiol Int": {
+  "if": 2.6,
+  "h": 31,
+  "issn": "2498-602X",
+  "updated": "2026-12-28"
+ },
+ "Physiol Meas": {
+  "if": 3.84,
+  "h": 153,
+  "issn": "0967-3334",
+  "updated": "2026-12-28"
+ },
  "Physiol Rep": {
   "if": 2.45,
   "h": 91,
@@ -11585,11 +13511,35 @@
   "issn": "1548-9221",
   "updated": "2026-12-07"
  },
+ "Physiother Theory Pract": {
+  "if": 2.71,
+  "h": 102,
+  "issn": "0959-3985",
+  "updated": "2026-12-28"
+ },
  "Physiotherapy": {
   "if": 0.86,
   "h": 118,
   "issn": "0031-9406",
   "updated": "2026-12-07"
+ },
+ "PhytoKeys": {
+  "if": 1.99,
+  "h": 46,
+  "issn": "1314-2003",
+  "updated": "2026-12-28"
+ },
+ "Phytomedicine": {
+  "if": 12.44,
+  "h": 198,
+  "issn": "0944-7113",
+  "updated": "2026-12-28"
+ },
+ "Phytother Res": {
+  "if": 8.92,
+  "h": 222,
+  "issn": "0951-418X",
+  "updated": "2026-12-28"
  },
  "Plants (Basel)": {
   "if": 6.5,
@@ -11651,11 +13601,29 @@
   "issn": "1942-7891",
   "updated": "2026-11-30"
  },
+ "Port J Card Thorac Vasc Surg": {
+  "if": 0.52,
+  "h": 8,
+  "issn": "2184-9927",
+  "updated": "2026-12-28"
+ },
  "Port J Public Health": {
   "if": 1.56,
   "h": 21,
   "issn": "2504-3145",
   "updated": "2026-12-07"
+ },
+ "Porto Biomed J": {
+  "if": 2.02,
+  "h": 38,
+  "issn": "2444-8664",
+  "updated": "2026-12-28"
+ },
+ "Postep Psychiatr Neurol": {
+  "if": 2.5,
+  "h": 18,
+  "issn": "1230-2813",
+  "updated": "2026-12-28"
  },
  "Postepy Kardiol Interwencyjnej": {
   "if": 1.46,
@@ -11705,6 +13673,12 @@
   "issn": "1090-3127",
   "updated": "2026-11-23"
  },
+ "Prev Chronic Dis": {
+  "if": 7.07,
+  "h": 131,
+  "issn": "1545-1151",
+  "updated": "2026-12-28"
+ },
  "Prev Med": {
   "if": 4.12,
   "h": 295,
@@ -11722,6 +13696,12 @@
   "h": 147,
   "issn": "1389-4986",
   "updated": "2026-12-21"
+ },
+ "Prev Vet Med": {
+  "if": 3.87,
+  "h": 172,
+  "issn": "0167-5877",
+  "updated": "2026-12-28"
  },
  "Pril (Makedon Akad Nauk Umet Odd Med Nauki)": {
   "if": 1.24,
@@ -11741,6 +13721,12 @@
   "issn": "0869-866X",
   "updated": "2026-12-07"
  },
+ "Proc (Bayl Univ Med Cent)": {
+  "if": 1.26,
+  "h": 69,
+  "issn": "0899-8280",
+  "updated": "2026-12-28"
+ },
  "Proc Annu Int Conf Mob Comput Netw": {
   "if": 6.56,
   "h": 214,
@@ -11759,6 +13745,12 @@
   "issn": "0027-8424",
   "updated": "2026-12-14"
  },
+ "Proc Winter Simul Conf": {
+  "if": 1.58,
+  "h": 120,
+  "issn": "0891-7736",
+  "updated": "2026-12-28"
+ },
  "Prog Brain Res": {
   "if": 1.74,
   "h": 235,
@@ -11770,6 +13762,18 @@
   "h": 205,
   "issn": "0278-5846",
   "updated": "2026-12-14"
+ },
+ "Protein Sci": {
+  "if": 6.27,
+  "h": 270,
+  "issn": "0961-8368",
+  "updated": "2026-12-28"
+ },
+ "Prz Gastroenterol": {
+  "if": 3.01,
+  "h": 42,
+  "issn": "1895-5770",
+  "updated": "2026-12-28"
  },
  "Prz Menopauzalny": {
   "if": 3.85,
@@ -11800,6 +13804,12 @@
   "h": 105,
   "issn": "0033-2720",
   "updated": "2026-12-07"
+ },
+ "Psychiatr Res Clin Pract": {
+  "if": 2.2,
+  "h": 24,
+  "issn": "2575-5609",
+  "updated": "2026-12-28"
  },
  "Psychiatr Serv": {
   "if": 2.61,
@@ -11897,11 +13907,23 @@
   "issn": "0301-0422",
   "updated": "2026-12-21"
  },
+ "Public Health Wkly Rep": {
+  "if": 0.0,
+  "h": 3,
+  "issn": "3092-491X",
+  "updated": "2026-12-28"
+ },
  "Pulm Circ": {
   "if": 2.7,
   "h": 79,
   "issn": "2045-8932",
   "updated": "2026-12-21"
+ },
+ "QJM": {
+  "if": 0.37,
+  "h": 209,
+  "issn": "1460-2393",
+  "updated": "2026-12-28"
  },
  "Qatar Med J": {
   "if": 1.13,
@@ -11945,11 +13967,23 @@
   "issn": "0033-7587",
   "updated": "2026-12-07"
  },
+ "Radiographics": {
+  "if": 2.39,
+  "h": 284,
+  "issn": "0271-5333",
+  "updated": "2026-12-28"
+ },
  "Radiography (Lond)": {
   "if": 3.17,
   "h": 73,
   "issn": "1078-8174",
   "updated": "2026-11-30"
+ },
+ "Radiol Bras": {
+  "if": 2.15,
+  "h": 54,
+  "issn": "0100-3984",
+  "updated": "2026-12-28"
  },
  "Radiol Case Rep": {
   "if": 0.98,
@@ -11974,6 +14008,12 @@
   "h": 60,
   "issn": "1318-2099",
   "updated": "2026-12-21"
+ },
+ "Radiologia (Engl Ed)": {
+  "if": 1.98,
+  "h": 25,
+  "issn": "2173-5107",
+  "updated": "2026-12-28"
  },
  "Radiology": {
   "if": 7.38,
@@ -12034,6 +14074,12 @@
   "h": 12,
   "issn": "2730-9827",
   "updated": "2026-12-14"
+ },
+ "Res Heart Yield Transl Med": {
+  "if": 0.0,
+  "h": 0,
+  "issn": "3092-7587",
+  "updated": "2026-12-28"
  },
  "Res Involv Engagem": {
   "if": 5.46,
@@ -12155,11 +14201,23 @@
   "issn": "0034-7167",
   "updated": "2026-11-23"
  },
+ "Rev Bras Ginecol Obstet": {
+  "if": 3.36,
+  "h": 92,
+  "issn": "0100-7203",
+  "updated": "2026-12-28"
+ },
  "Rev Bras Med Trab": {
   "if": 1.39,
   "h": 46,
   "issn": "1679-4435",
   "updated": "2026-11-23"
+ },
+ "Rev Bras Ortop (Sao Paulo)": {
+  "if": 1.26,
+  "h": 46,
+  "issn": "0102-3616",
+  "updated": "2026-12-28"
  },
  "Rev Cardiovasc Med": {
   "if": 3.19,
@@ -12173,11 +14231,23 @@
   "issn": "2254-8874",
   "updated": "2026-11-23"
  },
+ "Rev Col Bras Cir": {
+  "if": 3.5,
+  "h": 62,
+  "issn": "0100-6991",
+  "updated": "2026-12-28"
+ },
  "Rev Colomb Psiquiatr (Engl Ed)": {
   "if": 1.34,
   "h": 22,
   "issn": "2530-3120",
   "updated": "2026-11-23"
+ },
+ "Rev Endocr Metab Disord": {
+  "if": 11.66,
+  "h": 142,
+  "issn": "1389-9155",
+  "updated": "2026-12-28"
  },
  "Rev Esc Enferm USP": {
   "if": 3.95,
@@ -12227,6 +14297,12 @@
   "issn": "1135-5727",
   "updated": "2026-11-23"
  },
+ "Rev Fac Cien Med Univ Nac Cordoba": {
+  "if": 1.01,
+  "h": 24,
+  "issn": "0014-6722",
+  "updated": "2026-12-28"
+ },
  "Rev Gaucha Enferm": {
   "if": 4.06,
   "h": 101,
@@ -12245,6 +14321,12 @@
   "issn": "0104-1169",
   "updated": "2026-12-14"
  },
+ "Rev Mal Respir": {
+  "if": 0.34,
+  "h": 49,
+  "issn": "0761-8425",
+  "updated": "2026-12-28"
+ },
  "Rev Med Chil": {
   "if": 1.03,
   "h": 89,
@@ -12256,6 +14338,12 @@
   "h": 14,
   "issn": "0443-5117",
   "updated": "2026-12-21"
+ },
+ "Rev Med Interne": {
+  "if": 0.17,
+  "h": 59,
+  "issn": "0248-8663",
+  "updated": "2026-12-28"
  },
  "Rev Med Liege": {
   "if": 0.0,
@@ -12274,6 +14362,12 @@
   "h": 81,
   "issn": "0035-3787",
   "updated": "2026-11-23"
+ },
+ "Rev Panam Salud Publica": {
+  "if": 4.09,
+  "h": 129,
+  "issn": "1020-4989",
+  "updated": "2026-12-28"
  },
  "Rev Paul Pediatr": {
   "if": 3.96,
@@ -12298,6 +14392,12 @@
   "h": 251,
   "issn": "1462-0324",
   "updated": "2026-11-30"
+ },
+ "Rhinology": {
+  "if": 5.84,
+  "h": 75,
+  "issn": "0300-0729",
+  "updated": "2026-12-28"
  },
  "Rinsho Shinkeigaku": {
   "if": 0.34,
@@ -12347,6 +14447,12 @@
   "issn": "2078-6190",
   "updated": "2026-12-14"
  },
+ "S D Med": {
+  "if": 0.0,
+  "h": 2,
+  "issn": "0038-3317",
+  "updated": "2026-12-28"
+ },
  "SA J Radiol": {
   "if": 1.49,
   "h": 24,
@@ -12377,6 +14483,12 @@
   "issn": "2426-8887",
   "updated": "2026-11-23"
  },
+ "SN Compr Clin Med": {
+  "if": 0.7,
+  "h": 45,
+  "issn": "2523-8973",
+  "updated": "2026-12-28"
+ },
  "Sage Open Chronic Dis": {
   "if": 0.0,
   "h": 2,
@@ -12388,6 +14500,18 @@
   "h": 8,
   "issn": "3050-2225",
   "updated": "2026-11-30"
+ },
+ "Sangyo Eiseigaku Zasshi": {
+  "if": 0.5,
+  "h": 22,
+  "issn": "1341-0725",
+  "updated": "2026-12-28"
+ },
+ "Sante Publique": {
+  "if": 0.58,
+  "h": 51,
+  "issn": "0995-3914",
+  "updated": "2026-12-28"
  },
  "Sao Paulo Med J": {
   "if": 2.37,
@@ -12425,6 +14549,12 @@
   "issn": "0036-5513",
   "updated": "2026-12-21"
  },
+ "Scand J Gastroenterol": {
+  "if": 2.27,
+  "h": 183,
+  "issn": "0036-5521",
+  "updated": "2026-12-28"
+ },
  "Scand J Med Sci Sports": {
   "if": 4.71,
   "h": 221,
@@ -12448,6 +14578,12 @@
   "h": 109,
   "issn": "1757-7241",
   "updated": "2026-11-23"
+ },
+ "Scars Burn Heal": {
+  "if": 3.0,
+  "h": 33,
+  "issn": "2059-5131",
+  "updated": "2026-12-28"
  },
  "Schizophr Bull": {
   "if": 5.93,
@@ -12497,6 +14633,12 @@
   "issn": "2045-2322",
   "updated": "2026-11-23"
  },
+ "Sci Total Environ": {
+  "if": 10.03,
+  "h": 539,
+  "issn": "0048-9697",
+  "updated": "2026-12-28"
+ },
  "Sci Transl Med": {
   "if": 17.07,
   "h": 381,
@@ -12526,6 +14668,12 @@
   "h": 55,
   "issn": "1089-2532",
   "updated": "2026-11-30"
+ },
+ "Semin Liver Dis": {
+  "if": 4.79,
+  "h": 179,
+  "issn": "0272-8087",
+  "updated": "2026-12-28"
  },
  "Semin Musculoskelet Radiol": {
   "if": 0.93,
@@ -12568,6 +14716,12 @@
   "h": 149,
   "issn": "0148-5717",
   "updated": "2026-11-23"
+ },
+ "Sheng Li Xue Bao": {
+  "if": 0.0,
+  "h": 15,
+  "issn": "0371-0874",
+  "updated": "2026-12-28"
  },
  "Shock": {
   "if": 2.77,
@@ -12635,6 +14789,12 @@
   "issn": "1613-6810",
   "updated": "2026-11-23"
  },
+ "Soc Cogn Affect Neurosci": {
+  "if": 4.95,
+  "h": 183,
+  "issn": "1749-5016",
+  "updated": "2026-12-28"
+ },
  "Soc Psychiatry Psychiatr Epidemiol": {
   "if": 4.93,
   "h": 228,
@@ -12652,6 +14812,12 @@
   "h": 86,
   "issn": "0098-1389",
   "updated": "2026-11-30"
+ },
+ "Soc Work Public Health": {
+  "if": 1.73,
+  "h": 57,
+  "issn": "1937-190X",
+  "updated": "2026-12-28"
  },
  "Sociol Health Illn": {
   "if": 2.67,
@@ -12737,6 +14903,18 @@
   "issn": "1062-8592",
   "updated": "2026-12-07"
  },
+ "Sports Med Health Sci": {
+  "if": 3.79,
+  "h": 34,
+  "issn": "2666-3376",
+  "updated": "2026-12-28"
+ },
+ "Sports Med Int Open": {
+  "if": 2.21,
+  "h": 29,
+  "issn": "2367-1890",
+  "updated": "2026-12-28"
+ },
  "Sports Med Open": {
   "if": 9.3,
   "h": 98,
@@ -12779,11 +14957,23 @@
   "issn": "2059-8688",
   "updated": "2026-12-07"
  },
+ "Struct Heart": {
+  "if": 2.18,
+  "h": 27,
+  "issn": "2474-8706",
+  "updated": "2026-12-28"
+ },
  "Stud Health Technol Inform": {
   "if": 1.41,
   "h": 80,
   "issn": "0926-9630",
   "updated": "2026-11-30"
+ },
+ "Subst Abuse Rehabil": {
+  "if": 4.77,
+  "h": 53,
+  "issn": "1179-8467",
+  "updated": "2026-12-28"
  },
  "Subst Abuse Treat Prev Policy": {
   "if": 4.98,
@@ -12808,6 +14998,18 @@
   "h": 128,
   "issn": "1082-6084",
   "updated": "2026-11-23"
+ },
+ "Sudan J Paediatr": {
+  "if": 1.04,
+  "h": 18,
+  "issn": "0256-4408",
+  "updated": "2026-12-28"
+ },
+ "Suicide Life Threat Behav": {
+  "if": 3.18,
+  "h": 166,
+  "issn": "0363-0234",
+  "updated": "2026-12-28"
  },
  "Support Care Cancer": {
   "if": 4.15,
@@ -12839,11 +15041,23 @@
   "issn": "2520-8454",
   "updated": "2026-12-21"
  },
+ "Surg Infect (Larchmt)": {
+  "if": 2.02,
+  "h": 97,
+  "issn": "1096-2964",
+  "updated": "2026-12-28"
+ },
  "Surg Neurol Int": {
   "if": 1.46,
   "h": 77,
   "issn": "2152-7806",
   "updated": "2026-11-30"
+ },
+ "Surg Obes Relat Dis": {
+  "if": 0.96,
+  "h": 146,
+  "issn": "1550-7289",
+  "updated": "2026-12-28"
  },
  "Surg Oncol": {
   "if": 2.34,
@@ -12874,6 +15088,12 @@
   "h": 110,
   "issn": "0036-7672",
   "updated": "2026-11-23"
+ },
+ "Syst Rev": {
+  "if": 9.14,
+  "h": 155,
+  "issn": "2046-4053",
+  "updated": "2026-12-28"
  },
  "Taiwan J Obstet Gynecol": {
   "if": 2.24,
@@ -12946,6 +15166,12 @@
   "h": 128,
   "issn": "0163-4356",
   "updated": "2026-11-23"
+ },
+ "Ther Hypothermia Temp Manag": {
+  "if": 1.16,
+  "h": 28,
+  "issn": "2153-7658",
+  "updated": "2026-12-28"
  },
  "Theranostics": {
   "if": 15.64,
@@ -13031,6 +15257,18 @@
   "issn": "1018-8185",
   "updated": "2026-12-07"
  },
+ "Toxicol Appl Pharmacol": {
+  "if": 3.98,
+  "h": 256,
+  "issn": "0041-008X",
+  "updated": "2026-12-28"
+ },
+ "Toxicol Pathol": {
+  "if": 2.72,
+  "h": 155,
+  "issn": "0192-6233",
+  "updated": "2026-12-28"
+ },
  "Toxicol Rep": {
   "if": 6.24,
   "h": 106,
@@ -13048,6 +15286,12 @@
   "h": 203,
   "issn": "0041-0101",
   "updated": "2026-12-07"
+ },
+ "Toxicon X": {
+  "if": 3.76,
+  "h": 34,
+  "issn": "2590-1710",
+  "updated": "2026-12-28"
  },
  "Toxics": {
   "if": 6.62,
@@ -13073,17 +15317,41 @@
   "issn": "0035-9203",
   "updated": "2026-12-21"
  },
+ "Transcult Psychiatry": {
+  "if": 3.28,
+  "h": 115,
+  "issn": "1363-4615",
+  "updated": "2026-12-28"
+ },
  "Transfus Apher Sci": {
   "if": 1.26,
   "h": 83,
   "issn": "1473-0502",
   "updated": "2026-12-21"
  },
+ "Transfus Med": {
+  "if": 1.13,
+  "h": 88,
+  "issn": "0958-7578",
+  "updated": "2026-12-28"
+ },
  "Transfusion": {
   "if": 1.2,
   "h": 206,
   "issn": "0041-1132",
   "updated": "2026-11-23"
+ },
+ "Transl Androl Urol": {
+  "if": 2.13,
+  "h": 72,
+  "issn": "2223-4683",
+  "updated": "2026-12-28"
+ },
+ "Transl Pediatr": {
+  "if": 2.63,
+  "h": 61,
+  "issn": "2224-4336",
+  "updated": "2026-12-28"
  },
  "Transl Psychiatry": {
   "if": 9.82,
@@ -13127,6 +15395,12 @@
   "issn": "1745-6215",
   "updated": "2026-11-23"
  },
+ "Trop Dis Travel Med Vaccines": {
+  "if": 5.02,
+  "h": 40,
+  "issn": "2055-0936",
+  "updated": "2026-12-28"
+ },
  "Trop Doct": {
   "if": 0.86,
   "h": 62,
@@ -13151,6 +15425,12 @@
   "issn": "1360-2276",
   "updated": "2026-11-30"
  },
+ "Tuberc Respir Dis (Seoul)": {
+  "if": 4.49,
+  "h": 52,
+  "issn": "1738-3536",
+  "updated": "2026-12-28"
+ },
  "Tuberk Toraks": {
   "if": 1.24,
   "h": 28,
@@ -13169,6 +15449,18 @@
   "issn": "2667-7466",
   "updated": "2026-12-07"
  },
+ "Turk Arch Pediatr": {
+  "if": 2.74,
+  "h": 30,
+  "issn": "2757-6256",
+  "updated": "2026-12-28"
+ },
+ "Turk Gogus Kalp Damar Cerrahisi Derg": {
+  "if": 0.82,
+  "h": 26,
+  "issn": "1301-5680",
+  "updated": "2026-12-28"
+ },
  "Turk J Anaesthesiol Reanim": {
   "if": 2.03,
   "h": 37,
@@ -13186,6 +15478,12 @@
   "h": 62,
   "issn": "1300-0144",
   "updated": "2026-11-30"
+ },
+ "Turk J Ophthalmol": {
+  "if": 2.15,
+  "h": 37,
+  "issn": "2149-8709",
+  "updated": "2026-12-28"
  },
  "Turk J Pediatr": {
   "if": 1.37,
@@ -13217,6 +15515,12 @@
   "issn": "1016-3190",
   "updated": "2026-12-21"
  },
+ "US Cardiol": {
+  "if": 3.6,
+  "h": 19,
+  "issn": "1758-3896",
+  "updated": "2026-12-28"
+ },
  "Ugeskr Laeger": {
   "if": 0.4,
   "h": 8,
@@ -13228,6 +15532,18 @@
   "h": 10,
   "issn": "1225-505X",
   "updated": "2026-12-07"
+ },
+ "Ulster Med J": {
+  "if": 0.0,
+  "h": 4,
+  "issn": "0041-6193",
+  "updated": "2026-12-28"
+ },
+ "Ultraschall Med": {
+  "if": 0.6,
+  "h": 90,
+  "issn": "0172-4614",
+  "updated": "2026-12-28"
  },
  "Ultrasound": {
   "if": 0.94,
@@ -13264,6 +15580,12 @@
   "h": 45,
   "issn": "1306-696X",
   "updated": "2026-12-14"
+ },
+ "Undersea Hyperb Med": {
+  "if": 0.44,
+  "h": 22,
+  "issn": "1066-2936",
+  "updated": "2026-12-28"
  },
  "Unfallchirurgie (Heidelb)": {
   "if": 0.89,
@@ -13373,6 +15695,12 @@
   "issn": "0195-5616",
   "updated": "2026-12-14"
  },
+ "Vet J": {
+  "if": 3.73,
+  "h": 188,
+  "issn": "1090-0233",
+  "updated": "2026-12-28"
+ },
  "Vet Radiol Ultrasound": {
   "if": 1.34,
   "h": 98,
@@ -13402,6 +15730,12 @@
   "h": 153,
   "issn": "0886-6708",
   "updated": "2026-11-30"
+ },
+ "Virchows Arch": {
+  "if": 3.46,
+  "h": 173,
+  "issn": "0945-6317",
+  "updated": "2026-12-28"
  },
  "Virulence": {
   "if": 8.1,
@@ -13577,6 +15911,12 @@
   "issn": "1948-5182",
   "updated": "2026-12-14"
  },
+ "World J Methodol": {
+  "if": 6.22,
+  "h": 48,
+  "issn": "2222-0682",
+  "updated": "2026-12-28"
+ },
  "World J Nephrol": {
   "if": 6.11,
   "h": 59,
@@ -13631,6 +15971,12 @@
   "issn": "1878-8750",
   "updated": "2026-12-07"
  },
+ "World Psychiatry": {
+  "if": 22.87,
+  "h": 220,
+  "issn": "1723-8617",
+  "updated": "2026-12-28"
+ },
  "Worldviews Evid Based Nurs": {
   "if": 6.02,
   "h": 99,
@@ -13655,11 +16001,29 @@
   "issn": "0513-5796",
   "updated": "2026-11-23"
  },
+ "Z Evid Fortbild Qual Gesundhwes": {
+  "if": 1.76,
+  "h": 48,
+  "issn": "1865-9217",
+  "updated": "2026-12-28"
+ },
  "Z Gastroenterol": {
   "if": 0.18,
   "h": 80,
   "issn": "0044-2771",
   "updated": "2026-12-21"
+ },
+ "Z Geburtshilfe Neonatol": {
+  "if": 0.15,
+  "h": 29,
+  "issn": "0948-2393",
+  "updated": "2026-12-28"
+ },
+ "Z Gerontol Geriatr": {
+  "if": 1.06,
+  "h": 70,
+  "issn": "0948-6704",
+  "updated": "2026-12-28"
  },
  "Z Rheumatol": {
   "if": 1.09,
@@ -13696,6 +16060,12 @@
   "h": 13,
   "issn": "1007-3418",
   "updated": "2026-12-07"
+ },
+ "Zhonghua Jie He He Hu Xi Za Zhi": {
+  "if": 0.0,
+  "h": 11,
+  "issn": "1001-0939",
+  "updated": "2026-12-28"
  },
  "Zhonghua Kou Qiang Yi Xue Za Zhi": {
   "if": 0.0,
@@ -13739,6 +16109,12 @@
   "issn": "0253-3758",
   "updated": "2026-12-21"
  },
+ "Zhonghua Xue Ye Xue Za Zhi": {
+  "if": 0.0,
+  "h": 2,
+  "issn": "0253-2727",
+  "updated": "2026-12-28"
+ },
  "Zhonghua Yi Xue Za Zhi": {
   "if": 0.0,
   "h": 17,
@@ -13751,11 +16127,23 @@
   "issn": "0733-3188",
   "updated": "2026-12-21"
  },
+ "Zookeys": {
+  "if": 1.91,
+  "h": 90,
+  "issn": "1313-2970",
+  "updated": "2026-12-28"
+ },
  "Zool Stud": {
   "if": 0.0,
   "h": 55,
   "issn": "1021-5506",
   "updated": "2026-11-23"
+ },
+ "Zoolog Sci": {
+  "if": 1.2,
+  "h": 87,
+  "issn": "0289-0003",
+  "updated": "2026-12-28"
  },
  "Zootaxa": {
   "if": 1.1,
