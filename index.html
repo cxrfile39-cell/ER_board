@@ -61,6 +61,13 @@ header .views[hidden]{display:none}
 .ecg{display:block;width:100%;height:56px;position:relative;z-index:1}
 .ecg path{fill:none;stroke:var(--mon-green);stroke-width:2;stroke-linejoin:round;filter:drop-shadow(0 0 3px rgba(51,255,136,.8))}
 .ecg .grid{stroke:rgba(51,255,136,.08);stroke-width:1;filter:none}
+.tabs{display:flex;gap:4px;max-width:1200px;margin:0 auto;padding:12px 20px 0;border-bottom:1px solid var(--line)}
+.tabs a.on{margin-bottom:-1px;background:var(--bg) !important}
+.tabs a{text-decoration:none;color:var(--muted);padding:9px 16px;border-radius:10px 10px 0 0;font-weight:700;font-size:.92rem;border:1px solid transparent;border-bottom:none}
+.tabs a.on{background:var(--card);color:var(--ink);border-color:var(--line)}
+.tabs a:not(.on):hover{color:var(--accent)}
+@media (max-width:860px){.tabs{padding:10px 12px 0}.tabs a{padding:8px 11px;font-size:.86rem}}
+.tabs + .wrap{padding-top:14px}
 .chevron{height:10px;background:repeating-linear-gradient(-45deg,#d32f2f 0 14px,#fff 14px 28px)}
 .triage{display:flex;height:4px}.triage i{flex:1}
 .triage i:nth-child(1){background:#d32f2f}.triage i:nth-child(2){background:#f9a825}.triage i:nth-child(3){background:#43a047}.triage i:nth-child(4){background:#1e88e5}.triage i:nth-child(5){background:#212121}
@@ -242,6 +249,10 @@ footer a{color:var(--muted)}
   <div class="chevron" aria-hidden="true"></div>
   <div class="triage" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 </header>
+<nav class="tabs" aria-label="頁面">
+  <a href="./" class="on" aria-current="page">📰 每週文獻</a>
+  <a href="notes.html">📒 次專科重點筆記</a>
+</nav>
 
 <div class="wrap">
   <aside id="aside">

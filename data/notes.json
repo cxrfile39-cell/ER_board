@@ -1,0 +1,1089 @@
+{
+ "updated": "2026-12-30",
+ "version": 1,
+ "categories": [
+  {
+   "id": "general",
+   "name": "General Emergency Medicine",
+   "icon": "🏥",
+   "core": [
+    {
+     "text": "A low HEART score (0–3) in ED chest pain excludes short-term major adverse cardiac events with >98% certainty, supporting a reserved (early discharge) strategy; scores of 7–10 warrant an aggressive approach.",
+     "refs": [
+      {
+       "pmid": "23465250",
+       "label": "Backus et al. Int J Cardiol 2013",
+       "title": "A prospective validation of the HEART score for chest pain patients at the emergency department."
+      }
+     ]
+    },
+    {
+     "text": "The 2023 ESC ACS guideline recommends rapid high-sensitivity troponin rule-in/rule-out algorithms (0 h/1 h preferred; 0 h/2 h as alternative) for suspected NSTE-ACS.",
+     "refs": [
+      {
+       "pmid": "37622654",
+       "label": "Byrne et al. Eur Heart J 2023",
+       "title": "2023 ESC Guidelines for the management of acute coronary syndromes."
+      }
+     ]
+    },
+    {
+     "text": "PERC: in patients with low clinical suspicion of PE, meeting all criteria identified a group with PE prevalence of ~1.4% (sensitivity 96%), so further testing can be avoided.",
+     "refs": [
+      {
+       "pmid": "15304025",
+       "label": "Kline et al. J Thromb Haemost 2004",
+       "title": "Clinical criteria to prevent unnecessary diagnostic testing in emergency department patients with suspected pulmonary embolism."
+      }
+     ]
+    },
+    {
+     "text": "The Canadian CT Head Rule is a highly sensitive decision rule for selecting adults with minor head injury (GCS 13–15) who need CT.",
+     "refs": [
+      {
+       "pmid": "11356436",
+       "label": "Stiell et al. Lancet 2001",
+       "title": "The Canadian CT Head Rule for patients with minor head injury."
+      }
+     ]
+    },
+    {
+     "text": "The Ottawa ankle rules have sensitivity of almost 100% for ankle and mid-foot fractures and can reduce unnecessary radiographs by 30–40%.",
+     "refs": [
+      {
+       "pmid": "12595378",
+       "label": "Bachmann et al. BMJ 2003",
+       "title": "Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot: systematic review."
+      }
+     ]
+    },
+    {
+     "text": "The Canadian Syncope Risk Score stratifies 30-day serious adverse events after ED disposition, helping identify low-risk syncope patients who can be discharged quickly.",
+     "refs": [
+      {
+       "pmid": "27378464",
+       "label": "Thiruganasambandamoorthy et al. CMAJ 2016",
+       "title": "Development of the Canadian Syncope Risk Score to predict serious adverse events after emergency department assessment of syncope."
+      }
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "text": "Meta-analysis (26 studies, 16,571 adults with mTBI): GFAP within 24 h had sensitivity 96% (specificity 36%) for CT-detectable injury; S100B within 6 h 93%; UCH-L1 alone added no advantage.",
+     "refs": [
+      {
+       "pmid": "43167790",
+       "label": "Yang et al. Scand J Trauma Resusc Emerg Med 2026",
+       "title": "Blood biomarkers for computed tomography decision-making in adults with mild traumatic brain injury: a systematic review and meta-analysis of diagnostic accuracy studies."
+      }
+     ]
+    },
+    {
+     "text": "Meta-analysis of 10 RCTs: intranasal opioids gave analgesia comparable to IV morphine at 20 and 30 minutes without more adverse events.",
+     "refs": [
+      {
+       "pmid": "42994114",
+       "label": "Fida et al. J Emerg Med 2026",
+       "title": "Comparative Efficacy and Safety of Intranasal Opioids vs. Intravenous Morphine for Acute Moderate-to-Severe Pain: A Systematic Review and Meta-Analysis of Randomized Controlled Trials."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "critical",
+   "name": "Emergency Critical Care",
+   "icon": "🫀",
+   "core": [
+    {
+     "text": "ADRENAL: in mechanically ventilated septic shock, a continuous hydrocortisone infusion did not lower 90-day mortality versus placebo.",
+     "refs": [
+      {
+       "pmid": "29347874",
+       "label": "Venkatesh et al. N Engl J Med 2018",
+       "title": "Adjunctive Glucocorticoid Therapy in Patients with Septic Shock."
+      }
+     ]
+    },
+    {
+     "text": "SSC 2021: for possible septic shock or high likelihood of sepsis, give antimicrobials immediately (ideally within 1 h); norepinephrine is the first-line vasopressor, the initial MAP target is 65 mmHg, and balanced crystalloids are suggested over saline.",
+     "refs": [
+      {
+       "pmid": "34605781",
+       "label": "Evans et al. Crit Care Med 2021",
+       "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021."
+      }
+     ]
+    },
+    {
+     "text": "Faster completion of the 3-hour sepsis bundle and faster antibiotics—but not faster completion of the initial fluid bolus—were associated with lower risk-adjusted in-hospital mortality.",
+     "refs": [
+      {
+       "pmid": "28528569",
+       "label": "Seymour et al. N Engl J Med 2017",
+       "title": "Time to Treatment and Mortality during Mandated Emergency Care for Sepsis."
+      }
+     ]
+    },
+    {
+     "text": "SMART: in critically ill adults, balanced crystalloids reduced the composite of death, new renal-replacement therapy, or persistent renal dysfunction compared with saline.",
+     "refs": [
+      {
+       "pmid": "29485925",
+       "label": "Semler et al. N Engl J Med 2018",
+       "title": "Balanced Crystalloids versus Saline in Critically Ill Adults."
+      }
+     ]
+    },
+    {
+     "text": "DEVICE: in ED and ICU intubations, video laryngoscopy achieved higher first-attempt success than direct laryngoscopy.",
+     "refs": [
+      {
+       "pmid": "37326325",
+       "label": "Prekker et al. N Engl J Med 2023",
+       "title": "Video versus Direct Laryngoscopy for Tracheal Intubation of Critically Ill Adults."
+      }
+     ]
+    },
+    {
+     "text": "PREOXI: preoxygenation with noninvasive ventilation reduced hypoxemia during emergency intubation compared with an oxygen mask.",
+     "refs": [
+      {
+       "pmid": "38869091",
+       "label": "Gibbs et al. N Engl J Med 2024",
+       "title": "Noninvasive Ventilation for Preoxygenation during Emergency Intubation."
+      }
+     ]
+    },
+    {
+     "text": "TTM2: after OHCA with coma, targeted hypothermia (33 °C) did not reduce 6-month mortality versus normothermia; ERC–ESICM 2021 recommends actively preventing fever (>37.7 °C) for at least 72 h.",
+     "refs": [
+      {
+       "pmid": "34133859",
+       "label": "Dankiewicz et al. N Engl J Med 2021",
+       "title": "Hypothermia versus Normothermia after Out-of-Hospital Cardiac Arrest."
+      },
+      {
+       "pmid": "33773827",
+       "label": "Nolan et al. Resuscitation 2021",
+       "title": "European Resuscitation Council and European Society of Intensive Care Medicine Guidelines 2021: Post-resuscitation care."
+      }
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "text": "2026 AHA/ACC acute PE guideline (summary): new severity categories A–E; LMWH preferred over UFH; DOACs for most dischargeable patients; norepinephrine for hemodynamic support; avoid sedation/ventilation in RV dysfunction unless necessary.",
+     "refs": [
+      {
+       "pmid": "43125917",
+       "label": "Long et al. Am J Emerg Med 2026",
+       "title": "2026 guideline updates for acute pulmonary embolism."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pediatric",
+   "name": "Pediatric Emergency Medicine",
+   "icon": "🧸",
+   "core": [
+    {
+     "text": "PECARN head injury rules (separate rules for <2 and ≥2 years) identify children at very low risk of clinically important TBI in whom CT can routinely be avoided.",
+     "refs": [
+      {
+       "pmid": "19758692",
+       "label": "Kuppermann et al. Lancet 2009",
+       "title": "Identification of children at very low risk of clinically-important brain injuries after head trauma: a prospective cohort study."
+      }
+     ]
+    },
+    {
+     "text": "AAP 2021 febrile infant guideline: for well-appearing term infants 8–60 days old with temperature ≥38.0 °C, management follows three age-based algorithms (8–21, 22–28 and 29–60 days).",
+     "refs": [
+      {
+       "pmid": "34281996",
+       "label": "Pantell et al. Pediatrics 2021",
+       "title": "Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old."
+      }
+     ]
+    },
+    {
+     "text": "The PECARN febrile infant rule (≤60 days) uses urinalysis, absolute neutrophil count and procalcitonin to identify infants at low risk of serious bacterial infection.",
+     "refs": [
+      {
+       "pmid": "30776077",
+       "label": "Kuppermann et al. JAMA Pediatr 2019",
+       "title": "A Clinical Prediction Rule to Identify Febrile Infants 60 Days and Younger at Low Risk for Serious Bacterial Infections."
+      }
+     ]
+    },
+    {
+     "text": "Phoenix criteria: pediatric sepsis = suspected infection with a Phoenix Sepsis Score ≥2; septic shock = sepsis with ≥1 cardiovascular point (severe hypotension for age, lactate >5 mmol/L, or vasoactive medication).",
+     "refs": [
+      {
+       "pmid": "38245889",
+       "label": "Schlapbach et al. JAMA 2024",
+       "title": "International Consensus Criteria for Pediatric Sepsis and Septic Shock."
+      }
+     ]
+    },
+    {
+     "text": "In croup, glucocorticoids reduce symptoms by 2 hours, shorten hospital stay and reduce return visits.",
+     "refs": [
+      {
+       "pmid": "30133690",
+       "label": "Gates et al. Cochrane Database Syst Rev 2018",
+       "title": "Glucocorticoids for croup in children."
+      }
+     ]
+    },
+    {
+     "text": "AAP bronchiolitis guideline (1–23 months): diagnosis is clinical, and albuterol, epinephrine and systemic corticosteroids should not be given routinely.",
+     "refs": [
+      {
+       "pmid": "25349312",
+       "label": "Ralston et al. Pediatrics 2014",
+       "title": "Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis."
+      }
+     ]
+    },
+    {
+     "text": "THAPCA-OH: after pediatric out-of-hospital cardiac arrest, therapeutic hypothermia did not significantly improve survival with good functional outcome at 1 year compared with normothermia.",
+     "refs": [
+      {
+       "pmid": "25913022",
+       "label": "Moler et al. N Engl J Med 2015",
+       "title": "Therapeutic hypothermia after out-of-hospital cardiac arrest in children."
+      }
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "text": "NAEMSP/ACS-COT/ACEP/AAP 2026 joint statement on pediatric traumatic OHCA: prioritize transport to trauma centers when appropriate, treat reversible causes (hemorrhage control, least-invasive airway, decompression if suspected), provide CPR when the cause is unclear; epinephrine is lower priority.",
+     "refs": [
+      {
+       "pmid": "43051248",
+       "label": "Anders et al. Pediatrics 2026",
+       "title": "Prehospital Trauma Compendium: Prehospital Management of Pediatric Traumatic Out-of-Hospital Circulatory Arrest - A Joint Position Statement and Resource Document of NAEMSP, ACS-COT, ACEP, and AAP."
+      }
+     ]
+    },
+    {
+     "text": "Prospective validation of kBIG: no low-risk (kBIG 0–1) child with skull fracture or ICH required neurosurgery or ICU admission (0/196).",
+     "refs": [
+      {
+       "pmid": "43167950",
+       "label": "Kahan et al. Ann Surg 2026",
+       "title": "Prospective Validation of the Brain Injury Guidelines for Kids (kBIG) in a Regional Trauma Network."
+      }
+     ]
+    },
+    {
+     "text": "Systematic review (9 RCTs): buccal midazolam is an effective non-IV option for pediatric seizures and reduced composite treatment failure versus rectal diazepam in most trials.",
+     "refs": [
+      {
+       "pmid": "43214841",
+       "label": "Alqamshi et al. Cureus 2026",
+       "title": "Efficacy and Safety of Buccal Midazolam for Acute Seizures in Pediatric Populations: A Systematic Review of Randomized Controlled Trials."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ems",
+   "name": "Emergency Medical Services (EMS)",
+   "icon": "🚑",
+   "core": [
+    {
+     "text": "PARAMEDIC: mechanical chest compression (LUCAS-2) did not improve 30-day survival compared with manual compression in OHCA.",
+     "refs": [
+      {
+       "pmid": "25467566",
+       "label": "Perkins et al. Lancet 2015",
+       "title": "Mechanical versus manual chest compression for out-of-hospital cardiac arrest (PARAMEDIC): a pragmatic, cluster randomised controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "PARAMEDIC2: epinephrine in OHCA increased 30-day survival but not favorable neurologic outcome, because more survivors had severe neurologic impairment.",
+     "refs": [
+      {
+       "pmid": "30021076",
+       "label": "Perkins et al. N Engl J Med 2018",
+       "title": "A Randomized Trial of Epinephrine in Out-of-Hospital Cardiac Arrest."
+      }
+     ]
+    },
+    {
+     "text": "AIRWAYS-2: a supraglottic airway strategy did not differ from tracheal intubation in favorable functional outcome at 30 days after OHCA.",
+     "refs": [
+      {
+       "pmid": "30167701",
+       "label": "Benger et al. JAMA 2018",
+       "title": "Effect of a Strategy of a Supraglottic Airway Device vs Tracheal Intubation During Out-of-Hospital Cardiac Arrest on Functional Outcome: The AIRWAYS-2 Randomized Clinical Trial."
+      }
+     ]
+    },
+    {
+     "text": "PATCH-Trauma: prehospital TXA in severe trauma with suspected coagulopathy did not increase survival with favorable functional outcome at 6 months.",
+     "refs": [
+      {
+       "pmid": "37314244",
+       "label": "PATCH-Trauma Investigators and the ANZICS Clinical Trials Group et al. N Engl J Med 2023",
+       "title": "Prehospital Tranexamic Acid for Severe Trauma."
+      }
+     ]
+    },
+    {
+     "text": "The 2021 National Guideline for the Field Triage of Injured Patients replaced the prior step-based field triage scheme with updated high-risk and moderate-risk criteria for trauma destination decisions.",
+     "refs": [
+      {
+       "pmid": "35475939",
+       "label": "Newgard et al. J Trauma Acute Care Surg 2022",
+       "title": "National guideline for the field triage of injured patients: Recommendations of the National Expert Panel on Field Triage, 2021."
+      }
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "text": "NAEMSP 2026 position statement: EMS systems should adopt 'medically directed rescue', integrating early clinical assessment and treatment into technical rescue operations.",
+     "refs": [
+      {
+       "pmid": "43148036",
+       "label": "Abo et al. Prehosp Emerg Care 2026",
+       "title": "Prehospital Trauma Compendium: Medically Directed Rescue: A position statement of NAEMSP."
+      }
+     ]
+    },
+    {
+     "text": "Meta-analysis: prehospital bypass to a comprehensive stroke center shortened time to groin puncture (~64 min) and was associated with more functional independence, but delayed thrombolysis in RCTs and increased mortality in ICH; evidence is insufficient for routine bypass.",
+     "refs": [
+      {
+       "pmid": "43008260",
+       "label": "Ingwersen et al. Neurology 2026",
+       "title": "Severity-Based Triage for Direct Transportation to Nearest Comprehensive Stroke Center: A Systematic Review and Meta-Analysis."
+      }
+     ]
+    },
+    {
+     "text": "Meta-analysis of 3 RCTs: prehospital TXA was associated with lower 28/30-day mortality (RR 0.81) in broader trauma populations; thromboembolic harm cannot be excluded.",
+     "refs": [
+      {
+       "pmid": "43046131",
+       "label": "Almulhim et al. BMC Emerg Med 2026",
+       "title": "Prehospital tranexamic acid in trauma and traumatic brain injury: a systematic review with meta-analysis of randomized comparative evidence."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toxicology",
+   "name": "Medical Toxicology",
+   "icon": "☠️",
+   "core": [
+    {
+     "text": "EXTRIP methanol: extracorporeal treatment has a valuable role in methanol poisoning; without severe poisoning, the choice versus fomepizole/ethanol alone depends on local cost and availability.",
+     "refs": [
+      {
+       "pmid": "25493973",
+       "label": "Roberts et al. Crit Care Med 2015",
+       "title": "Recommendations for the role of extracorporeal treatments in the management of acute methanol poisoning: a systematic review and consensus statement."
+      }
+     ]
+    },
+    {
+     "text": "US/Canada acetaminophen consensus (2023): acute ingestion is defined as presentation 4–24 h after the ingestion began; a revised Rumack–Matthew nomogram is used, and a 'high-risk ingestion' nomogram line replaces the term 'massive ingestion'.",
+     "refs": [
+      {
+       "pmid": "37552484",
+       "label": "Dart et al. JAMA Netw Open 2023",
+       "title": "Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement."
+      }
+     ]
+    },
+    {
+     "text": "Calcium channel blocker poisoning: first-line therapies are IV calcium, high-dose insulin and norepinephrine/epinephrine; refractory shock warrants incremental high-dose insulin, lipid emulsion, and VA-ECMO if cardiogenic.",
+     "refs": [
+      {
+       "pmid": "27749343",
+       "label": "St-Onge et al. Crit Care Med 2017",
+       "title": "Experts Consensus Recommendations for the Management of Calcium Channel Blocker Poisoning in Adults."
+      }
+     ]
+    },
+    {
+     "text": "EXTRIP salicylate: extracorporeal treatment is recommended for altered mental status, ARDS requiring oxygen, failing standard therapy, or salicylate >100 mg/dL (>90 mg/dL with impaired kidney function); intermittent hemodialysis is preferred.",
+     "refs": [
+      {
+       "pmid": "25986310",
+       "label": "Juurlink et al. Ann Emerg Med 2015",
+       "title": "Extracorporeal Treatment for Salicylate Poisoning: Systematic Review and Recommendations From the EXTRIP Workgroup."
+      }
+     ]
+    },
+    {
+     "text": "EXTRIP lithium: hemodialysis is the preferred extracorporeal treatment and should continue until clinical improvement or lithium <1.0 mEq/L.",
+     "refs": [
+      {
+       "pmid": "25583292",
+       "label": "Decker et al. Clin J Am Soc Nephrol 2015",
+       "title": "Extracorporeal Treatment for Lithium Poisoning: Systematic Review and Recommendations from the EXTRIP Workgroup."
+      }
+     ]
+    },
+    {
+     "text": "ED-initiated buprenorphine for opioid use disorder increased engagement in addiction treatment and reduced self-reported illicit opioid use compared with referral alone.",
+     "refs": [
+      {
+       "pmid": "25919527",
+       "label": "D'Onofrio et al. JAMA 2015",
+       "title": "Emergency department-initiated buprenorphine/naloxone treatment for opioid dependence: a randomized clinical trial."
+      }
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "text": "2026 US/Canada pit viper guideline: early antivenom improves local, hematologic, systemic and functional outcomes; fasciotomy, cryotherapy, pressure immobilization, extraction devices, prophylactic antibiotics and routine blood products are not beneficial and may be harmful.",
+     "refs": [
+      {
+       "pmid": "43238913",
+       "label": "Brandehoff et al. Ann Emerg Med 2026",
+       "title": "Guidelines for the Management of Pit Viper Envenomations in the United States and Canada."
+      }
+     ]
+    },
+    {
+     "text": "Extended-release guanfacine overdose in children commonly causes bradycardia and hypotension; management is supportive (IV fluids, cardiac monitoring, atropine for symptomatic bradycardia).",
+     "refs": [
+      {
+       "pmid": "42974584",
+       "label": "Mohammed et al. Paediatr Child Health 2026",
+       "title": "Extended-release guanfacine overdose in a pediatric emergency department: a systematic review and a 10-year retrospective chart review."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ultrasound",
+   "name": "Emergency Ultrasound",
+   "icon": "📡",
+   "core": [
+    {
+     "text": "STONE trial: for suspected nephrolithiasis, initial ultrasonography lowered cumulative radiation versus CT without differences in high-risk diagnoses with complications, serious adverse events, return visits or hospitalizations.",
+     "refs": [
+      {
+       "pmid": "25229916",
+       "label": "Smith-Bindman et al. N Engl J Med 2014",
+       "title": "Ultrasonography versus computed tomography for suspected nephrolithiasis."
+      }
+     ]
+    },
+    {
+     "text": "ED bedside ultrasound shows excellent diagnostic performance for detecting abdominal aortic aneurysm in symptomatic patients.",
+     "refs": [
+      {
+       "pmid": "23406071",
+       "label": "Rubano et al. Acad Emerg Med 2013",
+       "title": "Systematic review: emergency department bedside ultrasonography for diagnosing suspected abdominal aortic aneurysm."
+      }
+     ]
+    },
+    {
+     "text": "Emergency physician-performed ultrasound for DVT: pooled sensitivity 96.1% and specificity 96.8% versus reference imaging (16 studies).",
+     "refs": [
+      {
+       "pmid": "23138420",
+       "label": "Pomero et al. Thromb Haemost 2013",
+       "title": "Accuracy of emergency physician-performed ultrasonography in the diagnosis of deep-vein thrombosis: a systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "ACEP's 2023 ultrasound guidelines define the scope of emergency point-of-care ultrasound, its core applications, and training and credentialing pathways.",
+     "refs": [
+      {
+       "pmid": "37596025",
+       "label": "Ann Emerg Med 2023",
+       "title": "Ultrasound Guidelines: Emergency, Point-of-Care, and Clinical Ultrasound Guidelines in Medicine."
+      }
+     ]
+    },
+    {
+     "text": "Ultrasonography detects pneumothorax better than supine chest radiography and is supported for routine use.",
+     "refs": [
+      {
+       "pmid": "21868468",
+       "label": "Alrajhi et al. Chest 2012",
+       "title": "Test characteristics of ultrasonography for the detection of pneumothorax: a systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "In blunt thoracoabdominal trauma, positive POCUS findings guide treatment, but a negative abdominal POCUS does not rule out injury and needs confirmation (e.g., CT), especially in children, in whom sensitivity is poor.",
+     "refs": [
+      {
+       "pmid": "30548249",
+       "label": "Stengel et al. Cochrane Database Syst Rev 2018",
+       "title": "Point-of-care ultrasonography for diagnosing thoracoabdominal injuries in patients with blunt trauma."
+      }
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "text": "Surgeon-performed POCUS for acute cholecystitis: sensitivity 96.4% (negative LR 0.06), and within the Tokyo criteria it performed comparably to radiology ultrasound.",
+     "refs": [
+      {
+       "pmid": "43077161",
+       "label": "González et al. Langenbecks Arch Surg 2026",
+       "title": "Diagnostic accuracy of surgeon-performed point-of-care ultrasonography using Tokyo guidelines criteria for acute cholecystitis: a prospective diagnostic accuracy study."
+      }
+     ]
+    },
+    {
+     "text": "Systematic review (34 studies): ultrasound skills may decline without reinforcement; refresher training and ongoing clinical use may support long-term competence.",
+     "refs": [
+      {
+       "pmid": "43120511",
+       "label": "Fischer-Scheweleit et al. BMC Med Educ 2026",
+       "title": "\"Use it or lose it\": the retention or decline of ultrasound competence - a systematic review."
+      }
+     ]
+    },
+    {
+     "text": "AI-assisted POCUS training matches or improves cardiac image acquisition by novices, but evidence is low certainty and limited to cardiac views.",
+     "refs": [
+      {
+       "pmid": "43120611",
+       "label": "Wong et al. Crit Care 2026",
+       "title": "Artificial intelligence-assisted point-of-care ultrasound training in novice learners: a systematic review and quality appraisal of controlled trials."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disaster",
+   "name": "Disaster Medicine",
+   "icon": "🌪️",
+   "core": [
+    {
+     "text": "Civilian prehospital tourniquet use was independently associated with a ~6-fold mortality reduction in peripheral vascular injury, supporting bleeding-control readiness for mass casualty events.",
+     "refs": [
+      {
+       "pmid": "29605726",
+       "label": "Teixeira et al. J Am Coll Surg 2018",
+       "title": "Civilian Prehospital Tourniquet Use Is Associated with Improved Survival in Patients with Peripheral Vascular Injury."
+      }
+     ]
+    },
+    {
+     "text": "SALT (Sort, Assess, Life-saving interventions, Treatment/Transport) was proposed as a national mass casualty triage guideline to standardize triage across jurisdictions.",
+     "refs": [
+      {
+       "pmid": "18769263",
+       "label": "Lerner et al. Disaster Med Public Health Prep 2008",
+       "title": "Mass casualty triage: an evaluation of the data and development of a proposed national guideline."
+      }
+     ]
+    },
+    {
+     "text": "The Hartford Consensus THREAT framework for active-shooter and intentional mass casualty events: Threat suppression, Hemorrhage control, Rapid Extrication, Assessment, Transport.",
+     "refs": [
+      {
+       "pmid": "24139220",
+       "label": "Jacobs et al. J Am Coll Surg 2013",
+       "title": "The Hartford Consensus: THREAT, a medical disaster preparedness concept."
+      }
+     ]
+    },
+    {
+     "text": "A systematic review found that the accuracy of existing disaster/MCI triage systems in prioritizing casualties is suboptimal.",
+     "refs": [
+      {
+       "pmid": "35573710",
+       "label": "Bazyar et al. Arch Acad Emerg Med 2022",
+       "title": "Accuracy of Triage Systems in Disasters and Mass Casualty Incidents; a Systematic Review."
+      }
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "text": "Delphi study (21 experts): consensus pediatric CBRN decontamination priorities are immediate drying/warming, immediate clothing removal, airway patency in non-ambulatory children, warm low-pressure water, and caregiver-assisted decontamination for children <8 years.",
+     "refs": [
+      {
+       "pmid": "43070078",
+       "label": "Alshaikh et al. Am J Disaster Med 2026",
+       "title": "Expert consensus on pediatric decontamination priorities during CBRN events: A Delphi study."
+      }
+     ]
+    },
+    {
+     "text": "Meta-analysis (41 studies): pooled prevalence of respiratory tract infections among adults attending mass gatherings was 36%.",
+     "refs": [
+      {
+       "pmid": "43178814",
+       "label": "Khadawardi et al. Front Public Health 2026",
+       "title": "Prevalence of respiratory tract infections associated with mass gatherings among adults: a systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "Delphi study: 18 consensus criteria across six domains were proposed for ICU admission prioritization during mass casualty incidents (not yet outcome-validated).",
+     "refs": [
+      {
+       "pmid": "43141165",
+       "label": "Bandpey et al. Arch Acad Emerg Med 2026",
+       "title": "Developing Consensus-Based Criteria for Intensive Care Unit Admission Prioritization During Mass Casualty Incidents: A Delphi Study in Iran."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hyperbaric",
+   "name": "Hyperbaric and Undersea Medicine",
+   "icon": "🤿",
+   "core": [
+    {
+     "text": "Cochrane review: existing randomized trials do not establish whether hyperbaric oxygen reduces adverse neurologic outcomes after CO poisoning; trials are heterogeneous and at risk of bias.",
+     "refs": [
+      {
+       "pmid": "21491385",
+       "label": "Buckley et al. Cochrane Database Syst Rev 2011",
+       "title": "Hyperbaric oxygen for carbon monoxide poisoning."
+      }
+     ]
+    },
+    {
+     "text": "Three hyperbaric oxygen treatments within 24 hours reduced cognitive sequelae at 6 weeks and 12 months after acute carbon monoxide poisoning.",
+     "refs": [
+      {
+       "pmid": "12362006",
+       "label": "Weaver et al. N Engl J Med 2002",
+       "title": "Hyperbaric oxygen for acute carbon monoxide poisoning."
+      }
+     ]
+    },
+    {
+     "text": "ACEP's 2017 CO clinical policy advises against relying on noninvasive (pulse) CO-oximetry to diagnose CO toxicity and recommends ECG and cardiac biomarkers in moderate-to-severe poisoning.",
+     "refs": [
+      {
+       "pmid": "27993310",
+       "label": "American College of Emergency Physicians Clinical Policies Subcommittee (Writing Committee) on Carbon Monoxide Poisoning: et al. Ann Emerg Med 2017",
+       "title": "Clinical Policy: Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency Department With Acute Carbon Monoxide Poisoning."
+      }
+     ]
+    },
+    {
+     "text": "UHMS expert review of prehospital decompression illness: addresses first aid, transport and in-water recompression, and refines the definition of 'mild DCI' that may be managed without recompression in remote settings.",
+     "refs": [
+      {
+       "pmid": "29557102",
+       "label": "Mitchell et al. Diving Hyperb Med 2018",
+       "title": "Pre-hospital management of decompression illness: expert review of key principles and controversies."
+      }
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "text": "Meta-analysis (30 studies, 9,555 patients): low GCS, prolonged CO exposure, longer coma, abnormal MRI, older age, high lactate and CPK predicted delayed encephalopathy after CO poisoning (low certainty).",
+     "refs": [
+      {
+       "pmid": "43201328",
+       "label": "Wang et al. Front Med (Lausanne) 2026",
+       "title": "Predictors of delayed encephalopathy after acute carbon monoxide poisoning: a systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "Systematic review: clinical improvement and laryngeal preservation have been reported with HBO2 for radiation-induced laryngeal chondroradionecrosis, but no RCT exists and its independent effect is unclear.",
+     "refs": [
+      {
+       "pmid": "43091394",
+       "label": "Sideris et al. Med Sci (Basel) 2026",
+       "title": "Hyperbaric Oxygen Treatment for Radiation-Induced Laryngeal Chondroradionecrosis: A Systematic Review."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "name": "Sports Medicine",
+   "icon": "🏃",
+   "core": [
+    {
+     "text": "A negative Ottawa knee rule accurately excludes knee fracture after acute knee injury.",
+     "refs": [
+      {
+       "pmid": "14734335",
+       "label": "Bachmann et al. Ann Intern Med 2004",
+       "title": "The accuracy of the Ottawa knee rule to rule out knee fractures: a systematic review."
+      }
+     ]
+    },
+    {
+     "text": "School-based AED programs as part of an emergency response plan achieve high survival after sudden cardiac arrest in both student athletes and older adults on school grounds.",
+     "refs": [
+      {
+       "pmid": "19635968",
+       "label": "Drezner et al. Circulation 2009",
+       "title": "Effectiveness of emergency response planning for sudden cardiac arrest in United States high schools with automated external defibrillators."
+      }
+     ]
+    },
+    {
+     "text": "The 6th International Consensus on Concussion in Sport (Amsterdam 2022) introduced CRT6, SCAT6/Child SCAT6 and the new office tool SCOAT6.",
+     "refs": [
+      {
+       "pmid": "37316210",
+       "label": "Patricios et al. Br J Sports Med 2023",
+       "title": "Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport-Amsterdam, October 2022."
+      }
+     ]
+    },
+    {
+     "text": "Suspected exertional heat stroke: stop activity and provide rapid total-body cooling—'time is tissue'; outcomes relate to the duration of severe hyperthermia.",
+     "refs": [
+      {
+       "pmid": "37036463",
+       "label": "Roberts et al. Curr Sports Med Rep 2023",
+       "title": "ACSM Expert Consensus Statement on Exertional Heat Illness: Recognition, Management, and Return to Activity."
+      }
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "text": "FIFA 2026 recommendations: cardiac screening of adult professional footballers should include history, focused exam and resting 12-lead ECG; echocardiography is optional, and every team needs an emergency action plan with immediate CPR and defibrillation.",
+     "refs": [
+      {
+       "pmid": "43234471",
+       "label": "Baggish et al. Br J Sports Med 2026",
+       "title": "Recommendations for cardiac screening and management of cardiovascular conditions in adult professional football players: a FIFA consensus statement."
+      }
+     ]
+    },
+    {
+     "text": "Adding echocardiography to history, exam and ECG in young athletes found one additional sudden-cardiac-arrest-associated condition per ~1,900 athletes screened (mainly aortopathy and anomalous coronaries).",
+     "refs": [
+      {
+       "pmid": "43234475",
+       "label": "Weller et al. Br J Sports Med 2026",
+       "title": "Diagnostic yield of the addition of a resting echocardiogram to pre-participation cardiovascular screening in young competitive athletes: a secondary analysis of a systematic review."
+      }
+     ]
+    },
+    {
+     "text": "Athletes with cardiac channelopathies (LQTS, CPVT, Brugada, SQTS) may return to play through shared decision-making after expert assessment, risk stratification and treatment, rather than blanket restriction.",
+     "refs": [
+      {
+       "pmid": "43024818",
+       "label": "Gray et al. Med Sci Sports Exerc 2026",
+       "title": "Task Force 9: Clinical Considerations for the Care of Athletes with Cardiac Channelopathies."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geriatric",
+   "name": "Geriatric Emergency Medicine",
+   "icon": "👵",
+   "core": [
+    {
+     "text": "The AGS Beers Criteria (2023) list potentially inappropriate medications for adults ≥65 years in ambulatory, acute and institutional settings (excluding hospice/end-of-life care).",
+     "refs": [
+      {
+       "pmid": "37139824",
+       "label": "By the 2023 American Geriatrics Society Beers Criteria® Update Expert Panel et al. J Am Geriatr Soc 2023",
+       "title": "American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate medication use in older adults."
+      }
+     ]
+    },
+    {
+     "text": "The 4AT shows good diagnostic accuracy for delirium in older adults (17 studies) and is supported for routine use.",
+     "refs": [
+      {
+       "pmid": "33951145",
+       "label": "Tieges et al. Age Ageing 2021",
+       "title": "Diagnostic accuracy of the 4AT for delirium detection in older adults: systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "Peripheral nerve blocks for hip fracture reduce pain on movement within 30 minutes and the risk of acute confusional state, and probably reduce chest infection.",
+     "refs": [
+      {
+       "pmid": "33238043",
+       "label": "Guay et al. Cochrane Database Syst Rev 2020",
+       "title": "Peripheral nerve blocks for hip fractures in adults."
+      }
+     ]
+    },
+    {
+     "text": "After low-energy blunt head trauma on a DOAC with a negative initial CT, delayed intracranial hemorrhage is uncommon and clinically significant bleeding rarer still; routine observation or repeat CT may not be warranted.",
+     "refs": [
+      {
+       "pmid": "33766725",
+       "label": "Puzio et al. J Am Coll Surg 2021",
+       "title": "Delayed Intracranial Hemorrhage after Blunt Head Trauma while on Direct Oral Anticoagulant: Systematic Review and Meta-Analysis."
+      }
+     ]
+    },
+    {
+     "text": "Geriatric ED Guidelines 2.0: for severe agitation in older adults, benzodiazepines—particularly midazolam—carry excess risk of adverse drug events.",
+     "refs": [
+      {
+       "pmid": "40275439",
+       "label": "Casey et al. J Am Geriatr Soc 2025",
+       "title": "Comparative Safety of Medications for Severe Agitation: A Geriatric Emergency Department Guidelines 2.0 Systematic Review."
+      }
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "text": "Network meta-analysis: the PENG block reduced hip-fracture pain at rest and on movement and lowered rescue analgesia versus opioids (low/very low certainty).",
+     "refs": [
+      {
+       "pmid": "43071419",
+       "label": "Altamimi et al. Pain Manag 2026",
+       "title": "Bayesian network meta-analysis of regional analgesic techniques for acute hip-fracture pain reduction in emergency and early preoperative care."
+      }
+     ]
+    },
+    {
+     "text": "Biomarker rule-out in mTBI: GFAP/UCH-L1 pooled sensitivity 98% but specificity only 29%, falling to 9% in patients ≥65 years; target testing at intermediate-risk patients.",
+     "refs": [
+      {
+       "pmid": "43183670",
+       "label": "Vanderstraeten et al. Acta Clin Belg 2026",
+       "title": "Rule out before you scan: blood biomarkers as adjuncts to clinical decision rules in adult mild traumatic brain injury - a systematic review and proposed pathway for Belgian emergency departments."
+      }
+     ]
+    },
+    {
+     "text": "Overview of 127 reviews: evidence on reducing potentially inappropriate prescribing in older adults is extensive but uneven, dominated by medication review.",
+     "refs": [
+      {
+       "pmid": "43193909",
+       "label": "Álvarez et al. BMC Geriatr 2026",
+       "title": "Mapping the evidence on interventions to reduce potentially inappropriate prescriptions in older adults: a scoping overview of 127 systematic reviews."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neurology",
+   "name": "Emergency Neurology",
+   "icon": "🧠",
+   "core": [
+    {
+     "text": "AHA/ASA 2019 acute ischemic stroke guideline covers prehospital care, emergency evaluation, IV thrombolysis and thrombectomy within stroke systems of care.",
+     "refs": [
+      {
+       "pmid": "31662037",
+       "label": "Powers et al. Stroke 2019",
+       "title": "Guidelines for the Early Management of Patients With Acute Ischemic Stroke: 2019 Update to the 2018 Guidelines for the Early Management of Acute Ischemic Stroke: A Guideline for Healthcare Professionals From the American Heart Association/American Stroke Association."
+      }
+     ]
+    },
+    {
+     "text": "AcT: IV tenecteplase 0.25 mg/kg is a reasonable alternative to alteplase for patients eligible for thrombolysis.",
+     "refs": [
+      {
+       "pmid": "35779553",
+       "label": "Menon et al. Lancet 2022",
+       "title": "Intravenous tenecteplase compared with alteplase for acute ischaemic stroke in Canada (AcT): a pragmatic, multicentre, open-label, registry-linked, randomised, controlled, non-inferiority trial."
+      }
+     ]
+    },
+    {
+     "text": "Late-window thrombectomy improves 90-day function: DAWN (6–24 h with clinical–infarct mismatch) and DEFUSE 3 (6–16 h with perfusion mismatch).",
+     "refs": [
+      {
+       "pmid": "29129157",
+       "label": "Nogueira et al. N Engl J Med 2018",
+       "title": "Thrombectomy 6 to 24 Hours after Stroke with a Mismatch between Deficit and Infarct."
+      },
+      {
+       "pmid": "29364767",
+       "label": "Albers et al. N Engl J Med 2018",
+       "title": "Thrombectomy for Stroke at 6 to 16 Hours with Selection by Perfusion Imaging."
+      }
+     ]
+    },
+    {
+     "text": "Large ischemic core: thrombectomy improved functional outcomes versus medical care in SELECT2 and ANGEL-ASPECT, at the cost of more vascular complications/intracranial hemorrhage.",
+     "refs": [
+      {
+       "pmid": "36762865",
+       "label": "Sarraj et al. N Engl J Med 2023",
+       "title": "Trial of Endovascular Thrombectomy for Large Ischemic Strokes."
+      },
+      {
+       "pmid": "36762852",
+       "label": "Huo et al. N Engl J Med 2023",
+       "title": "Trial of Endovascular Therapy for Acute Ischemic Stroke with Large Infarct."
+      }
+     ]
+    },
+    {
+     "text": "ESETT: in benzodiazepine-refractory convulsive status epilepticus, levetiracetam, fosphenytoin and valproate each stopped seizures in about half of patients with similar adverse events.",
+     "refs": [
+      {
+       "pmid": "31774955",
+       "label": "Kapur et al. N Engl J Med 2019",
+       "title": "Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus."
+      }
+     ]
+    },
+    {
+     "text": "For acute nontraumatic headache peaking within 1 h with a normal neuro exam, the Ottawa SAH Rule is highly sensitive; modern CT within 6 h of onset is extremely sensitive for SAH.",
+     "refs": [
+      {
+       "pmid": "24065011",
+       "label": "Perry et al. JAMA 2013",
+       "title": "Clinical decision rules to rule out subarachnoid hemorrhage for acute headache."
+      },
+      {
+       "pmid": "21768192",
+       "label": "Perry et al. BMJ 2011",
+       "title": "Sensitivity of computed tomography performed within six hours of onset of headache for diagnosis of subarachnoid haemorrhage: prospective cohort study."
+      }
+     ]
+    },
+    {
+     "text": "HINTS (head impulse, nystagmus, test of skew) is more sensitive than early MRI for stroke in the acute vestibular syndrome.",
+     "refs": [
+      {
+       "pmid": "19762709",
+       "label": "Kattah et al. Stroke 2009",
+       "title": "HINTS to diagnose stroke in the acute vestibular syndrome: three-step bedside oculomotor examination more sensitive than early MRI diffusion-weighted imaging."
+      }
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "text": "2026 AHA/ASA spontaneous ICH guideline replaces the 2022 version, adding 'Code ICH' bundled care (time-sensitive imaging, anticoagulation reversal, neurosurgical consultation, BP management) and guidance on minimally invasive evacuation of lobar ICH.",
+     "refs": [
+      {
+       "pmid": "43202381",
+       "label": "Ziai et al. Stroke 2026",
+       "title": "2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association."
+      }
+     ]
+    },
+    {
+     "text": "Meta-analysis (17 studies): mobile stroke units increased thrombolysis and functional independence (mRS 0–2; OR 1.27) and shortened dispatch-to-needle time, without a mortality difference.",
+     "refs": [
+      {
+       "pmid": "43155294",
+       "label": "Harb et al. Acta Neurol Belg 2026",
+       "title": "Evaluating the impact of mobile stroke units on outcomes in patients with acute ischemic stroke: an updated systematic review and meta-analysis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trauma",
+   "name": "Emergency Trauma Medicine",
+   "icon": "🩸",
+   "core": [
+    {
+     "text": "CRASH-2: tranexamic acid safely reduced death in bleeding trauma patients.",
+     "refs": [
+      {
+       "pmid": "20554319",
+       "label": "CRASH-2 trial collaborators et al. Lancet 2010",
+       "title": "Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2): a randomised, placebo-controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "CRASH-3: in TBI, tranexamic acid within 3 h of injury reduced head injury–related death; treat as early as possible.",
+     "refs": [
+      {
+       "pmid": "31623894",
+       "label": "CRASH-3 trial collaborators et al. Lancet 2019",
+       "title": "Effects of tranexamic acid on death, disability, vascular occlusive events and other morbidities in patients with acute traumatic brain injury (CRASH-3): a randomised, placebo-controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "PROPPR: 1:1:1 vs 1:1:2 plasma:platelets:RBC did not change 24-h or 30-day mortality, but more patients achieved hemostasis and fewer died of exsanguination by 24 h.",
+     "refs": [
+      {
+       "pmid": "25647203",
+       "label": "Holcomb et al. JAMA 2015",
+       "title": "Transfusion of plasma, platelets, and red blood cells in a 1:1:1 vs a 1:1:2 ratio and mortality in patients with severe trauma: the PROPPR randomized clinical trial."
+      }
+     ]
+    },
+    {
+     "text": "UK-REBOA: ED REBOA plus standard care did not reduce—and may increase—mortality in exsanguinating trauma.",
+     "refs": [
+      {
+       "pmid": "37824132",
+       "label": "Jansen et al. JAMA 2023",
+       "title": "Emergency Department Resuscitative Endovascular Balloon Occlusion of the Aorta in Trauma Patients With Exsanguinating Hemorrhage: The UK-REBOA Randomized Clinical Trial."
+      }
+     ]
+    },
+    {
+     "text": "Cervical spine imaging decision rules for alert, stable blunt trauma patients: the Canadian C-Spine Rule and NEXUS criteria.",
+     "refs": [
+      {
+       "pmid": "11597285",
+       "label": "Stiell et al. JAMA 2001",
+       "title": "The Canadian C-spine rule for radiography in alert and stable trauma patients."
+      },
+      {
+       "pmid": "10891516",
+       "label": "Hoffman et al. N Engl J Med 2000",
+       "title": "Validity of a set of clinical criteria to rule out injury to the cervical spine in patients with blunt trauma. National Emergency X-Radiography Utilization Study Group."
+      }
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "text": "Scandinavian Neurotrauma Committee 2026 guidelines for minimal–moderate head injury: less emphasis on routine CT for patients on DOACs, incorporation of GFAP/UCH-L1, and structured observation as an alternative to CT in selected groups.",
+     "refs": [
+      {
+       "pmid": "43034829",
+       "label": "Yang et al. Lancet Reg Health Eur 2026",
+       "title": "The Scandinavian Neurotrauma Committee 2026 guidelines for initial management of minimal, mild and moderate head injuries in adults: a systematic review, meta-analysis and modified Delphi consensus study."
+      }
+     ]
+    },
+    {
+     "text": "EAST 2026 guideline: more stringent fireworks legislation is associated with fewer fireworks-related injuries; restrictive legislation on consumer (Class C) fireworks is conditionally recommended.",
+     "refs": [
+      {
+       "pmid": "43061367",
+       "label": "Spruce et al. Trauma Surg Acute Care Open 2026",
+       "title": "Prevention of fireworks-related injuries: a systematic review and practice management guideline from the Eastern Association for the Surgery of Trauma."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
