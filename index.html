@@ -429,9 +429,10 @@ const META_TITLE = /systematic review|meta-?analy|umbrella review|pooled analysi
 const GUIDE_PT = ["Guideline","Practice Guideline","Consensus Development Conference","Consensus Development Conference, NIH"];
 const GUIDE_DEMOTE = /guidelines?[- ](adherence|compliance|concordance|deviation|discordance|implementation|uptake|awareness|knowledge|use)|(adherence|compliance|concordance|deviation|uptake|awareness|knowledge|according|conformity) (to|of|with) .{0,60}guidelines?|retrospective|cohort study|cross-sectional|case-control|case report|registry|survey|randomi[sz]ed|trial\b/i;
 const GUIDE_KEEP = /consensus|position statement|policy statement|scientific statement|clinical policy|recommendations? (for|on)|practice guideline|guideline (for|on) /i;
+const GUIDE_STUDY = /retrospective|observational|cohort|cross-sectional|case-control|randomi[sz]ed|trial\b|survey|^(impact|effects?|association|evaluation|implementation|adherence) of /i;
 function normType(a){
   if (a.type === "guideline" && ((a.pub_types||[]).some(p => GUIDE_PT.includes(p))
-      || GUIDE_KEEP.test(a.title) || !GUIDE_DEMOTE.test(a.title))) return "guideline";
+      || (!GUIDE_STUDY.test(a.title) && (GUIDE_KEEP.test(a.title) || !GUIDE_DEMOTE.test(a.title))))) return "guideline";
   if (a.type === "guideline") a.type = (a.pub_types||[]).includes("Review") ? "review" : "article";
   if ((a.pub_types||[]).some(p => META_PT.includes(p)) || META_TITLE.test(a.title)) return "meta";
   return a.type === "review" ? "review" : "article";
@@ -1049,8 +1050,33 @@ init();
 .pwa-reload.spin svg{animation:pwaspin .8s linear infinite}
 @keyframes pwaspin{to{transform:rotate(360deg)}}
 @media print{.pwa-reload{display:none!important}}
+.pwa-share{left:auto;right:16px;background:#0b1218;border:1px solid rgba(51,255,136,.45);color:#33ff88}
+.pwa-share:focus-visible{outline-color:#33ff88}
 </style>
 <button class="pwa-reload" id="pwaReload" type="button" title="重新整理" aria-label="重新整理"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button>
+<button class="pwa-reload pwa-share" id="pwaShare" type="button" title="分享網站" aria-label="分享網站"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+<script>
+// 分享網站：在主畫面 App 中沒有網址列，提供分享鍵（手機跳出系統分享選單，可直接傳 LINE；不支援時複製網址）
+async function shareSite(){
+  const url = (document.querySelector('link[rel="canonical"]') || {}).href || (location.origin + location.pathname);
+  const data = {title: "EM Weekly｜急診醫學每週文獻", text: "急診醫學每週文獻（每週一自動更新）", url};
+  if (navigator.share){ try { await navigator.share(data); return; } catch(e){ if (e.name === "AbortError") return; } }
+  try { await navigator.clipboard.writeText(url); (window.toast || alert)("🔗 已複製網址：" + url); }
+  catch(e){ prompt("複製這個網址：", url); }
+}
+{
+  let framed=true; try{framed=window.self!==window.top}catch(e){}
+  const standalone=window.navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
+  const sb=document.getElementById("pwaShare");
+  if(sb&&standalone&&!framed){ sb.classList.add("show"); sb.addEventListener("click",shareSite); }
+  // App 模式：標題區「加到主畫面」改成「分享網站」
+  const h=document.getElementById("hdrInstall");
+  if(h&&standalone){
+    h.hidden=false; h.textContent="📤 分享網站"; h.title="把網站網址分享給別人";
+    h.replaceWith(h.cloneNode(true)); document.getElementById("hdrInstall").addEventListener("click",shareSite);
+  }
+}
+</script>
 <script>
 {
   const b=document.getElementById("pwaReload");

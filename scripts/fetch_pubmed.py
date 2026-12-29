@@ -356,12 +356,18 @@ GUIDE_KEEP = re.compile(
     r"recommendations? (for|on)|practice guideline|guideline (for|on) ", re.I)
 
 
+GUIDE_STUDY = re.compile(
+    r"retrospective|observational|cohort|cross-sectional|case-control|randomi[sz]ed|trial\b|survey|"
+    r"^(impact|effects?|association|evaluation|implementation|adherence) of ", re.I)
+
+
 def classify(pub_types: list[str], title: str) -> str:
     pts = set(pub_types)
     if pts & GUIDELINE_PT:
         return "guideline"
     # 標題含 guideline 等字，但其實是「研究指引遵從度」之類的研究 → 不算指引
-    if GUIDELINE_TITLE.search(title) and (GUIDE_KEEP.search(title) or not GUIDE_DEMOTE.search(title)):
+    if GUIDELINE_TITLE.search(title) and not GUIDE_STUDY.search(title) and \
+            (GUIDE_KEEP.search(title) or not GUIDE_DEMOTE.search(title)):
         return "guideline"
     if pts & META_PT or META_TITLE.search(title):
         return "meta"
