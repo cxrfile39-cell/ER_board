@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "version": 1,
+ "version": 2,
  "categories": [
   {
    "id": "general",
@@ -64,6 +64,26 @@
        "pmid": "27378464",
        "label": "Thiruganasambandamoorthy et al. CMAJ 2016",
        "title": "Development of the Canadian Syncope Risk Score to predict serious adverse events after emergency department assessment of syncope."
+      }
+     ]
+    },
+    {
+     "text": "ADJUST-PE: combining pretest probability with an age-adjusted D-dimer cutoff (age × 10 µg/L after 50 years) safely ruled out PE in more patients than the fixed 500 µg/L cutoff.",
+     "refs": [
+      {
+       "pmid": "24643601",
+       "label": "Righini et al. JAMA 2014",
+       "title": "Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study."
+      }
+     ]
+    },
+    {
+     "text": "YEARS algorithm (three items plus a D-dimer threshold that depends on whether any item is present) safely excluded PE and reduced CTPA use by an absolute 14%.",
+     "refs": [
+      {
+       "pmid": "28549662",
+       "label": "van der Hulle et al. Lancet 2017",
+       "title": "Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study."
       }
      ]
     }
@@ -168,6 +188,26 @@
        "pmid": "33773827",
        "label": "Nolan et al. Resuscitation 2021",
        "title": "European Resuscitation Council and European Society of Intensive Care Medicine Guidelines 2021: Post-resuscitation care."
+      }
+     ]
+    },
+    {
+     "text": "CLOVERS: in sepsis-induced hypotension, a restrictive (early vasopressor) fluid strategy did not change 90-day mortality compared with a liberal fluid strategy.",
+     "refs": [
+      {
+       "pmid": "36688507",
+       "label": "National Heart, Lung, and Blood Institute Prevention and Early Treatment of Acute Lung Injury Clinical Trials Network et al. N Engl J Med 2023",
+       "title": "Early Restrictive or Liberal Fluid Management for Sepsis-Induced Hypotension."
+      }
+     ]
+    },
+    {
+     "text": "BOUGIE trial: routine bougie use did not improve first-attempt intubation success compared with an endotracheal tube with stylet in critically ill adults.",
+     "refs": [
+      {
+       "pmid": "34879143",
+       "label": "Driver et al. JAMA 2021",
+       "title": "Effect of Use of a Bougie vs Endotracheal Tube With Stylet on Successful Intubation on the First Attempt Among Critically Ill Patients Undergoing Tracheal Intubation: A Randomized Clinical Trial."
       }
      ]
     }
@@ -348,6 +388,26 @@
        "title": "National guideline for the field triage of injured patients: Recommendations of the National Expert Panel on Field Triage, 2021."
       }
      ]
+    },
+    {
+     "text": "Bystander CPR before EMS arrival was associated with more than double the 30-day survival after OHCA.",
+     "refs": [
+      {
+       "pmid": "26061835",
+       "label": "Hasselqvist-Ax et al. N Engl J Med 2015",
+       "title": "Early cardiopulmonary resuscitation in out-of-hospital cardiac arrest."
+      }
+     ]
+    },
+    {
+     "text": "RACECAT: in non-urban Catalonia, direct transport of suspected LVO stroke to a thrombectomy-capable center did not improve 90-day neurological outcome versus the local stroke center.",
+     "refs": [
+      {
+       "pmid": "35510397",
+       "label": "Pérez de la Ossa et al. JAMA 2022",
+       "title": "Effect of Direct Transportation to Thrombectomy-Capable Center vs Local Stroke Center on Neurological Outcomes in Patients With Suspected Large-Vessel Occlusion Stroke in Nonurban Areas: The RACECAT Randomized Clinical Trial."
+      }
+     ]
     }
    ],
    "recent": [
@@ -447,6 +507,26 @@
        "title": "Emergency department-initiated buprenorphine/naloxone treatment for opioid dependence: a randomized clinical trial."
       }
      ]
+    },
+    {
+     "text": "SNAP trial: a modified 12-hour acetylcysteine regimen caused less vomiting, fewer anaphylactoid reactions and fewer treatment interruptions than the standard 21-hour regimen (not powered for efficacy non-inferiority).",
+     "refs": [
+      {
+       "pmid": "24290406",
+       "label": "Bateman et al. Lancet 2014",
+       "title": "Reduction of adverse effects from intravenous acetylcysteine treatment for paracetamol poisoning: a randomised controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "EXTRIP metformin: extracorporeal removal is recommended in severe metformin poisoning with lactic acidosis.",
+     "refs": [
+      {
+       "pmid": "25860205",
+       "label": "Calello et al. Crit Care Med 2015",
+       "title": "Extracorporeal Treatment for Metformin Poisoning: Systematic Review and Recommendations From the Extracorporeal Treatments in Poisoning Workgroup."
+      }
+     ]
     }
    ],
    "recent": [
@@ -536,6 +616,16 @@
        "title": "Point-of-care ultrasonography for diagnosing thoracoabdominal injuries in patients with blunt trauma."
       }
      ]
+    },
+    {
+     "text": "Lung ultrasound B-lines strengthen the diagnosis of acute cardiogenic pulmonary edema when pretest probability is moderate–high; a negative scan nearly excludes it when pretest probability is low.",
+     "refs": [
+      {
+       "pmid": "25176151",
+       "label": "Al Deeb et al. Acad Emerg Med 2014",
+       "title": "Point-of-care ultrasonography for the diagnosis of acute cardiogenic pulmonary edema in patients presenting with acute dyspnea: a systematic review and meta-analysis."
+      }
+     ]
     }
    ],
    "recent": [
@@ -613,6 +703,26 @@
        "pmid": "35573710",
        "label": "Bazyar et al. Arch Acad Emerg Med 2022",
        "title": "Accuracy of Triage Systems in Disasters and Mass Casualty Incidents; a Systematic Review."
+      }
+     ]
+    },
+    {
+     "text": "Earthquake crush syndrome carries a high renal burden—nearly half of affected patients need dialysis; preparedness should prioritize early volume resuscitation and surge capacity for renal replacement therapy.",
+     "refs": [
+      {
+       "pmid": "41928063",
+       "label": "Rostami et al. BMC Emerg Med 2026",
+       "title": "Crush injury syndrome in earthquakes: a systematic review and meta-analysis on its frequency and complications."
+      }
+     ]
+    },
+    {
+     "text": "Prediction models for medical usage rates at mass gatherings rely on biomedical and environmental predictors, but certainty is low and performance generally poor; context-specific models are recommended.",
+     "refs": [
+      {
+       "pmid": "32574190",
+       "label": "Van Remoortel et al. PLoS One 2020",
+       "title": "Prediction modelling studies for medical usage rates in mass gatherings: A systematic review."
       }
      ]
     }
@@ -694,6 +804,46 @@
        "title": "Pre-hospital management of decompression illness: expert review of key principles and controversies."
       }
      ]
+    },
+    {
+     "text": "Domestic CO poisoning trials: with transient loss of consciousness, HBO was not superior to normobaric oxygen; in comatose patients, two HBO sessions were associated with worse outcomes than one.",
+     "refs": [
+      {
+       "pmid": "21125215",
+       "label": "Annane et al. Intensive Care Med 2011",
+       "title": "Hyperbaric oxygen therapy for acute domestic carbon monoxide poisoning: two randomized controlled trials."
+      }
+     ]
+    },
+    {
+     "text": "Recompression is standard therapy for decompression illness despite no RCT evidence; adding an NSAID or using heliox may reduce the number of recompressions but does not improve recovery.",
+     "refs": [
+      {
+       "pmid": "22592704",
+       "label": "Bennett et al. Cochrane Database Syst Rev 2012",
+       "title": "Recompression and adjunctive therapy for decompression illness."
+      }
+     ]
+    },
+    {
+     "text": "In diabetic foot ulcers, HBOT improved short-term but not long-term healing, and trial quality limits confidence.",
+     "refs": [
+      {
+       "pmid": "26106870",
+       "label": "Kranke et al. Cochrane Database Syst Rev 2015",
+       "title": "Hyperbaric oxygen therapy for chronic wounds."
+      }
+     ]
+    },
+    {
+     "text": "In acute idiopathic sudden sensorineural hearing loss, HBOT improved hearing, but clinical significance is unclear; no benefit is shown for chronic hearing loss or tinnitus.",
+     "refs": [
+      {
+       "pmid": "23076907",
+       "label": "Bennett et al. Cochrane Database Syst Rev 2012",
+       "title": "Hyperbaric oxygen for idiopathic sudden sensorineural hearing loss and tinnitus."
+      }
+     ]
     }
    ],
    "recent": [
@@ -761,6 +911,36 @@
        "pmid": "37036463",
        "label": "Roberts et al. Curr Sports Med Rep 2023",
        "title": "ACSM Expert Consensus Statement on Exertional Heat Illness: Recognition, Management, and Return to Activity."
+      }
+     ]
+    },
+    {
+     "text": "Individualized sub-symptom-threshold aerobic exercise in the first week after sport-related concussion sped recovery in adolescents and may reduce delayed recovery.",
+     "refs": [
+      {
+       "pmid": "30715132",
+       "label": "Leddy et al. JAMA Pediatr 2019",
+       "title": "Early Subthreshold Aerobic Exercise for Sport-Related Concussion: A Randomized Clinical Trial."
+      }
+     ]
+    },
+    {
+     "text": "Ice-water immersion provides the most efficient whole-body cooling for exertional hyperthermia; if unavailable, continuous dousing with fanning is an alternative.",
+     "refs": [
+      {
+       "pmid": "19180223",
+       "label": "McDermott et al. J Athl Train 2009",
+       "title": "Acute whole-body cooling for exercise-induced hyperthermia: a systematic review."
+      }
+     ]
+    },
+    {
+     "text": "Sudden cardiac death in NCAA athletes is more frequent in males, Black athletes and basketball players; the most common autopsy finding is an autopsy-negative sudden unexplained death.",
+     "refs": [
+      {
+       "pmid": "25977310",
+       "label": "Harmon et al. Circulation 2015",
+       "title": "Incidence, Cause, and Comparative Frequency of Sudden Cardiac Death in National Collegiate Athletic Association Athletes: A Decade in Review."
       }
      ]
     }
@@ -850,6 +1030,16 @@
        "pmid": "40275439",
        "label": "Casey et al. J Am Geriatr Soc 2025",
        "title": "Comparative Safety of Medications for Severe Agitation: A Geriatric Emergency Department Guidelines 2.0 Systematic Review."
+      }
+     ]
+    },
+    {
+     "text": "The Clinical Frailty Scale is an accurate and reliable predictor of short-term mortality in emergency patients.",
+     "refs": [
+      {
+       "pmid": "35349205",
+       "label": "Lee et al. Acad Emerg Med 2022",
+       "title": "Clinical Frailty Scale as a predictor of short-term mortality: A systematic review and meta-analysis of studies on diagnostic test accuracy."
       }
      ]
     }
@@ -976,6 +1166,16 @@
        "title": "HINTS to diagnose stroke in the acute vestibular syndrome: three-step bedside oculomotor examination more sensitive than early MRI diffusion-weighted imaging."
       }
      ]
+    },
+    {
+     "text": "ANNEXA-I: in factor Xa inhibitor–associated ICH, andexanet improved control of hematoma expansion versus usual care but increased thrombotic events, including ischemic stroke.",
+     "refs": [
+      {
+       "pmid": "38749032",
+       "label": "Connolly et al. N Engl J Med 2024",
+       "title": "Andexanet for Factor Xa Inhibitor-Associated Acute Intracerebral Hemorrhage."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1058,6 +1258,36 @@
        "pmid": "10891516",
        "label": "Hoffman et al. N Engl J Med 2000",
        "title": "Validity of a set of clinical criteria to rule out injury to the cervical spine in patients with blunt trauma. National Emergency X-Radiography Utilization Study Group."
+      }
+     ]
+    },
+    {
+     "text": "EAST ED thoracotomy guideline: strongly recommended for pulseless patients with signs of life after penetrating thoracic injury; conditionally recommended against for pulseless blunt trauma without signs of life.",
+     "refs": [
+      {
+       "pmid": "26091330",
+       "label": "Seamon et al. J Trauma Acute Care Surg 2015",
+       "title": "An evidence-based approach to patient selection for emergency department thoracotomy: A practice management guideline from the Eastern Association for the Surgery of Trauma."
+      }
+     ]
+    },
+    {
+     "text": "REACT-2: immediate total-body CT did not reduce in-hospital mortality versus conventional imaging with selective CT in severe trauma.",
+     "refs": [
+      {
+       "pmid": "27371185",
+       "label": "Sierink et al. Lancet 2016",
+       "title": "Immediate total-body CT scanning versus conventional imaging and selective CT scanning in patients with severe trauma (REACT-2): a randomised controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "For traumatic hemothorax, small 14-Fr percutaneous catheters drained as effectively as 28–32-Fr chest tubes with no difference in complications and were better tolerated.",
+     "refs": [
+      {
+       "pmid": "33843831",
+       "label": "Kulvatunyou et al. J Trauma Acute Care Surg 2021",
+       "title": "The small (14 Fr) percutaneous catheter (P-CAT) versus large (28-32 Fr) open chest tube for traumatic hemothorax: A multicenter randomized clinical trial."
       }
      ]
     }
