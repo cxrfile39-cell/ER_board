@@ -68,6 +68,8 @@ input[type=search]{flex:1;min-width:220px;padding:9px 10px;border:1px solid var(
 ol.notes{margin:0 0 8px;padding-left:22px}
 ol.notes li{margin:0 0 12px;font-size:.95rem}
 ol.notes li::marker{color:var(--muted);font-size:.85rem}
+.zh{display:block;margin-top:2px;color:var(--ink);opacity:.82;font-size:.93rem}
+.zh.only{opacity:1;margin-top:0}
 .refs{display:block;margin-top:3px;font-size:.8rem;color:var(--muted)}
 .refs a{color:var(--accent);text-decoration:none}
 .refs a:hover{text-decoration:underline}
@@ -101,11 +103,16 @@ footer a{color:var(--muted)}
 <div class="wrap">
   <div class="panel">
     <div class="row">
-      <input type="search" id="q" placeholder="Search notes, e.g. sepsis, TXA, PECARN…">
+      <input type="search" id="q" placeholder="Search notes / 搜尋，e.g. sepsis, TXA, 敗血症…">
       <div class="seg" id="kind">
         <button data-k="all" class="on">All</button>
         <button data-k="core">Core</button>
         <button data-k="recent">Recent</button>
+      </div>
+      <div class="seg" id="lang" title="Language / 語言">
+        <button data-l="en">EN</button>
+        <button data-l="zh">中文</button>
+        <button data-l="both" class="on">雙語</button>
       </div>
     </div>
     <div class="row">
@@ -122,6 +129,7 @@ footer a{color:var(--muted)}
     <ul>
       <li><b>Core</b>: high-yield points from major guidelines, landmark trials and systematic reviews. <b>Recent</b>: selected guidelines and meta-analyses from the EM Weekly feed (last ~8 weeks).</li>
       <li>Every statement links to its PubMed record. Each reference was matched by citation and its abstract checked against the statement; for guidelines without an abstract, statements reflect the published recommendations.</li>
+      <li>中文為英文重點的翻譯，術語保留英文；以英文與原始文獻為準。</li>
       <li>Notes summarize evidence for learning and quick review — they are not a substitute for the full text, local protocols, or clinical judgment.</li>
     </ul>
   </section>
@@ -136,7 +144,7 @@ footer a{color:var(--muted)}
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const KEY = "emweekly-notes-v1";
-let data = null, state = {kind:"all", cats:null, q:""};
+let data = null, state = {kind:"all", cats:null, q:"", lang:"both"};
 try { Object.assign(state, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch(e) {}
 
 function hl(text, terms){
@@ -150,21 +158,28 @@ function refsHTML(refs){
     `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(r.pmid)}/" target="_blank" rel="noopener" title="${esc(r.title)}">${esc(r.label)} · PMID ${esc(r.pmid)}</a>`
   ).join('<span class="sep">|</span>')}</span>`;
 }
-function save(){ try { localStorage.setItem(KEY, JSON.stringify({kind:state.kind, cats:state.cats})); } catch(e) {} }
+function noteHTML(n, terms){
+  if (!n.zh || state.lang === "en") return hl(n.text, terms);
+  if (state.lang === "zh") return `<span class="zh only" lang="zh-Hant">${hl(n.zh, terms)}</span>`;
+  return `${hl(n.text, terms)}<span class="zh" lang="zh-Hant">${hl(n.zh, terms)}</span>`;
+}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify({kind:state.kind, cats:state.cats, lang:state.lang})); } catch(e) {} }
 function syncHash(){
   const p = new URLSearchParams();
   if (state.kind !== "all") p.set("k", state.kind);
   if (state.cats && state.cats.length !== data.categories.length) p.set("c", state.cats.join(","));
   if (state.q) p.set("q", state.q);
+  if (state.lang !== "both") p.set("l", state.lang);
   history.replaceState(null, "", p.toString() ? "#" + p.toString().replace(/%2C/g, ",") : location.pathname);
 }
 
 function render(){
   save(); syncHash();
   document.querySelectorAll("#kind button").forEach(b => b.classList.toggle("on", b.dataset.k === state.kind));
+  document.querySelectorAll("#lang button").forEach(b => b.classList.toggle("on", b.dataset.l === state.lang));
   document.querySelectorAll("#cats .chip").forEach(b => b.classList.toggle("on", state.cats.includes(b.dataset.c)));
   const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
-  const match = n => !terms.length || terms.every(t => (n.text + " " + n.refs.map(r => r.label + " " + r.title + " " + r.pmid).join(" ")).toLowerCase().includes(t));
+  const match = n => !terms.length || terms.every(t => (n.text + " " + (n.zh || "") + " " + n.refs.map(r => r.label + " " + r.title + " " + r.pmid).join(" ")).toLowerCase().includes(t));
   let total = 0, all = 0;
   const html = data.categories.filter(c => state.cats.includes(c.id)).map(c => {
     const parts = [];
@@ -175,7 +190,7 @@ function render(){
       if (!ns.length) continue;
       parts.push(`<div class="sub ${k}"><h3>${k === "core" ? "Core knowledge" : "Recent updates"}
           ${k === "recent" ? "<small>· from EM Weekly</small>" : ""}</h3>
-        <ol class="notes">${ns.map(n => `<li>${hl(n.text, terms)}${refsHTML(n.refs)}</li>`).join("")}</ol></div>`);
+        <ol class="notes">${ns.map(n => `<li>${noteHTML(n, terms)}${refsHTML(n.refs)}</li>`).join("")}</ol></div>`);
     }
     if (!parts.length) return "";
     const n = parts.join("").split("<li>").length - 1;
@@ -195,6 +210,8 @@ async function init(){
   if (h.has("k")) state.kind = h.get("k");
   if (h.has("c")) state.cats = h.get("c").split(",").filter(c => ids.includes(c));
   if (h.has("q")) { state.q = h.get("q"); $("#q").value = state.q; }
+  if (h.has("l")) state.lang = h.get("l");
+  if (!["en","zh","both"].includes(state.lang)) state.lang = "both";
   const SHORT = {general:"General", critical:"Critical Care", pediatric:"Pediatric", ems:"EMS", toxicology:"Toxicology",
     ultrasound:"Ultrasound", disaster:"Disaster", hyperbaric:"Hyperbaric", sports:"Sports", geriatric:"Geriatric",
     neurology:"Neurology", trauma:"Trauma"};
@@ -203,6 +220,7 @@ async function init(){
   render();
 }
 $("#kind").addEventListener("click", e => { const b = e.target.closest("button"); if (b){ state.kind = b.dataset.k; render(); } });
+$("#lang").addEventListener("click", e => { const b = e.target.closest("button"); if (b){ state.lang = b.dataset.l; render(); } });
 $("#cats").addEventListener("click", e => {
   const b = e.target.closest(".chip"); if (!b) return;
   const c = b.dataset.c; state.cats = state.cats.includes(c) ? state.cats.filter(x => x !== c) : [...state.cats, c];

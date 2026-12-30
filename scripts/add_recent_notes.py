@@ -6,7 +6,7 @@
       data files that are not yet cited anywhere in data/notes.json.
 
   python3 scripts/add_recent_notes.py --add new_notes.json
-      new_notes.json = [{"cat": "critical", "pmid": "43123456", "text": "..."}]
+      new_notes.json = [{"cat": "critical", "pmid": "43123456", "text": "...", "zh": "繁體中文翻譯"}]
       Appends each note to that category's "recent" list (label and title are
       built from the weekly data), bumps "version" and sets "updated" to today.
 
@@ -110,10 +110,13 @@ def cmd_add(path):
         a = arts.get(pmid)
         if not a:
             sys.exit(f"PMID {pmid} not found in data/weeks; add label manually")
-        bycat[cat]["recent"].append({
-            "text": text,
-            "refs": [{"pmid": pmid, "label": label_for(a), "title": a["title"]}],
-        })
+        note = {"text": text, "refs": [{"pmid": pmid, "label": label_for(a), "title": a["title"]}]}
+        zh = (item.get("zh") or "").strip()
+        if zh:
+            note["zh"] = zh
+        else:
+            print(f"warning {pmid}: no zh (Traditional Chinese) text")
+        bycat[cat]["recent"].append(note)
         used.add(pmid)
         added += 1
     if added:
