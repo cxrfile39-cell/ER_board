@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "version": 4,
+ "version": 5,
  "categories": [
   {
    "id": "general",
@@ -270,6 +270,26 @@
        "title": "Hydrocortisone plus Fludrocortisone for Adults with Septic Shock."
       }
      ]
+    },
+    {
+     "text": "TRISS: in septic shock, a transfusion threshold of hemoglobin 7 vs 9 g/dL gave similar 90-day mortality, ischemic events and life-support use, with fewer transfusions.",
+     "refs": [
+      {
+       "pmid": "25270275",
+       "label": "Holst et al. N Engl J Med 2014",
+       "title": "Lower versus higher hemoglobin threshold for transfusion in septic shock."
+      }
+     ]
+    },
+    {
+     "text": "VANISH: early vasopressin instead of norepinephrine did not improve kidney failure–free days in septic shock.",
+     "refs": [
+      {
+       "pmid": "27483065",
+       "label": "Gordon et al. JAMA 2016",
+       "title": "Effect of Early Vasopressin vs Norepinephrine on Kidney Failure in Patients With Septic Shock: The VANISH Randomized Clinical Trial."
+      }
+     ]
     }
    ],
    "recent": [
@@ -377,6 +397,26 @@
        "pmid": "35749802",
        "label": "Lin-Martore et al. Am J Emerg Med 2022",
        "title": "Diagnostic accuracy of point-of-care ultrasonography for intussusception in children: A systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "A single dose of oral ondansetron in children with gastroenteritis and dehydration reduces vomiting and facilitates oral rehydration in the ED.",
+     "refs": [
+      {
+       "pmid": "16625009",
+       "label": "Freedman et al. N Engl J Med 2006",
+       "title": "Oral ondansetron for gastroenteritis in a pediatric emergency department."
+      }
+     ]
+    },
+    {
+     "text": "Lactobacillus rhamnosus GG for 5 days did not improve outcomes versus placebo in preschool children with acute gastroenteritis.",
+     "refs": [
+      {
+       "pmid": "30462938",
+       "label": "Schnadower et al. N Engl J Med 2018",
+       "title": "Lactobacillus rhamnosus GG versus Placebo for Acute Gastroenteritis in Children."
       }
      ]
     }
@@ -506,6 +546,26 @@
        "pmid": "10683058",
        "label": "Gausche et al. JAMA 2000",
        "title": "Effect of out-of-hospital pediatric endotracheal intubation on survival and neurological outcome: a controlled clinical trial."
+      }
+     ]
+    },
+    {
+     "text": "PAD trial: training and equipping lay volunteers to use AEDs within a structured response system increased survival to discharge after public-location OHCA.",
+     "refs": [
+      {
+       "pmid": "15306665",
+       "label": "Hallstrom et al. N Engl J Med 2004",
+       "title": "Public-access defibrillation and survival after out-of-hospital cardiac arrest."
+      }
+     ]
+    },
+    {
+     "text": "ROC CCC: continuous chest compressions by EMS did not improve survival or favorable neurologic function compared with 30:2 interrupted compressions.",
+     "refs": [
+      {
+       "pmid": "26550795",
+       "label": "Nichol et al. N Engl J Med 2015",
+       "title": "Trial of Continuous or Interrupted Chest Compressions during CPR."
       }
      ]
     }
@@ -647,6 +707,26 @@
        "title": "Digoxin-specific antibody fragments in the treatment of digoxin toxicity."
       }
      ]
+    },
+    {
+     "text": "Hunter Serotonin Toxicity Criteria: clonus (inducible, spontaneous or ocular), agitation, diaphoresis, tremor and hyperreflexia predict serotonin toxicity; hypertonia and temperature >38 °C mark life-threatening cases.",
+     "refs": [
+      {
+       "pmid": "12925718",
+       "label": "Dunkley et al. QJM 2003",
+       "title": "The Hunter Serotonin Toxicity Criteria: simple and accurate diagnostic decision rules for serotonin toxicity."
+      }
+     ]
+    },
+    {
+     "text": "Early fomepizole in ethylene glycol poisoning prevents renal injury by blocking formation of toxic metabolites.",
+     "refs": [
+      {
+       "pmid": "10080845",
+       "label": "Brent et al. N Engl J Med 1999",
+       "title": "Fomepizole for the treatment of ethylene glycol poisoning. Methylpyrazole for Toxic Alcohols Study Group."
+      }
+     ]
     }
    ],
    "recent": [
@@ -764,6 +844,26 @@
        "pmid": "29866583",
        "label": "Atkinson et al. Ann Emerg Med 2018",
        "title": "Does Point-of-Care Ultrasonography Improve Clinical Outcomes in Emergency Department Patients With Undifferentiated Hypotension? An International Randomized Controlled Trial From the SHoC-ED Investigators."
+      }
+     ]
+    },
+    {
+     "text": "Optic nerve sheath diameter on ultrasound shows good diagnostic accuracy for raised intracranial pressure and can support decisions on transfer or invasive monitoring.",
+     "refs": [
+      {
+       "pmid": "21505900",
+       "label": "Dubourg et al. Intensive Care Med 2011",
+       "title": "Ultrasonography of optic nerve sheath diameter for detection of raised intracranial pressure: a systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "Lung ultrasound is an accurate imaging alternative for diagnosing pneumonia in children.",
+     "refs": [
+      {
+       "pmid": "25780071",
+       "label": "Pereda et al. Pediatrics 2015",
+       "title": "Lung ultrasound for the diagnosis of pneumonia in children: a meta-analysis."
       }
      ]
     }
@@ -893,6 +993,26 @@
        "pmid": "17141705",
        "label": "Kelen et al. Lancet 2006",
        "title": "Inpatient disposition classification for the creation of hospital surge capacity: a multiphase study."
+      }
+     ]
+    },
+    {
+     "text": "1995 Chicago heat wave: the highest risk of heat death was in medically ill, socially isolated people without air conditioning—targets for heat-emergency interventions.",
+     "refs": [
+      {
+       "pmid": "8649494",
+       "label": "Semenza et al. N Engl J Med 1996",
+       "title": "Heat-related deaths during the July 1995 heat wave in Chicago."
+      }
+     ]
+    },
+    {
+     "text": "Boston Marathon bombing: extremity exsanguination was often untreated or managed with improvised tourniquets, supporting a military-style hemorrhage-control posture for all civilian first responders.",
+     "refs": [
+      {
+       "pmid": "25710432",
+       "label": "King et al. J Trauma Acute Care Surg 2015",
+       "title": "Tourniquet use at the Boston Marathon bombing: Lost in translation."
       }
      ]
     }
@@ -1034,6 +1154,31 @@
        "title": "Hyperbaric oxygen therapy for late radiation tissue injury."
       }
      ]
+    },
+    {
+     "text": "Iatrogenic cerebral arterial gas embolism: longer time to hyperbaric oxygen was associated with lower probability of a favorable outcome—start HBOT as early as possible.",
+     "refs": [
+      {
+       "pmid": "37434172",
+       "label": "Fakkert et al. Crit Care 2023",
+       "title": "Early hyperbaric oxygen therapy is associated with favorable outcome in patients with iatrogenic cerebral arterial gas embolism: systematic review and individual patient data meta-analysis of observational studies."
+      }
+     ]
+    },
+    {
+     "text": "HBO in necrotizing soft tissue infection: a meta-analysis of retrospective studies suggests lower mortality and complications, but evidence is weak and biased; surgery remains the cornerstone and RCTs are lacking.",
+     "refs": [
+      {
+       "pmid": "36966323",
+       "label": "Huang et al. World J Emerg Surg 2023",
+       "title": "The effect of hyperbaric oxygen therapy on the clinical outcomes of necrotizing soft tissue infections: a systematic review and meta-analysis."
+      },
+      {
+       "pmid": "30985236",
+       "label": "Faunø Thrane et al. Infect Dis (Lond) 2019",
+       "title": "Scarce evidence of efficacy of hyperbaric oxygen therapy in necrotizing soft tissue infection: a systematic review."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1151,6 +1296,26 @@
        "pmid": "29481910",
        "label": "Pasquier et al. Resuscitation 2018",
        "title": "Hypothermia outcome prediction after extracorporeal life support for hypothermic cardiac arrest patients: The HOPE score."
+      }
+     ]
+    },
+    {
+     "text": "Acute severe ankle sprain: a short period of immobilization in a below-knee cast (or Aircast) gave faster recovery than tubular compression bandage alone.",
+     "refs": [
+      {
+       "pmid": "19217992",
+       "label": "Lamb et al. Lancet 2009",
+       "title": "Mechanical supports for acute, severe ankle sprain: a pragmatic, multicentre, randomised controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "Recommending strict rest for 5 days after adolescent concussion offered no benefit over usual care and increased symptom reporting.",
+     "refs": [
+      {
+       "pmid": "25560444",
+       "label": "Thomas et al. Pediatrics 2015",
+       "title": "Benefits of strict rest after acute concussion: a randomized controlled trial."
       }
      ]
     }
@@ -1280,6 +1445,26 @@
        "pmid": "10053175",
        "label": "Inouye et al. N Engl J Med 1999",
        "title": "A multicomponent intervention to prevent delirium in hospitalized older patients."
+      }
+     ]
+    },
+    {
+     "text": "Most emergency hospitalizations for adverse drug events in older adults come from a few common drugs (warfarin, insulin, oral antiplatelets, oral hypoglycemics) rather than classic 'high-risk' medications.",
+     "refs": [
+      {
+       "pmid": "22111719",
+       "label": "Budnitz et al. N Engl J Med 2011",
+       "title": "Emergency hospitalizations for adverse drug events in older Americans."
+      }
+     ]
+    },
+    {
+     "text": "Under-triage with the Field Triage Guidelines remains above the 5% target and is higher in older adults and children.",
+     "refs": [
+      {
+       "pmid": "35191799",
+       "label": "Lupton et al. Prehosp Emerg Care 2023",
+       "title": "Under-Triage and Over-Triage Using the Field Triage Guidelines for Injured Patients: A Systematic Review."
       }
      ]
     }
@@ -1436,6 +1621,26 @@
        "title": "Intramuscular versus intravenous therapy for prehospital status epilepticus."
       }
      ]
+    },
+    {
+     "text": "INTERACT2: intensive BP lowering (target SBP <140 mmHg) in acute ICH did not significantly reduce death or severe disability, though ordinal analysis suggested better functional outcomes.",
+     "refs": [
+      {
+       "pmid": "23713578",
+       "label": "Anderson et al. N Engl J Med 2013",
+       "title": "Rapid blood-pressure lowering in patients with acute intracerebral hemorrhage."
+      }
+     ]
+    },
+    {
+     "text": "CADISS: antiplatelet and anticoagulant therapy showed no difference in preventing stroke or death in cervical artery dissection; stroke was rare in both groups.",
+     "refs": [
+      {
+       "pmid": "25684164",
+       "label": "CADISS trial investigators et al. Lancet Neurol 2015",
+       "title": "Antiplatelet treatment compared with anticoagulation treatment for cervical artery dissection (CADISS): a randomised trial."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1568,6 +1773,26 @@
        "pmid": "30032977",
        "label": "Moore et al. Lancet 2018",
        "title": "Plasma-first resuscitation to treat haemorrhagic shock during emergency ground transportation in an urban area: a randomised trial."
+      }
+     ]
+    },
+    {
+     "text": "Hypotensive penetrating torso trauma: delaying aggressive fluid resuscitation until operative intervention improved outcome.",
+     "refs": [
+      {
+       "pmid": "7935634",
+       "label": "Bickell et al. N Engl J Med 1994",
+       "title": "Immediate versus delayed fluid resuscitation for hypotensive patients with penetrating torso injuries."
+      }
+     ]
+    },
+    {
+     "text": "Unstable pelvic fracture: preperitoneal packing versus angioembolization cannot be conclusively compared; more than a quarter of packing patients still needed angioembolization for hemorrhage control.",
+     "refs": [
+      {
+       "pmid": "34991126",
+       "label": "McDonogh et al. J Trauma Acute Care Surg 2022",
+       "title": "Preperitoneal packing versus angioembolization for the initial management of hemodynamically unstable pelvic fracture: A systematic review and meta-analysis."
       }
      ]
     }
