@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "version": 11,
+ "version": 12,
  "categories": [
   {
    "id": "general",
@@ -264,6 +264,26 @@
        "pmid": "26501533",
        "label": "Friedman et al. JAMA 2015",
        "title": "Naproxen With Cyclobenzaprine, Oxycodone/Acetaminophen, or Placebo for Treating Acute Low Back Pain: A Randomized Clinical Trial."
+      }
+     ]
+    },
+    {
+     "text": "TMP-SMX after drainage of uncomplicated skin abscess improved cure rates versus placebo where MRSA is prevalent.",
+     "refs": [
+      {
+       "pmid": "26962903",
+       "label": "Talan et al. N Engl J Med 2016",
+       "title": "Trimethoprim-Sulfamethoxazole versus Placebo for Uncomplicated Skin Abscess."
+      }
+     ]
+    },
+    {
+     "text": "Ottawa Heart Failure Risk Scale is highly sensitive for serious adverse events in acute heart failure (threshold >1), with sensitivity improved by NT-proBNP, though admissions increase.",
+     "refs": [
+      {
+       "pmid": "27976497",
+       "label": "Stiell et al. Acad Emerg Med 2017",
+       "title": "Prospective and Explicit Clinical Validation of the Ottawa Heart Failure Risk Scale, With and Without Use of Quantitative NT-proBNP."
       }
      ]
     }
@@ -570,6 +590,26 @@
        "title": "A comparison of albumin and saline for fluid resuscitation in the intensive care unit."
       }
      ]
+    },
+    {
+     "text": "65 trial: permissive hypotension (MAP 60–65) in patients ≥65 years on vasopressors did not significantly reduce 90-day mortality.",
+     "refs": [
+      {
+       "pmid": "32049269",
+       "label": "Lamontagne et al. JAMA 2020",
+       "title": "Effect of Reduced Exposure to Vasopressors on 90-Day Mortality in Older Critically Ill Patients With Vasodilatory Hypotension: A Randomized Clinical Trial."
+      }
+     ]
+    },
+    {
+     "text": "Cochrane: succinylcholine produces superior intubating conditions to rocuronium for RSI.",
+     "refs": [
+      {
+       "pmid": "26512948",
+       "label": "Tran et al. Cochrane Database Syst Rev 2015",
+       "title": "Rocuronium versus succinylcholine for rapid sequence induction intubation."
+      }
+     ]
     }
    ],
    "recent": [
@@ -837,6 +877,26 @@
        "pmid": "12037754",
        "label": "Samuel et al. J Pediatr Surg 2002",
        "title": "Pediatric appendicitis score."
+      }
+     ]
+    },
+    {
+     "text": "CATCH rule for minor head injury: high-risk factors are GCS <15 at 2 h, suspected open skull fracture, worsening headache and irritability; medium-risk factors are large boggy scalp hematoma, signs of basal skull fracture and dangerous mechanism.",
+     "refs": [
+      {
+       "pmid": "20142371",
+       "label": "Osmond et al. CMAJ 2010",
+       "title": "CATCH: a clinical decision rule for the use of computed tomography in children with minor head injury."
+      }
+     ]
+    },
+    {
+     "text": "Pediatric fracture pain: oral morphine was no more effective than ibuprofen and caused more adverse effects; ibuprofen remains first-line for outpatients.",
+     "refs": [
+      {
+       "pmid": "25349008",
+       "label": "Poonai et al. CMAJ 2014",
+       "title": "Oral administration of morphine versus ibuprofen to manage postfracture pain in children: a randomized trial."
       }
      ]
     }
@@ -1126,6 +1186,26 @@
        "pmid": "11397740",
        "label": "Pell et al. BMJ 2001",
        "title": "Effect of reducing ambulance response times on deaths from out of hospital cardiac arrest: cohort study."
+      }
+     ]
+    },
+    {
+     "text": "OHCA: compression depth was often suboptimal, and greater depth was strongly associated with survival.",
+     "refs": [
+      {
+       "pmid": "22202708",
+       "label": "Stiell et al. Crit Care Med 2012",
+       "title": "What is the role of chest compression depth during out-of-hospital cardiac arrest resuscitation?"
+      }
+     ]
+    },
+    {
+     "text": "ALPS secondary analysis: antiarrhythmic benefit point estimates were greater by the IV than the intraosseous route (underpowered for interaction).",
+     "refs": [
+      {
+       "pmid": "31941354",
+       "label": "Daya et al. Circulation 2020",
+       "title": "Survival After Intravenous Versus Intraosseous Amiodarone, Lidocaine, or Placebo in Out-of-Hospital Shock-Refractory Cardiac Arrest."
       }
      ]
     }
@@ -1427,6 +1507,26 @@
        "title": "Intravenous Haloperidol Versus Ondansetron for Cannabis Hyperemesis Syndrome (HaVOC): A Randomized, Controlled Trial."
       }
      ]
+    },
+    {
+     "text": "Bupropion overdose: 27.9% had seizures, and only 1.8% seized more than 8 h after arrival — none of whom were asymptomatic on arrival.",
+     "refs": [
+      {
+       "pmid": "32212940",
+       "label": "Offerman et al. Clin Toxicol (Phila) 2020",
+       "title": "Bupropion associated seizures following acute overdose: who develops late seizures."
+      }
+     ]
+    },
+    {
+     "text": "ANZ 2020 paracetamol guideline: two-bag acetylcysteine regimen (200 mg/kg over 4 h, then 100 mg/kg over 16 h) with similar efficacy and fewer adverse reactions than the three-bag regimen.",
+     "refs": [
+      {
+       "pmid": "31786822",
+       "label": "Chiew et al. Med J Aust 2020",
+       "title": "Updated guidelines for the management of paracetamol poisoning in Australia and New Zealand."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1704,6 +1804,26 @@
        "pmid": "25575244",
        "label": "Brass et al. Cochrane Database Syst Rev 2015",
        "title": "Ultrasound guidance versus anatomical landmarks for internal jugular vein catheterization."
+      }
+     ]
+    },
+    {
+     "text": "Color Doppler ultrasound has high diagnostic accuracy for testicular torsion but should be integrated with clinical assessment and timely access.",
+     "refs": [
+      {
+       "pmid": "40368720",
+       "label": "Alexander et al. Eur Urol Focus 2026",
+       "title": "Ultrasound for the Diagnosis of Testicular Torsion: A Systematic Review and Meta-analysis of Diagnostic Accuracy."
+      }
+     ]
+    },
+    {
+     "text": "POCUS accuracy review: two-point compression for DVT had pooled sensitivity 89% and specificity 96%.",
+     "refs": [
+      {
+       "pmid": "38694948",
+       "label": "Popat et al. Cureus 2024",
+       "title": "Utilization of Point-of-Care Ultrasound as an Imaging Modality in the Emergency Department: A Systematic Review and Meta-Analysis."
       }
      ]
     }
@@ -1993,6 +2113,26 @@
        "pmid": "18051671",
        "label": "Wenck et al. Public Health Rep 2007",
        "title": "Rapid assessment of exposure to chlorine released from a train derailment and resulting health impact."
+      }
+     ]
+    },
+    {
+     "text": "After the Great East Japan Earthquake, older adults in Miyagi had increased deaths from stroke, pneumonia and senility in 2011.",
+     "refs": [
+      {
+       "pmid": "36981965",
+       "label": "Fujimaki et al. Int J Environ Res Public Health 2023",
+       "title": "Major Causes of Death among Older Adults after the Great East Japan Earthquake: A Retrospective Study."
+      }
+     ]
+    },
+    {
+     "text": "Pediatric ED visits fell more sharply than adult visits during the COVID-19 pandemic, including for serious conditions, suggesting avoided necessary care.",
+     "refs": [
+      {
+       "pmid": "33257144",
+       "label": "Pines et al. Am J Emerg Med 2021",
+       "title": "Characterizing pediatric emergency department visits during the COVID-19 pandemic."
       }
      ]
     }
@@ -2299,6 +2439,26 @@
        "title": "Audit of practice in Australasian hyperbaric units on the incidence of central nervous system oxygen toxicity."
       }
      ]
+    },
+    {
+     "text": "In-water recompression (shallow, short oxygen protocols) lacks comparative outcome data and carries oxygen-convulsion drowning risk; it may be justified only for life- or limb-threatening DCI by trained, equipped divers when a chamber is unavailable.",
+     "refs": [
+      {
+       "pmid": "29888380",
+       "label": "Doolette et al. Diving Hyperb Med 2018",
+       "title": "In-water recompression."
+      }
+     ]
+    },
+    {
+     "text": "Immersion pulmonary edema: underlying cardiopulmonary disease may be a common predisposing factor in recreational swimmers and divers.",
+     "refs": [
+      {
+       "pmid": "25222821",
+       "label": "Peacher et al. Med Sci Sports Exerc 2015",
+       "title": "Immersion pulmonary edema and comorbidities: case series and updated review."
+      }
+     ]
     }
    ],
    "recent": [
@@ -2576,6 +2736,26 @@
        "pmid": "23081689",
        "label": "Low et al. BMJ 2012",
        "title": "Identifying the lowest effective dose of acetazolamide for the prophylaxis of acute mountain sickness: systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "Dexamethasone (4 mg every 6 h) reduced acute mountain sickness symptoms in a simulated-altitude crossover trial.",
+     "refs": [
+      {
+       "pmid": "6700643",
+       "label": "Johnson et al. N Engl J Med 1984",
+       "title": "Prevention of acute mountain sickness by dexamethasone."
+      }
+     ]
+    },
+    {
+     "text": "Exertional collapse with sickle cell trait: sickling can start within minutes of all-out exertion and cause life-threatening ischemic rhabdomyolysis.",
+     "refs": [
+      {
+       "pmid": "17923725",
+       "label": "Eichner et al. J Sport Rehabil 2007",
+       "title": "Sickle cell trait."
       }
      ]
     }
@@ -2865,6 +3045,26 @@
        "pmid": "41170758",
        "label": "Kerr et al. J Am Geriatr Soc 2026",
        "title": "Applying the Canadian Head CT Criteria to Older Adults Seen in the Emergency Department After a Fall."
+      }
+     ]
+    },
+    {
+     "text": "A scripted nurse telephone follow-up after ED discharge did not improve health services use or discharge-plan adherence in older adults.",
+     "refs": [
+      {
+       "pmid": "33602115",
+       "label": "van Loon-van Gaalen et al. Int J Emerg Med 2021",
+       "title": "The effect of a telephone follow-up call for older patients, discharged home from the emergency department on health-related outcomes: a systematic review of controlled studies."
+      }
+     ]
+    },
+    {
+     "text": "Atypical ACS presentation is more common at older ages and with heart failure.",
+     "refs": [
+      {
+       "pmid": "22849917",
+       "label": "Pinto et al. Acta Med Port 2011",
+       "title": "[Prevalence and determinants of atypical presentation of acute coronary syndrome]."
       }
      ]
     }
@@ -3181,6 +3381,26 @@
        "title": "Trial of Endovascular Treatment of Acute Basilar-Artery Occlusion."
       }
      ]
+    },
+    {
+     "text": "Cerebral venous thrombosis prognosis is better than previously reported, but about 13% of patients have identifiable high-risk features for poor outcome.",
+     "refs": [
+      {
+       "pmid": "14976332",
+       "label": "Ferro et al. Stroke 2004",
+       "title": "Prognosis of cerebral vein and dural sinus thrombosis: results of the International Study on Cerebral Vein and Dural Sinus Thrombosis (ISCVT)."
+      }
+     ]
+    },
+    {
+     "text": "Cochrane: the Epley manoeuvre is safe and effective for posterior canal BPPV, though recurrence is high (36%).",
+     "refs": [
+      {
+       "pmid": "25485940",
+       "label": "Hilton et al. Cochrane Database Syst Rev 2014",
+       "title": "The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo."
+      }
+     ]
     }
    ],
    "recent": [
@@ -3473,6 +3693,26 @@
        "pmid": "23114485",
        "label": "Clancy et al. J Trauma Acute Care Surg 2012",
        "title": "Screening for blunt cardiac injury: an Eastern Association for the Surgery of Trauma practice management guideline."
+      }
+     ]
+    },
+    {
+     "text": "Universal neck CTA screening found blunt cerebrovascular injury more common than expected; selective screening criteria performed poorly.",
+     "refs": [
+      {
+       "pmid": "33502144",
+       "label": "Black et al. J Trauma Acute Care Surg 2021",
+       "title": "Universal screening for blunt cerebrovascular injury."
+      }
+     ]
+    },
+    {
+     "text": "Severe TBI: brain tissue oxygen-guided management was associated with lower mortality and ICP (very low certainty).",
+     "refs": [
+      {
+       "pmid": "35364437",
+       "label": "Hays et al. J Clin Neurosci 2022",
+       "title": "Effects of brain tissue oxygen (PbtO_2_) guided management on patient outcomes following severe traumatic brain injury: A systematic review and meta-analysis."
       }
      ]
     }
