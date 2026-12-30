@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "version": 12,
+ "version": 13,
  "categories": [
   {
    "id": "general",
@@ -306,6 +306,36 @@
        "pmid": "42994114",
        "label": "Fida et al. J Emerg Med 2026",
        "title": "Comparative Efficacy and Safety of Intranasal Opioids vs. Intravenous Morphine for Acute Moderate-to-Severe Pain: A Systematic Review and Meta-Analysis of Randomized Controlled Trials."
+      }
+     ]
+    },
+    {
+     "text": "ACEP 2026 expert panel: the ALTERD framework (assess, look, treat, evaluate risk, reassess, disposition) is a digital point-of-care tool for ED evaluation and care of hepatic encephalopathy.",
+     "refs": [
+      {
+       "pmid": "42900941",
+       "label": "Baugh et al. West J Emerg Med 2026",
+       "title": "Emergency Department Evaluation and Care of Hepatic Encephalopathy: ACEP Expert Panel Recommendations."
+      }
+     ]
+    },
+    {
+     "text": "Systematic review of 17 ED RCTs: multimodal nonopioid strategies gave comparable or better analgesia than opioid-first regimens — ibuprofen-acetaminophen for musculoskeletal pain, prochlorperazine-diphenhydramine for migraine, IM diclofenac or IV paracetamol for renal colic.",
+     "refs": [
+      {
+       "pmid": "43019972",
+       "label": "Chijioke et al. J Emerg Med 2026",
+       "title": "Multimodal Nonopioid Analgesia Versus Opioid-First Approaches for Acute Pain in the Emergency Department: A Systematic Review of Randomized Controlled Trials."
+      }
+     ]
+    },
+    {
+     "text": "ED HIV post-exposure prophylaxis audit: first-line regimens and follow-up were usually documented, but complete exposure-risk assessment (47%) and baseline investigations (13%) were uncommon — a structured body-fluid exposure pathway is suggested.",
+     "refs": [
+      {
+       "pmid": "42995147",
+       "label": "MacIvor et al. Emerg Med Australas 2026",
+       "title": "Emergency Department Management of Body-Fluid Exposures Receiving Human Immunodeficiency Virus Post-Exposure Prophylaxis: Adherence to Australian Guideline Recommendations."
       }
      ]
     }
@@ -622,6 +652,26 @@
        "title": "2026 guideline updates for acute pulmonary embolism."
       }
      ]
+    },
+    {
+     "text": "SSC 2026 vs German Sepsis Society 2025: both endorse early anti-infectives, balanced crystalloids, norepinephrine first-line, capillary refill time and prolonged/continuous beta-lactam infusion; SSC 2026 adds graded sepsis terminology, MAP 60–65 for patients ≥65, prehospital treatment and source control within 6 h.",
+     "refs": [
+      {
+       "pmid": "42972097",
+       "label": "Schmoch et al. Anaesthesiologie 2026",
+       "title": "[New sepsis guidelines: Surviving Sepsis Campaign 2026 and German Sepsis Society 2025 -Competing or complementary?]."
+      }
+     ]
+    },
+    {
+     "text": "Systematic review: serial cardiac ultrasound parameters (EF, TAPSE, RV/LV) in acutely ill adults showed no consistent association with outcomes, and one RCT of ultrasound-guided treatment found no difference from usual care.",
+     "refs": [
+      {
+       "pmid": "42972234",
+       "label": "Arvig et al. BMC Emerg Med 2026",
+       "title": "Serial cardiac ultrasound in acutely ill adults: a systematic review."
+      }
+     ]
     }
    ]
   },
@@ -929,6 +979,36 @@
        "pmid": "43214841",
        "label": "Alqamshi et al. Cureus 2026",
        "title": "Efficacy and Safety of Buccal Midazolam for Acute Seizures in Pediatric Populations: A Systematic Review of Randomized Controlled Trials."
+      }
+     ]
+    },
+    {
+     "text": "Meta-analysis (26,683 febrile infants): a positive respiratory viral test lowered invasive bacterial infection risk (0.5% vs 3.2%), especially in infants >28 days (0.29%); neonates still need standard evaluation (1.2%).",
+     "refs": [
+      {
+       "pmid": "43217397",
+       "label": "Evans et al. EClinicalMedicine 2026",
+       "title": "The utility of respiratory viral testing in the risk stratification of young febrile infants presenting to emergency care settings: a systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "Dislodged pediatric balloon gastrostomy tube (ASPEN-based): aspiration of gastric contents is a practical first-line confirmation for mature tracts; use imaging or specialist help for immature tracts, failed aspiration or uncertain position.",
+     "refs": [
+      {
+       "pmid": "43231020",
+       "label": "Rempel et al. Nutr Clin Pract 2026",
+       "title": "Replacement of dislodged pediatric balloon gastrostomy tubes: Translating American Society for Parenteral and Enteral Nutrition guidelines into practice."
+      }
+     ]
+    },
+    {
+     "text": "Delphi recommendations for child sex trafficking in pediatric EDs: assess vulnerability factors, use a trauma- and violence-informed approach, and link to in-hospital and community anti-trafficking services.",
+     "refs": [
+      {
+       "pmid": "42992470",
+       "label": "Balasa et al. J Interpers Violence 2026",
+       "title": "Evidence-Informed Recommendations for Child Sex Trafficking Identification and Response in Ontario Pediatric Emergency Departments: A Modified Delphi Method Study."
       }
      ]
     }
@@ -1240,6 +1320,36 @@
        "title": "Prehospital tranexamic acid in trauma and traumatic brain injury: a systematic review with meta-analysis of randomized comparative evidence."
       }
      ]
+    },
+    {
+     "text": "Systematic review (17 studies, 17,115 adults): prehospital opioids, ketamine, methoxyflurane and paracetamol for trauma pain were effective with minor adverse effects and almost no drug-attributed serious events.",
+     "refs": [
+      {
+       "pmid": "42947661",
+       "label": "Alkoby-Meshulam et al. Emerg Med Australas 2026",
+       "title": "Prehospital Analgesia in Trauma: A Systematic Review of Current Evidence."
+      }
+     ]
+    },
+    {
+     "text": "Mechanical ventilation during OHCA: the guideline rate of 10/min was delivered in only half of ventilated minutes, with frequent upward deviations raising minute ventilation.",
+     "refs": [
+      {
+       "pmid": "43141203",
+       "label": "Beiske et al. Resusc Plus 2026",
+       "title": "Guideline adherence in intra-arrest mechanical ventilation during out-of-hospital cardiac arrest: respiratory frequency and its association with minute ventilation in a retrospective device-registry study."
+      }
+     ]
+    },
+    {
+     "text": "Delphi study: experts identified two AED-integrated camera viewpoints suitable for dispatcher-assisted assessment of breathing, compressions and ventilation (simulated setting only).",
+     "refs": [
+      {
+       "pmid": "43094267",
+       "label": "Darné et al. J Eval Clin Pract 2026",
+       "title": "Expert-Selected Camera Viewpoints for Dispatcher-Assisted BLS: A Delphi Consensus Study."
+      }
+     ]
     }
    ]
   },
@@ -1547,6 +1657,36 @@
        "pmid": "42974584",
        "label": "Mohammed et al. Paediatr Child Health 2026",
        "title": "Extended-release guanfacine overdose in a pediatric emergency department: a systematic review and a 10-year retrospective chart review."
+      }
+     ]
+    },
+    {
+     "text": "Cannabis dabbing (case-based systematic review): pulmonary complications in 56% (ARDS 33%, ECMO 13%), cardiovascular 44% and psychiatric 38% — recognize the dabbing toxidrome.",
+     "refs": [
+      {
+       "pmid": "43160108",
+       "label": "Keller et al. J Emerg Med 2026",
+       "title": "A Systematic Review of the Toxic Effects of Cannabis Dabbing."
+      }
+     ]
+    },
+    {
+     "text": "IAS-USA 2026: offer antiretroviral PEP after potential HIV exposure and doxycycline PEP after sex for people at risk of syphilis and chlamydia; emergency clinicians are well placed to prescribe HIV/STI prevention.",
+     "refs": [
+      {
+       "pmid": "43117132",
+       "label": "Buchbinder et al. JAMA 2026",
+       "title": "Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the International Antiviral Society-USA Panel."
+      }
+     ]
+    },
+    {
+     "text": "Systematic review: ketofol is a reasonable alternative to propofol for procedural sedation when respiratory or hemodynamic reserve is limited, though benefit depends on the ratio; propofol remains the reference hypnotic.",
+     "refs": [
+      {
+       "pmid": "43114081",
+       "label": "Erdem et al. Curr Pharm Des 2026",
+       "title": "Current Use and Safety Profile of Propofol and Ketofol in Acute and Emergency Care: A Systematic Review."
       }
      ]
     }
@@ -1858,6 +1998,36 @@
        "title": "Artificial intelligence-assisted point-of-care ultrasound training in novice learners: a systematic review and quality appraisal of controlled trials."
       }
      ]
+    },
+    {
+     "text": "Umbrella review (197 diagnostic reviews): POCUS shows promising accuracy across adult non-traumatic emergency conditions — often very high specificity — but evidence certainty is frequently low.",
+     "refs": [
+      {
+       "pmid": "42907895",
+       "label": "Schneider et al. BMC Med 2026",
+       "title": "Diagnostic accuracy of point-of-care ultrasound in adult non-traumatic emergency medicine: an umbrella review."
+      }
+     ]
+    },
+    {
+     "text": "Meta-analysis: emergency clinician POCUS for proximal DVT had pooled sensitivity 0.91 and specificity 0.95 (two-point 0.87, three-point/extended 0.92 sensitivity).",
+     "refs": [
+      {
+       "pmid": "42961238",
+       "label": "Huang et al. Sci Prog 2026",
+       "title": "Diagnostic accuracy of point-of-care ultrasound for proximal lower-extremity deep vein thrombosis in emergency settings: A systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "Systematic review: lung ultrasound helps identify congestion in acute cardiogenic pulmonary edema, especially combined with clinical and echo assessment, but isolated B-lines are insufficient to establish etiology.",
+     "refs": [
+      {
+       "pmid": "43205476",
+       "label": "Nassif et al. Curr Probl Cardiol 2026",
+       "title": "Diagnostic accuracy of lung ultrasonography for acute cardiogenic pulmonary edema in adults: a systematic review."
+      }
+     ]
     }
    ]
   },
@@ -2165,6 +2335,36 @@
        "pmid": "43141165",
        "label": "Bandpey et al. Arch Acad Emerg Med 2026",
        "title": "Developing Consensus-Based Criteria for Intensive Care Unit Admission Prioritization During Mass Casualty Incidents: A Delphi Study in Iran."
+      }
+     ]
+    },
+    {
+     "text": "Prehospital heat stroke cooling devices: of 18 FDA devices, only 3 met the ideal cooling rate (≥0.155 °C/min) and none combined effectiveness, portability, field readiness and reusability.",
+     "refs": [
+      {
+       "pmid": "42958936",
+       "label": "Londono et al. Prehosp Disaster Med 2026",
+       "title": "Heat Stroke Cooling Devices for Prehospital Use: A Systematic Review."
+      }
+     ]
+    },
+    {
+     "text": "Network meta-analysis (54 studies): after mass casualty events, trauma-focused therapies — early EMDR, exposure therapy and CBT — had the largest effects on PTSD in survivors and responders.",
+     "refs": [
+      {
+       "pmid": "42908503",
+       "label": "Macgowan et al. J Trauma Stress 2026",
+       "title": "Psychosocial interventions for adult survivors and responders exposed to mass casualty events: A systematic review and network meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "CBRN risk communication: everyone needs transparent, consistent information from trusted sources on health risks and protective actions, tailored for diverse and at-risk populations.",
+     "refs": [
+      {
+       "pmid": "42958148",
+       "label": "Brooks et al. BMC Public Health 2026",
+       "title": "Communicating with diverse populations before, during and after Chemical, Biological, Radiological and Nuclear (CBRN) events: systematic literature review."
       }
      ]
     }
@@ -2481,6 +2681,36 @@
        "title": "Hyperbaric Oxygen Treatment for Radiation-Induced Laryngeal Chondroradionecrosis: A Systematic Review."
       }
      ]
+    },
+    {
+     "text": "Living systematic review of HBOT for long COVID: RCT results conflict (benefit with 40 sessions, none with 10), certainty is low, and some severely affected patients deteriorated.",
+     "refs": [
+      {
+       "pmid": "43181105",
+       "label": "Boet et al. Diving Hyperb Med 2026",
+       "title": "Benefits and harms of hyperbaric oxygen therapy to treat long COVID: a living systematic review."
+      }
+     ]
+    },
+    {
+     "text": "Brazilian 2026 sudden hearing loss guideline: systemic and/or intratympanic corticosteroids first-line, with hyperbaric oxygen considered in selected patients.",
+     "refs": [
+      {
+       "pmid": "42981831",
+       "label": "Bahmad et al. Braz J Otorhinolaryngol 2026",
+       "title": "Clinical practice guideline: sudden hearing loss ‒ The Brazilian taskforce (ABORL/SBO) 2026."
+      }
+     ]
+    },
+    {
+     "text": "Meta-analysis of 14 RCTs: HBOT improved global cognition after acquired brain injury (SMD 0.59), but most trials had high risk of bias.",
+     "refs": [
+      {
+       "pmid": "43217984",
+       "label": "He et al. Arch Phys Med Rehabil 2026",
+       "title": "Hyperbaric oxygen therapy for cognitive impairment in patients with acquired brain injury: A systematic review and meta-analysis of randomized controlled trials."
+      }
+     ]
     }
    ]
   },
@@ -2790,6 +3020,36 @@
        "title": "Task Force 9: Clinical Considerations for the Care of Athletes with Cardiac Channelopathies."
       }
      ]
+    },
+    {
+     "text": "First-time traumatic anterior shoulder dislocation in elite athletes: arthroscopic stabilization cut recurrence (3–14% vs 24–80%) but delayed return to play versus nonoperative care.",
+     "refs": [
+      {
+       "pmid": "43034674",
+       "label": "Fraser et al. Arthrosc Sports Med Rehabil 2026",
+       "title": "Arthroscopic Stabilization Reduces Recurrence but May Delay Return to Sport After First-Time Traumatic Anterior Shoulder Dislocation in Elite Male Athletes: A Systematic Review."
+      }
+     ]
+    },
+    {
+     "text": "Acute ankle injuries in athletes: conservative rehabilitation improves pain, range of motion, strength and balance short to mid term; return-to-play timing depends on severity.",
+     "refs": [
+      {
+       "pmid": "43203399",
+       "label": "Dalansi et al. Sports Med Open 2026",
+       "title": "Progression of Functional and Psychological Outcomes in Athletes with Acute Ankle Injuries Undergoing Non-surgical Rehabilitation: A Systematic Review."
+      }
+     ]
+    },
+    {
+     "text": "AMSSM 2026 position statement: traveling sports medicine physicians should apply athlete safeguarding policies to prevent interpersonal violence.",
+     "refs": [
+      {
+       "pmid": "43204871",
+       "label": "Kruse et al. Clin J Sport Med 2026",
+       "title": "American Medical Society for Sports Medicine Position Statement: Athlete Safeguarding Considerations for the Traveling Sports Medicine Physician."
+      }
+     ]
     }
    ]
   },
@@ -3097,6 +3357,26 @@
        "pmid": "43193909",
        "label": "Álvarez et al. BMC Geriatr 2026",
        "title": "Mapping the evidence on interventions to reduce potentially inappropriate prescriptions in older adults: a scoping overview of 127 systematic reviews."
+      }
+     ]
+    },
+    {
+     "text": "RSV burden in adults: ED incidence is higher in adults ≥65 years (685/100,000 person-years) than younger adults, supporting attention to RSV vaccination.",
+     "refs": [
+      {
+       "pmid": "43206437",
+       "label": "Li et al. NPJ Prim Care Respir Med 2026",
+       "title": "Respiratory syncytial virus disease burden among adults in community and primary care settings in high-income countries: a systematic review, meta-analysis, and modelling study."
+      }
+     ]
+    },
+    {
+     "text": "Delirium care quality indicators are fragmented and heterogeneous; one study developed 23 delirium-specific indicators for older ED patients.",
+     "refs": [
+      {
+       "pmid": "43110253",
+       "label": "Sadahiro et al. J Acad Consult Liaison Psychiatry 2026",
+       "title": "Quality Indicators in Delirium Care: A Systematic Review."
       }
      ]
     }
@@ -3423,6 +3703,26 @@
        "title": "Evaluating the impact of mobile stroke units on outcomes in patients with acute ischemic stroke: an updated systematic review and meta-analysis."
       }
      ]
+    },
+    {
+     "text": "Meta-analysis: about 1 in 4 acute ischemic strokes are LVO (23.1%), rising to 29.3% among EMS-transported patients; stroke mimics made up 23% of stroke alerts.",
+     "refs": [
+      {
+       "pmid": "42974367",
+       "label": "Brito et al. Stroke Vasc Interv Neurol 2026",
+       "title": "Prevalence of Large Vessel Occlusion Across Contemporary Stroke Care Settings: A Systematic Review and Meta-Analysis."
+      }
+     ]
+    },
+    {
+     "text": "Portable ultra-low-field MRI is a feasible bedside adjunct, good for ischemic injury and midline shift, but sensitivity for hemorrhage is lower and up to 28% of scans are nondiagnostic.",
+     "refs": [
+      {
+       "pmid": "42955613",
+       "label": "Mulhall et al. Emerg Radiol 2026",
+       "title": "Portable ultra-low field MRI in neurocritical care and intensive care units: A systematic review of diagnostic performance and feasibility."
+      }
+     ]
     }
    ]
   },
@@ -3735,6 +4035,26 @@
        "pmid": "43061367",
        "label": "Spruce et al. Trauma Surg Acute Care Open 2026",
        "title": "Prevention of fireworks-related injuries: a systematic review and practice management guideline from the Eastern Association for the Surgery of Trauma."
+      }
+     ]
+    },
+    {
+     "text": "A guideline-informed chest wall trauma pathway was associated with 3.4 fewer adjusted ICU days, concentrated in patients ventilated for chest wall injury.",
+     "refs": [
+      {
+       "pmid": "43111570",
+       "label": "Sutori et al. Eur J Trauma Emerg Surg 2026",
+       "title": "Implementation of a guideline-informed chest wall trauma pathway was associated with lower critical care burden, concentrated in chest-wall related ventilation: a two-era cohort study."
+      }
+     ]
+    },
+    {
+     "text": "EANS/WSES 2026 consensus produced 36 strong suggestions for managing severe isolated TBI in pregnant women (high-income settings).",
+     "refs": [
+      {
+       "pmid": "43145426",
+       "label": "Picetti et al. World J Emerg Surg 2026",
+       "title": "Executive summary of the joint consensus statement from the European association of neurosurgical societies (EANS) and the world society of emergency surgery (WSES) on the management of the pregnant women with severe isolated traumatic brain injury."
       }
      ]
     }
