@@ -1,6 +1,6 @@
 # EM Weekly｜急診醫學每週文獻
 
-製作者：JH CHIU MD · Claude 5.5
+製作者：JHC · Claude 5.5
 
 每週一自動從 PubMed 抓取前一週新收錄的急診醫學 **Journal Article / Review / Guideline**，依 12 個次專科分類，發布在 GitHub Pages。
 
