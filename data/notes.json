@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "version": 10,
+ "version": 11,
  "categories": [
   {
    "id": "general",
@@ -224,6 +224,46 @@
        "pmid": "25737484",
        "label": "Mahler et al. Circ Cardiovasc Qual Outcomes 2015",
        "title": "The HEART Pathway randomized trial: identifying emergency department patients with acute chest pain for early discharge."
+      }
+     ]
+    },
+    {
+     "text": "San Francisco Syncope Rule was derived as a sensitive tool for 7-day serious outcomes after syncope, pending prospective validation.",
+     "refs": [
+      {
+       "pmid": "14747812",
+       "label": "Quinn et al. Ann Emerg Med 2004",
+       "title": "Derivation of the San Francisco Syncope Rule to predict patients with short-term serious outcomes."
+      }
+     ]
+    },
+    {
+     "text": "DVT can be ruled out without ultrasound when clinical probability is unlikely (Wells) and D-dimer is negative.",
+     "refs": [
+      {
+       "pmid": "14507948",
+       "label": "Wells et al. N Engl J Med 2003",
+       "title": "Evaluation of D-dimer in the diagnosis of suspected deep-vein thrombosis."
+      }
+     ]
+    },
+    {
+     "text": "Renal colic: IM NSAIDs (diclofenac) gave the most effective sustained analgesia and seemed to have fewer side effects than IV morphine or IV paracetamol.",
+     "refs": [
+      {
+       "pmid": "26993881",
+       "label": "Pathan et al. Lancet 2016",
+       "title": "Delivering safe and effective analgesia for management of renal colic in the emergency department: a double-blind, multigroup, randomised controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "Acute nonradicular low back pain: adding cyclobenzaprine or oxycodone/acetaminophen to naproxen did not improve function or pain at 1 week.",
+     "refs": [
+      {
+       "pmid": "26501533",
+       "label": "Friedman et al. JAMA 2015",
+       "title": "Naproxen With Cyclobenzaprine, Oxycodone/Acetaminophen, or Placebo for Treating Acute Low Back Pain: A Randomized Clinical Trial."
       }
      ]
     }
@@ -490,6 +530,46 @@
        "title": "Effect of Intra-arrest Transport, Extracorporeal Cardiopulmonary Resuscitation, and Immediate Invasive Assessment and Treatment on Functional Neurologic Outcome in Refractory Out-of-Hospital Cardiac Arrest: A Randomized Clinical Trial."
       }
      ]
+    },
+    {
+     "text": "ARDSNet: lower tidal volume ventilation reduced mortality and increased ventilator-free days in ARDS.",
+     "refs": [
+      {
+       "pmid": "10793162",
+       "label": "Acute Respiratory Distress Syndrome Network et al. N Engl J Med 2000",
+       "title": "Ventilation with lower tidal volumes as compared with traditional tidal volumes for acute lung injury and the acute respiratory distress syndrome."
+      }
+     ]
+    },
+    {
+     "text": "PROSEVA: early, prolonged (≥16 h) prone positioning reduced 28- and 90-day mortality in severe ARDS (PaO2/FiO2 <150).",
+     "refs": [
+      {
+       "pmid": "23688302",
+       "label": "Guérin et al. N Engl J Med 2013",
+       "title": "Prone positioning in severe acute respiratory distress syndrome."
+      }
+     ]
+    },
+    {
+     "text": "CAPE COD: hydrocortisone lowered 28-day mortality in severe community-acquired pneumonia treated in the ICU.",
+     "refs": [
+      {
+       "pmid": "36942789",
+       "label": "Dequin et al. N Engl J Med 2023",
+       "title": "Hydrocortisone in Severe Community-Acquired Pneumonia."
+      }
+     ]
+    },
+    {
+     "text": "SAFE: 4% albumin and normal saline gave similar 28-day outcomes for ICU fluid resuscitation.",
+     "refs": [
+      {
+       "pmid": "15163774",
+       "label": "Finfer et al. N Engl J Med 2004",
+       "title": "A comparison of albumin and saline for fluid resuscitation in the intensive care unit."
+      }
+     ]
     }
    ],
    "recent": [
@@ -717,6 +797,46 @@
        "pmid": "16928974",
        "label": "Doria et al. Radiology 2006",
        "title": "US or CT for Diagnosis of Appendicitis in Children and Adults? A Meta-Analysis."
+      }
+     ]
+    },
+    {
+     "text": "Kocher criteria for septic hip vs transient synovitis: fever history, non-weight-bearing, ESR ≥40 mm/h, WBC >12,000; predicted probability of septic arthritis rises from <0.2% (0 predictors) to 99.6% (4).",
+     "refs": [
+      {
+       "pmid": "10608376",
+       "label": "Kocher et al. J Bone Joint Surg Am 1999",
+       "title": "Differentiating between septic arthritis and transient synovitis of the hip in children: an evidence-based clinical prediction algorithm."
+      }
+     ]
+    },
+    {
+     "text": "Bacterial Meningitis Score: children with CSF pleocytosis and none of the criteria have very low risk (0.1%) of bacterial meningitis; the two misses were younger than 2 months.",
+     "refs": [
+      {
+       "pmid": "17200475",
+       "label": "Nigrovic et al. JAMA 2007",
+       "title": "Clinical prediction rule for identifying children with cerebrospinal fluid pleocytosis at very low risk of bacterial meningitis."
+      }
+     ]
+    },
+    {
+     "text": "Febrile UTI in young children: oral cefixime is a safe and effective alternative to initial IV therapy.",
+     "refs": [
+      {
+       "pmid": "10390264",
+       "label": "Hoberman et al. Pediatrics 1999",
+       "title": "Oral versus initial intravenous therapy for urinary tract infections in young febrile children."
+      }
+     ]
+    },
+    {
+     "text": "Pediatric Appendicitis Score uses 8 variables (cough/percussion/hop RLQ tenderness, anorexia, fever, nausea/emesis, RIF tenderness, leukocytosis, neutrophilia, migration of pain) to assess appendicitis.",
+     "refs": [
+      {
+       "pmid": "12037754",
+       "label": "Samuel et al. J Pediatr Surg 2002",
+       "title": "Pediatric appendicitis score."
       }
      ]
     }
@@ -966,6 +1086,46 @@
        "pmid": "19752324",
        "label": "Christenson et al. Circulation 2009",
        "title": "Chest compression fraction determines survival in patients with out-of-hospital ventricular fibrillation."
+      }
+     ]
+    },
+    {
+     "text": "STREAM: prehospital fibrinolysis with timely angiography gave effective reperfusion in early STEMI when PCI within 1 h was not possible, with a slightly higher intracranial bleeding risk.",
+     "refs": [
+      {
+       "pmid": "23473396",
+       "label": "Armstrong et al. N Engl J Med 2013",
+       "title": "Fibrinolysis or primary PCI in ST-segment elevation myocardial infarction."
+      }
+     ]
+    },
+    {
+     "text": "Paramedic prehospital RSI in severe TBI increased favorable 6-month neurologic outcome versus intubation in hospital.",
+     "refs": [
+      {
+       "pmid": "21107105",
+       "label": "Bernard et al. Ann Surg 2010",
+       "title": "Prehospital rapid sequence intubation improves functional outcome for patients with severe traumatic brain injury: a randomized controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "Helicopter transport of major trauma patients to Level I/II centers was associated with improved survival to discharge versus ground EMS.",
+     "refs": [
+      {
+       "pmid": "22511688",
+       "label": "Galvagno et al. JAMA 2012",
+       "title": "Association between helicopter vs ground emergency medical services and survival for adults with major trauma."
+      }
+     ]
+    },
+    {
+     "text": "Reducing ambulance response times to 5 minutes could almost double survival for OHCA not witnessed by EMS.",
+     "refs": [
+      {
+       "pmid": "11397740",
+       "label": "Pell et al. BMJ 2001",
+       "title": "Effect of reducing ambulance response times on deaths from out of hospital cardiac arrest: cohort study."
       }
      ]
     }
@@ -1227,6 +1387,46 @@
        "title": "A prospective study of ketamine versus haloperidol for severe prehospital agitation."
       }
      ]
+    },
+    {
+     "text": "Octreotide with dextrose should be considered first-line for sulfonylurea-induced hypoglycemia to prevent rebound hypoglycemia.",
+     "refs": [
+      {
+       "pmid": "10918104",
+       "label": "McLaughlin et al. Ann Emerg Med 2000",
+       "title": "Octreotide: an antidote for sulfonylurea-induced hypoglycemia."
+      }
+     ]
+    },
+    {
+     "text": "Flumazenil for suspected benzodiazepine overdose increased adverse events (RR 2.85) and serious adverse events, most often supraventricular arrhythmia and convulsions, versus placebo; it should not be used routinely.",
+     "refs": [
+      {
+       "pmid": "26096314",
+       "label": "Penninga et al. Basic Clin Pharmacol Toxicol 2016",
+       "title": "Adverse Events Associated with Flumazenil Treatment for the Management of Suspected Benzodiazepine Intoxication--A Systematic Review with Meta-Analyses of Randomised Trials."
+      }
+     ]
+    },
+    {
+     "text": "Scorpion-specific F(ab')2 antivenom resolved neurotoxicity within 4 hours in critically ill children and reduced midazolam need.",
+     "refs": [
+      {
+       "pmid": "19439743",
+       "label": "Boyer et al. N Engl J Med 2009",
+       "title": "Antivenom for critically ill children with neurotoxicity from scorpion stings."
+      }
+     ]
+    },
+    {
+     "text": "HaVOC: IV haloperidol was superior to ondansetron for cannabis hyperemesis syndrome.",
+     "refs": [
+      {
+       "pmid": "33160719",
+       "label": "Ruberto et al. Ann Emerg Med 2021",
+       "title": "Intravenous Haloperidol Versus Ondansetron for Cannabis Hyperemesis Syndrome (HaVOC): A Randomized, Controlled Trial."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1464,6 +1664,46 @@
        "pmid": "40810585",
        "label": "Padrao et al. Crit Care Med 2025",
        "title": "Lung Ultrasound Findings and Algorithms to Detect Pneumonia: A Systematic Review and Diagnostic Testing Meta-Analysis."
+      }
+     ]
+    },
+    {
+     "text": "BLUE protocol: lung ultrasound enables rapid diagnosis of the cause of acute respiratory failure.",
+     "refs": [
+      {
+       "pmid": "18403664",
+       "label": "Lichtenstein et al. Chest 2008",
+       "title": "Relevance of lung ultrasound in the diagnosis of acute respiratory failure: the BLUE protocol."
+      }
+     ]
+    },
+    {
+     "text": "Emergency physician bedside echocardiography is reliable for detecting pericardial effusion.",
+     "refs": [
+      {
+       "pmid": "11574793",
+       "label": "Mandavia et al. Ann Emerg Med 2001",
+       "title": "Bedside echocardiography by emergency physicians."
+      }
+     ]
+    },
+    {
+     "text": "Transtracheal ultrasound confirms endotracheal tube placement rapidly with acceptable sensitivity and specificity; useful when capnography is unavailable or unreliable.",
+     "refs": [
+      {
+       "pmid": "30119943",
+       "label": "Gottlieb et al. Ann Emerg Med 2018",
+       "title": "Ultrasonography for the Confirmation of Endotracheal Tube Intubation: A Systematic Review and Meta-Analysis."
+      }
+     ]
+    },
+    {
+     "text": "Ultrasound guidance for internal jugular catheterization improves safety and quality over the landmark technique.",
+     "refs": [
+      {
+       "pmid": "25575244",
+       "label": "Brass et al. Cochrane Database Syst Rev 2015",
+       "title": "Ultrasound guidance versus anatomical landmarks for internal jugular vein catheterization."
       }
      ]
     }
@@ -1713,6 +1953,46 @@
        "pmid": "33530011",
        "label": "Weilnhammer et al. Int J Hyg Environ Health 2021",
        "title": "Extreme weather events in europe and their health consequences - A systematic review."
+      }
+     ]
+    },
+    {
+     "text": "Ebola in Guinea 2014: health care workers made up 7.9% of adult cases, with incidence 42 times higher than non-health care workers, highlighting infection prevention and control.",
+     "refs": [
+      {
+       "pmid": "26421761",
+       "label": "Grinnell et al. MMWR Morb Mortal Wkly Rep 2015",
+       "title": "Ebola Virus Disease in Health Care Workers--Guinea, 2014."
+      }
+     ]
+    },
+    {
+     "text": "Great East Japan Earthquake: preventable disaster deaths at hospitals were more common at coastal hospitals (19% vs 7.4%), driven by insufficient resources, environment and delayed intervention.",
+     "refs": [
+      {
+       "pmid": "25723591",
+       "label": "Yamanouchi et al. Prehosp Disaster Med 2015",
+       "title": "Survey of preventable disaster death at medical institutions in areas affected by the Great East Japan Earthquake: a retrospective preliminary investigation of medical institutions in Miyagi Prefecture."
+      }
+     ]
+    },
+    {
+     "text": "Pulse nightclub shooting: 40 of 102 victims died at the scene; survivors often had multiple life-threatening ballistic injuries needing emergent surgery, so every hospital needs an MCI plan.",
+     "refs": [
+      {
+       "pmid": "32107352",
+       "label": "Smith et al. J Trauma Acute Care Surg 2020",
+       "title": "Injury characteristics of the Pulse Nightclub shooting: Lessons for mass casualty incident preparation."
+      }
+     ]
+    },
+    {
+     "text": "Chlorine train derailment (Graniteville): 9 deaths, 72 hospitalized and 525 outpatients; many self-transported by private vehicle and patients spread across a wide geographic area.",
+     "refs": [
+      {
+       "pmid": "18051671",
+       "label": "Wenck et al. Public Health Rep 2007",
+       "title": "Rapid assessment of exposure to chlorine released from a train derailment and resulting health impact."
       }
      ]
     }
@@ -1979,6 +2259,46 @@
        "title": "Middle ear barotrauma during hyperbaric oxygen therapy; a review of occurrences in 5,962 patients."
       }
      ]
+    },
+    {
+     "text": "Divers with a patent foramen ovale had about 5-fold higher odds of major decompression illness, with risk increasing with PFO size (absolute risk still low).",
+     "refs": [
+      {
+       "pmid": "15191771",
+       "label": "Torti et al. Eur Heart J 2004",
+       "title": "Risk of decompression illness among 230 divers in relation to the presence and size of patent foramen ovale."
+      }
+     ]
+    },
+    {
+     "text": "HOPON: osteoradionecrosis after dental extraction in the irradiated mandible was uncommon, so routine HBO prophylaxis was deemed unnecessary.",
+     "refs": [
+      {
+       "pmid": "30851351",
+       "label": "Shaw et al. Int J Radiat Oncol Biol Phys 2019",
+       "title": "HOPON (Hyperbaric Oxygen for the Prevention of Osteoradionecrosis): A Randomized Controlled Trial of Hyperbaric Oxygen to Prevent Osteoradionecrosis of the Irradiated Mandible After Dentoalveolar Surgery."
+      }
+     ]
+    },
+    {
+     "text": "DAMOCLES: additional HBOT did not improve wound healing or limb salvage in diabetic patients with ischemic lower-limb ulcers.",
+     "refs": [
+      {
+       "pmid": "29074815",
+       "label": "Santema et al. Diabetes Care 2018",
+       "title": "Hyperbaric Oxygen Therapy in the Treatment of Ischemic Lower- Extremity Ulcers in Patients With Diabetes: Results of the DAMO_2_CLES Multicenter Randomized Clinical Trial."
+      }
+     ]
+    },
+    {
+     "text": "Audit: CNS oxygen toxicity is uncommon during HBOT, about 0.45% per patient at 243 kPa (0.6% overall).",
+     "refs": [
+      {
+       "pmid": "29888378",
+       "label": "Sherlock et al. Diving Hyperb Med 2018",
+       "title": "Audit of practice in Australasian hyperbaric units on the incidence of central nervous system oxygen toxicity."
+      }
+     ]
     }
    ],
    "recent": [
@@ -2216,6 +2536,46 @@
        "pmid": "36038387",
        "label": "van Ruler et al. Injury 2022",
        "title": "A shocking injury: A clinical review of lightning injuries highlighting pitfalls and a treatment protocol."
+      }
+     ]
+    },
+    {
+     "text": "Italy's nationwide preparticipation screening was followed by a substantial decline in sudden cardiovascular death in young athletes, mainly from fewer cardiomyopathy deaths.",
+     "refs": [
+      {
+       "pmid": "17018804",
+       "label": "Corrado et al. JAMA 2006",
+       "title": "Trends in sudden cardiovascular death in young competitive athletes after implementation of a preparticipation screening program."
+      }
+     ]
+    },
+    {
+     "text": "After a first anterior shoulder dislocation, immobilization in external rotation reduced recurrence versus internal rotation, especially in patients ≤30 years.",
+     "refs": [
+      {
+       "pmid": "17908886",
+       "label": "Itoi et al. J Bone Joint Surg Am 2007",
+       "title": "Immobilization in external rotation after shoulder dislocation reduces the risk of recurrence. A randomized controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "The Nordic hamstring exercise reduced hamstring injury incidence (but not severity) in amateur soccer players.",
+     "refs": [
+      {
+       "pmid": "25794868",
+       "label": "van der Horst et al. Am J Sports Med 2015",
+       "title": "The preventive effect of the nordic hamstring exercise on hamstring injuries in amateur soccer players: a randomized controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "Acute mountain sickness prophylaxis: acetazolamide 250 mg/day is the lowest dose with evidence of effectiveness.",
+     "refs": [
+      {
+       "pmid": "23081689",
+       "label": "Low et al. BMJ 2012",
+       "title": "Identifying the lowest effective dose of acetazolamide for the prophylaxis of acute mountain sickness: systematic review and meta-analysis."
       }
      ]
     }
@@ -2465,6 +2825,46 @@
        "pmid": "27004732",
        "label": "Neufeld et al. J Am Geriatr Soc 2016",
        "title": "Antipsychotic Medication for Prevention and Treatment of Delirium in Hospitalized Adults: A Systematic Review and Meta-Analysis."
+      }
+     ]
+    },
+    {
+     "text": "Comprehensive geriatric assessment after emergency admission increases the likelihood of being alive and at home, especially on dedicated CGA wards.",
+     "refs": [
+      {
+       "pmid": "22034146",
+       "label": "Ellis et al. BMJ 2011",
+       "title": "Comprehensive geriatric assessment for older adults admitted to hospital: meta-analysis of randomised controlled trials."
+      }
+     ]
+    },
+    {
+     "text": "ISAR has only modest predictive accuracy for adverse outcomes in older ED patients; use it as an adjunct to discharge decisions.",
+     "refs": [
+      {
+       "pmid": "27989992",
+       "label": "Galvin et al. Age Ageing 2017",
+       "title": "Adverse outcomes in older adults attending emergency departments: a systematic review and meta-analysis of the Identification of Seniors At Risk (ISAR) screening tool."
+      }
+     ]
+    },
+    {
+     "text": "Ground-level fall with head trauma on antiplatelets or anticoagulants: traumatic ICH occurred in 3.5% (antiplatelet 4.3%, anticoagulant 1.7%).",
+     "refs": [
+      {
+       "pmid": "28475282",
+       "label": "Ganetsky et al. Acad Emerg Med 2017",
+       "title": "Risk of Intracranial Hemorrhage in Ground-level Fall With Antiplatelet or Anticoagulant Agents."
+      }
+     ]
+    },
+    {
+     "text": "Older adults after a fall with an unclear history of head injury, LOC, amnesia or disorientation have elevated risk of clinically important intracranial bleeding and merit imaging.",
+     "refs": [
+      {
+       "pmid": "41170758",
+       "label": "Kerr et al. J Am Geriatr Soc 2026",
+       "title": "Applying the Canadian Head CT Criteria to Older Adults Seen in the Emergency Department After a Fall."
       }
      ]
     }
@@ -2741,6 +3141,46 @@
        "title": "The clinical presentation and impact of diagnostic delays on emergency department patients with spinal epidural abscess."
       }
      ]
+    },
+    {
+     "text": "EcLiPSE: levetiracetam was not superior to phenytoin for second-line treatment of pediatric convulsive status epilepticus but is an appropriate first-choice alternative.",
+     "refs": [
+      {
+       "pmid": "31005385",
+       "label": "Lyttle et al. Lancet 2019",
+       "title": "Levetiracetam versus phenytoin for second-line treatment of paediatric convulsive status epilepticus (EcLiPSE): a multicentre, open-label, randomised trial."
+      }
+     ]
+    },
+    {
+     "text": "ATACH-2: lowering SBP to 110–139 mmHg in ICH did not reduce death or disability versus 140–179 mmHg.",
+     "refs": [
+      {
+       "pmid": "27276234",
+       "label": "Qureshi et al. N Engl J Med 2016",
+       "title": "Intensive Blood-Pressure Lowering in Patients with Acute Cerebral Hemorrhage."
+      }
+     ]
+    },
+    {
+     "text": "IV thrombolysis in stroke mimics is safe.",
+     "refs": [
+      {
+       "pmid": "25791717",
+       "label": "Tsivgoulis et al. Stroke 2015",
+       "title": "Safety of intravenous thrombolysis in stroke mimics: prospective 5-year study and comprehensive meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "ATTENTION: thrombectomy within 12 h for basilar-artery occlusion improved 90-day function versus medical care, with procedural complications and ICH.",
+     "refs": [
+      {
+       "pmid": "36239644",
+       "label": "Tao et al. N Engl J Med 2022",
+       "title": "Trial of Endovascular Treatment of Acute Basilar-Artery Occlusion."
+      }
+     ]
     }
    ],
    "recent": [
@@ -2993,6 +3433,46 @@
        "pmid": "8459458",
        "label": "Chesnut et al. J Trauma 1993",
        "title": "The role of secondary brain injury in determining outcome from severe head injury."
+      }
+     ]
+    },
+    {
+     "text": "iTACTIC: viscoelastic assay-guided major hemorrhage protocols did not improve outcomes versus conventional coagulation test-guided protocols.",
+     "refs": [
+      {
+       "pmid": "33048195",
+       "label": "Baksaas-Aasen et al. Intensive Care Med 2021",
+       "title": "Viscoelastic haemostatic assay augmented protocols for major trauma haemorrhage (ITACTIC): a randomized, controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "No association was found between EMS intervals and mortality in injured patients with field physiologic abnormality, challenging a strict 'golden hour'.",
+     "refs": [
+      {
+       "pmid": "19783323",
+       "label": "Newgard et al. Ann Emerg Med 2010",
+       "title": "Emergency medical services intervals and survival in trauma: assessment of the \"golden hour\" in a North American prospective cohort."
+      }
+     ]
+    },
+    {
+     "text": "Chest tube size (28–32 vs 36–40 Fr) did not affect drainage, retained hemothorax, complications or pain in chest trauma.",
+     "refs": [
+      {
+       "pmid": "22327984",
+       "label": "Inaba et al. J Trauma Acute Care Surg 2012",
+       "title": "Does size matter? A prospective analysis of 28-32 versus 36-40 French chest tube size in trauma."
+      }
+     ]
+    },
+    {
+     "text": "EAST blunt cardiac injury: obtain ECG and troponin I when BCI is suspected; BCI is ruled out only if both are normal.",
+     "refs": [
+      {
+       "pmid": "23114485",
+       "label": "Clancy et al. J Trauma Acute Care Surg 2012",
+       "title": "Screening for blunt cardiac injury: an Eastern Association for the Surgery of Trauma practice management guideline."
       }
      ]
     }
