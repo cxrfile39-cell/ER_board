@@ -241,7 +241,7 @@ footer a{color:var(--muted)}
       <h1><span class="em">EM</span> Weekly｜急診醫學每週文獻</h1></div>
     <p id="sub">🚑 每週一自動更新 · 來源：PubMed</p>
     <p class="updated">🕒 上次更新：<b id="updated">—</b><span class="sep">　｜　</span><span class="nx">⏭ 下次更新：<span id="next">—</span></span></p>
-    <span class="views" id="views" hidden>👁 瀏覽人次 <b id="viewCount">…</b></span>
+    <span class="views" id="views" data-gc-today-box hidden>👁 今日本頁瀏覽人次 <b data-gc-today>…</b></span>
     <button class="hdr-install" id="hdrInstall" title="把網站加到手機主畫面，像 App 一樣開啟">📱 加到主畫面</button>
     <p class="credit">製作者：JHC · Claude 5.5</p>
   </div>
@@ -1038,16 +1038,18 @@ init();
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}'
         async src="https://gc.zgo.at/count.js"></script>
 <script>
-// 顯示全站累計人次（需在 GoatCounter 設定開啟「Allow adding visitor counts on your website」）；失敗時自動隱藏
+/* 今日本頁瀏覽人次：GoatCounter 本頁路徑、台北今天起算（數字最多延遲約 4 小時） */
 (function(){
-  fetch("https://cxrfile2.goatcounter.com/counter/TOTAL.json")
-    .then(r => r.ok ? r.json() : Promise.reject())
-    .then(d => {
-      if (d && d.count != null){
-        document.getElementById("viewCount").textContent = String(d.count).trim();
-        document.getElementById("views").hidden = false;
-      }
-    }).catch(() => {});
+  var day=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
+  fetch("https://cxrfile2.goatcounter.com/counter/"+encodeURIComponent(location.pathname)+".json?start="+day)
+    .then(function(r){ return r.status===404 ? {count:"0"} : (r.ok ? r.json() : null); })
+    .then(function(j){
+      if(!j || j.count==null) return;
+      var n=String(j.count).trim();
+      document.querySelectorAll("[data-gc-today]").forEach(function(e){ e.textContent=n; });
+      document.querySelectorAll("[data-gc-today-text]").forEach(function(e){ e.textContent="今日本頁瀏覽人次 "+n; });
+      document.querySelectorAll("[data-gc-today-box]").forEach(function(e){ e.hidden=false; });
+    }).catch(function(){});
 })();
 </script>
 
