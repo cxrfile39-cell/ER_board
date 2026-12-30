@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "version": 7,
+ "version": 8,
  "categories": [
   {
    "id": "general",
@@ -164,6 +164,26 @@
        "pmid": "29913020",
        "label": "Meltzer et al. JAMA Intern Med 2018",
        "title": "Effect of Tamsulosin on Passage of Symptomatic Ureteral Stones: A Randomized Clinical Trial."
+      }
+     ]
+    },
+    {
+     "text": "Hestia study: patients with acute PE selected by predefined Hestia criteria can be treated with anticoagulants as outpatients.",
+     "refs": [
+      {
+       "pmid": "21645235",
+       "label": "Zondag et al. J Thromb Haemost 2011",
+       "title": "Outpatient treatment in patients with acute pulmonary embolism: the Hestia Study."
+      }
+     ]
+    },
+    {
+     "text": "Uncomplicated cellulitis: adding trimethoprim-sulfamethoxazole to cephalexin did not improve clinical cure in the per-protocol analysis.",
+     "refs": [
+      {
+       "pmid": "28535235",
+       "label": "Moran et al. JAMA 2017",
+       "title": "Effect of Cephalexin Plus Trimethoprim-Sulfamethoxazole vs Cephalexin Alone on Clinical Cure of Uncomplicated Cellulitis: A Randomized Clinical Trial."
       }
      ]
     }
@@ -370,6 +390,26 @@
        "title": "Bag-Mask Ventilation during Tracheal Intubation of Critically Ill Adults."
       }
      ]
+    },
+    {
+     "text": "Ketamine is a safe alternative to etomidate for RSI in critically ill patients and should be considered in sepsis.",
+     "refs": [
+      {
+       "pmid": "19573904",
+       "label": "Jabre et al. Lancet 2009",
+       "title": "Etomidate versus ketamine for rapid sequence intubation in acutely ill patients: a multicentre randomised controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "PREPARE II: a routine IV fluid bolus at tracheal intubation did not reduce cardiovascular collapse in critically ill adults.",
+     "refs": [
+      {
+       "pmid": "35707974",
+       "label": "Russell et al. JAMA 2022",
+       "title": "Effect of Fluid Bolus Administration on Cardiovascular Collapse Among Critically Ill Patients Undergoing Tracheal Intubation: A Randomized Clinical Trial."
+      }
+     ]
     }
    ],
    "recent": [
@@ -537,6 +577,26 @@
        "pmid": "38843852",
        "label": "Leonard et al. Lancet Child Adolesc Health 2024",
        "title": "PECARN prediction rule for cervical spine imaging of children presenting to the emergency department with blunt trauma: a multicentre prospective observational study."
+      }
+     ]
+    },
+    {
+     "text": "Sentinel injuries (minor injuries such as bruises or intraoral injuries in young infants) are common before severe physical abuse and rare in non-abused infants; recognizing them could prevent abuse.",
+     "refs": [
+      {
+       "pmid": "23478861",
+       "label": "Sheets et al. Pediatrics 2013",
+       "title": "Sentinel injuries in infants evaluated for child physical abuse."
+      }
+     ]
+    },
+    {
+     "text": "TEN-4-FACESp bruising rule (children <4 y): bruising on the torso, ears or neck, frenulum, angle of jaw, cheeks, eyelids or subconjunctivae, any bruise in infants ≤4.99 months, or patterned bruising signals possible abuse (sensitivity 95.6%, specificity 87.1%).",
+     "refs": [
+      {
+       "pmid": "33852003",
+       "label": "Pierce et al. JAMA Netw Open 2021",
+       "title": "Validation of a Clinical Decision Rule to Predict Abuse in Young Children Based on Bruising Characteristics."
       }
      ]
     }
@@ -726,6 +786,26 @@
        "pmid": "36342151",
        "label": "Cheskes et al. N Engl J Med 2022",
        "title": "Defibrillation Strategies for Refractory Ventricular Fibrillation."
+      }
+     ]
+    },
+    {
+     "text": "Drone-delivered AEDs for suspected OHCA in Sweden arrived before the ambulance in two thirds of cases, with a median time benefit of over 3 minutes.",
+     "refs": [
+      {
+       "pmid": "38000871",
+       "label": "Schierbeck et al. Lancet Digit Health 2023",
+       "title": "Drone delivery of automated external defibrillators compared with ambulance arrival in real-life suspected out-of-hospital cardiac arrests: a prospective observational study in Sweden."
+      }
+     ]
+    },
+    {
+     "text": "Prehospital spine immobilization in penetrating trauma was associated with higher mortality and should not be routine.",
+     "refs": [
+      {
+       "pmid": "20065766",
+       "label": "Haut et al. J Trauma 2010",
+       "title": "Spine immobilization in penetrating trauma: more harm than good?"
       }
      ]
     }
@@ -927,6 +1007,26 @@
        "title": "A comparison of physostigmine and benzodiazepines for the treatment of anticholinergic poisoning."
       }
      ]
+    },
+    {
+     "text": "St. Paul's early discharge rule: after naloxone for presumed opioid overdose, discharge at 1 hour may be safe if the patient mobilizes as usual, SpO2 >92%, RR 10–20, temperature 35–37.5 °C, HR 50–100 and GCS 15 (derivation only; needs validation).",
+     "refs": [
+      {
+       "pmid": "11015242",
+       "label": "Christenson et al. Acad Emerg Med 2000",
+       "title": "Early discharge of patients with presumed opioid overdose: development of a clinical prediction rule."
+      }
+     ]
+    },
+    {
+     "text": "Empiric hydroxocobalamin for suspected cyanide toxicity from smoke inhalation has uncertain benefit and potential risks; use with caution pending RCTs.",
+     "refs": [
+      {
+       "pmid": "41497958",
+       "label": "Jin et al. Emerg Med Int 2025",
+       "title": "Evidence for Hydroxocobalamin in Cyanide Toxicity Caused by Smoke Inhalation: An Updated Systematic Review."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1104,6 +1204,26 @@
        "pmid": "27693280",
        "label": "Gaspari et al. Resuscitation 2016",
        "title": "Emergency department point-of-care ultrasound in out-of-hospital and in-ED cardiac arrest."
+      }
+     ]
+    },
+    {
+     "text": "Ultrasound for small bowel obstruction: sensitivity 92.4% and specificity 96.6% (LR+ 27.5, LR− 0.08), comparable to CT.",
+     "refs": [
+      {
+       "pmid": "28797559",
+       "label": "Gottlieb et al. Am J Emerg Med 2018",
+       "title": "Utilization of ultrasound for the evaluation of small bowel obstruction: A systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "Predicted difficult peripheral IV access: ultrasound guidance roughly tripled first-attempt success (OR 3.07) versus the traditional technique.",
+     "refs": [
+      {
+       "pmid": "36727865",
+       "label": "Poulsen et al. Eur J Emerg Med 2023",
+       "title": "The effects of ultrasound guidance on first-attempt success for difficult peripheral intravenous catheterization: a systematic review and meta-analysis."
       }
      ]
     }
@@ -1293,6 +1413,26 @@
        "pmid": "19657326",
        "label": "Kutner et al. Kidney Int 2009",
        "title": "Effect of Hurricane Katrina on the mortality of dialysis patients."
+      }
+     ]
+    },
+    {
+     "text": "The 2003 European heat wave caused more than 70,000 excess deaths across 16 countries.",
+     "refs": [
+      {
+       "pmid": "18241810",
+       "label": "Robine et al. C R Biol 2008",
+       "title": "Death toll exceeded 70,000 in Europe during the summer of 2003."
+      }
+     ]
+    },
+    {
+     "text": "Live simulation studies of MCI primary triage systems are heterogeneous with unclear-to-high risk of bias, so no triage system can yet be shown to be most accurate.",
+     "refs": [
+      {
+       "pmid": "37897372",
+       "label": "Marcussen et al. Dan Med J 2023",
+       "title": "Accuracy of triage systems for mass casualty incidents in live simulations - a systematic review."
       }
      ]
     }
@@ -1499,6 +1639,26 @@
        "title": "Hyperbaric Oxygen Therapy for Patients With Sudden Sensorineural Hearing Loss: A Systematic Review and Meta-analysis."
       }
      ]
+    },
+    {
+     "text": "Thom 1995 RCT: HBO reduced delayed neuropsychologic sequelae after mild–moderate CO poisoning, which could not be predicted from history or CO level.",
+     "refs": [
+      {
+       "pmid": "7710151",
+       "label": "Thom et al. Ann Emerg Med 1995",
+       "title": "Delayed neuropsychologic sequelae after carbon monoxide poisoning: prevention by treatment with hyperbaric oxygen."
+      }
+     ]
+    },
+    {
+     "text": "In contrast, Scheinkestel 1999 RCT (both arms received high-dose oxygen) found no benefit, and possible harm, from HBO in CO poisoning.",
+     "refs": [
+      {
+       "pmid": "10092916",
+       "label": "Scheinkestel et al. Med J Aust 1999",
+       "title": "Hyperbaric or normobaric oxygen for acute carbon monoxide poisoning: a randomised controlled clinical trial."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1676,6 +1836,26 @@
        "pmid": "20660401",
        "label": "Frobell et al. N Engl J Med 2010",
        "title": "A randomized trial of treatment for acute anterior cruciate ligament tears."
+      }
+     ]
+    },
+    {
+     "text": "SWIFFT: scaphoid waist fractures displaced ≤2 mm should be treated first with cast immobilization, with prompt surgery for confirmed non-union.",
+     "refs": [
+      {
+       "pmid": "32771106",
+       "label": "Dias et al. Lancet 2020",
+       "title": "Surgery versus cast immobilisation for adults with a bicortical fracture of the scaphoid waist (SWIFFT): a pragmatic, multicentre, open-label, randomised superiority trial."
+      }
+     ]
+    },
+    {
+     "text": "Anterior shoulder dislocation network meta-analysis: Boss-Holzach-Matter/Davos and FARES had the most favorable success rates, and FARES was least painful.",
+     "refs": [
+      {
+       "pmid": "36797133",
+       "label": "Gonai et al. Ann Emerg Med 2023",
+       "title": "A Systematic Review With Pairwise and Network Meta-analysis of Closed Reduction Methods for Anterior Shoulder Dislocation."
       }
      ]
     }
@@ -1865,6 +2045,26 @@
        "pmid": "27473443",
        "label": "Chauny et al. J Emerg Med 2016",
        "title": "Risk of Delayed Intracranial Hemorrhage in Anticoagulated Patients with Mild Traumatic Brain Injury: Systematic Review and Meta-Analysis."
+      }
+     ]
+    },
+    {
+     "text": "PROFET: an interdisciplinary assessment and intervention after an ED visit for a fall significantly reduced further falls and functional decline in older adults.",
+     "refs": [
+      {
+       "pmid": "10023893",
+       "label": "Close et al. Lancet 1999",
+       "title": "Prevention of falls in the elderly trial (PROFET): a randomised controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "ISAR, a brief self-report questionnaire, quickly identifies older ED patients at increased risk of adverse outcomes.",
+     "refs": [
+      {
+       "pmid": "10522957",
+       "label": "McCusker et al. J Am Geriatr Soc 1999",
+       "title": "Detection of older people at increased risk of adverse health outcomes after an emergency visit: the ISAR screening tool."
       }
      ]
     }
@@ -2081,6 +2281,26 @@
        "title": "Prospective validation of Canadian TIA Score and comparison with ABCD2 and ABCD2i for subsequent stroke risk after transient ischaemic attack: multicentre prospective cohort study."
       }
      ]
+    },
+    {
+     "text": "HERMES: thrombectomy benefits most patients with proximal anterior-circulation large-vessel occlusion, regardless of patient characteristics.",
+     "refs": [
+      {
+       "pmid": "26898852",
+       "label": "Goyal et al. Lancet 2016",
+       "title": "Endovascular thrombectomy after large-vessel ischaemic stroke: a meta-analysis of individual patient data from five randomised trials."
+      }
+     ]
+    },
+    {
+     "text": "Modern CT within 6 hours of headache onset, read by a qualified radiologist, is extremely sensitive for subarachnoid hemorrhage.",
+     "refs": [
+      {
+       "pmid": "21768192",
+       "label": "Perry et al. BMJ 2011",
+       "title": "Sensitivity of computed tomography performed within six hours of onset of headache for diagnosis of subarachnoid haemorrhage: prospective cohort study."
+      }
+     ]
     }
    ],
    "recent": [
@@ -2273,6 +2493,26 @@
        "pmid": "31811732",
        "label": "Yu et al. Acad Emerg Med 2020",
        "title": "Blunt Traumatic Aortic Injury in the Pan-scan Era."
+      }
+     ]
+    },
+    {
+     "text": "Antifibrinolytic treatment delay: death from bleeding occurs early and even a short delay reduces the benefit of TXA, so give it immediately.",
+     "refs": [
+      {
+       "pmid": "29126600",
+       "label": "Gayet-Ageron et al. Lancet 2018",
+       "title": "Effect of treatment delay on the effectiveness and safety of antifibrinolytics in acute severe haemorrhage: a meta-analysis of individual patient-level data from 40 138 bleeding patients."
+      }
+     ]
+    },
+    {
+     "text": "Controlled resuscitation (small 250 mL boluses for SBP ≥70 or radial pulse) was feasible and safe in hypotensive trauma and may improve early survival in blunt trauma.",
+     "refs": [
+      {
+       "pmid": "25807399",
+       "label": "Schreiber et al. J Trauma Acute Care Surg 2015",
+       "title": "A controlled resuscitation strategy is feasible and safe in hypotensive trauma patients: results of a prospective randomized pilot trial."
       }
      ]
     }
