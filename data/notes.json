@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "version": 8,
+ "version": 9,
  "categories": [
   {
    "id": "general",
@@ -184,6 +184,26 @@
        "pmid": "28535235",
        "label": "Moran et al. JAMA 2017",
        "title": "Effect of Cephalexin Plus Trimethoprim-Sulfamethoxazole vs Cephalexin Alone on Clinical Cure of Uncomplicated Cellulitis: A Randomized Clinical Trial."
+      }
+     ]
+    },
+    {
+     "text": "In a large, well-controlled ED cohort, IV contrast was not associated with increased acute kidney injury.",
+     "refs": [
+      {
+       "pmid": "28131489",
+       "label": "Hinson et al. Ann Emerg Med 2017",
+       "title": "Risk of Acute Kidney Injury After Intravenous Contrast Media Administration."
+      }
+     ]
+    },
+    {
+     "text": "4-factor PCC is an effective alternative to plasma for urgent vitamin K antagonist reversal in major bleeding, by clinical hemostasis and INR/factor levels.",
+     "refs": [
+      {
+       "pmid": "23935011",
+       "label": "Sarode et al. Circulation 2013",
+       "title": "Efficacy and safety of a 4-factor prothrombin complex concentrate in patients on vitamin K antagonists presenting with major bleeding: a randomized, plasma-controlled, phase IIIb study."
       }
      ]
     }
@@ -410,6 +430,26 @@
        "title": "Effect of Fluid Bolus Administration on Cardiovascular Collapse Among Critically Ill Patients Undergoing Tracheal Intubation: A Randomized Clinical Trial."
       }
      ]
+    },
+    {
+     "text": "NICE-SUGAR: intensive glucose control (81–108 mg/dL) increased ICU mortality; a target of ≤180 mg/dL is preferred.",
+     "refs": [
+      {
+       "pmid": "19318384",
+       "label": "NICE-SUGAR Study Investigators et al. N Engl J Med 2009",
+       "title": "Intensive versus conventional glucose control in critically ill patients."
+      }
+     ]
+    },
+    {
+     "text": "3CPO: in acute cardiogenic pulmonary edema, NIV improved respiratory distress and metabolic disturbance faster than standard oxygen but did not change short-term mortality.",
+     "refs": [
+      {
+       "pmid": "18614781",
+       "label": "Gray et al. N Engl J Med 2008",
+       "title": "Noninvasive ventilation in acute cardiogenic pulmonary edema."
+      }
+     ]
     }
    ],
    "recent": [
@@ -597,6 +637,26 @@
        "pmid": "33852003",
        "label": "Pierce et al. JAMA Netw Open 2021",
        "title": "Validation of a Clinical Decision Rule to Predict Abuse in Young Children Based on Bruising Characteristics."
+      }
+     ]
+    },
+    {
+     "text": "Intranasal fentanyl (1.7 µg/kg) was as effective as IV morphine (0.1 mg/kg) for acute fracture pain in children aged 7–15 years.",
+     "refs": [
+      {
+       "pmid": "17067720",
+       "label": "Borland et al. Ann Emerg Med 2007",
+       "title": "A randomized controlled trial comparing intranasal fentanyl to intravenous morphine for managing acute pain in children in the emergency department."
+      }
+     ]
+    },
+    {
+     "text": "Ketamine sedation: airway and respiratory adverse events are predicted by high IV doses, age <2 or ≥13 years, and coadministered anticholinergics or benzodiazepines.",
+     "refs": [
+      {
+       "pmid": "19201064",
+       "label": "Green et al. Ann Emerg Med 2009",
+       "title": "Predictors of airway and respiratory adverse events with ketamine sedation in the emergency department: an individual-patient data meta-analysis of 8,282 children."
       }
      ]
     }
@@ -806,6 +866,26 @@
        "pmid": "20065766",
        "label": "Haut et al. J Trauma 2010",
        "title": "Spine immobilization in penetrating trauma: more harm than good?"
+      }
+     ]
+    },
+    {
+     "text": "ROC PRIMED: the impedance threshold device did not improve functional survival in OHCA with standard CPR.",
+     "refs": [
+      {
+       "pmid": "21879897",
+       "label": "Aufderheide et al. N Engl J Med 2011",
+       "title": "A trial of an impedance threshold device in out-of-hospital cardiac arrest."
+      }
+     ]
+    },
+    {
+     "text": "Dispatcher-instructed compression-only CPR gave 30-day survival similar to standard CPR instructions in witnessed OHCA.",
+     "refs": [
+      {
+       "pmid": "20818864",
+       "label": "Svensson et al. N Engl J Med 2010",
+       "title": "Compression-only CPR or standard CPR in out-of-hospital cardiac arrest."
       }
      ]
     }
@@ -1027,6 +1107,26 @@
        "title": "Evidence for Hydroxocobalamin in Cyanide Toxicity Caused by Smoke Inhalation: An Updated Systematic Review."
       }
      ]
+    },
+    {
+     "text": "A single IV dose of phenobarbital added to a symptom-guided lorazepam protocol reduced ICU admission for acute alcohol withdrawal without more adverse events.",
+     "refs": [
+      {
+       "pmid": "22999778",
+       "label": "Rosenson et al. J Emerg Med 2013",
+       "title": "Phenobarbital for acute alcohol withdrawal: a prospective randomized double-blind placebo-controlled study."
+      }
+     ]
+    },
+    {
+     "text": "High-dose insulin with glucose is an effective treatment for severe beta-blocker and calcium channel blocker poisoning; monitor for hypoglycemia (glucose often needed up to 24 h after stopping) and hypokalemia.",
+     "refs": [
+      {
+       "pmid": "21563902",
+       "label": "Engebretsen et al. Clin Toxicol (Phila) 2011",
+       "title": "High-dose insulin therapy in beta-blocker and calcium channel-blocker poisoning."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1224,6 +1324,26 @@
        "pmid": "36727865",
        "label": "Poulsen et al. Eur J Emerg Med 2023",
        "title": "The effects of ultrasound guidance on first-attempt success for difficult peripheral intravenous catheterization: a systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "Ultrasound shows very high accuracy for pediatric distal forearm fractures and can confirm or exclude fracture while avoiding radiation.",
+     "refs": [
+      {
+       "pmid": "38300283",
+       "label": "Delniotis et al. Eur J Trauma Emerg Surg 2024",
+       "title": "Diagnostic accuracy of ultrasound versus X-ray for distal forearm fractures in children and adolescents: a systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "IVC diameter and respiratory variation on ultrasound are not reliable predictors of fluid responsiveness (very heterogeneous studies).",
+     "refs": [
+      {
+       "pmid": "29343170",
+       "label": "Orso et al. J Intensive Care Med 2020",
+       "title": "Accuracy of Ultrasonographic Measurements of Inferior Vena Cava to Determine Fluid Responsiveness: A Systematic Review and Meta-Analysis."
       }
      ]
     }
@@ -1433,6 +1553,26 @@
        "pmid": "37897372",
        "label": "Marcussen et al. Dan Med J 2023",
        "title": "Accuracy of triage systems for mass casualty incidents in live simulations - a systematic review."
+      }
+     ]
+    },
+    {
+     "text": "2011 Southeast US tornado outbreak: admitted patients mainly had soft-tissue injuries, fractures and chest trauma; 39% needed ICU care and all 28 admitted patients survived to discharge at a Level I trauma center.",
+     "refs": [
+      {
+       "pmid": "22748536",
+       "label": "Hartmann et al. Am Surg 2012",
+       "title": "Mass casualty following unprecedented tornadic events in the Southeast: natural disaster outcomes at a Level I trauma center."
+      }
+     ]
+    },
+    {
+     "text": "High ambient temperatures and heatwaves are associated with adverse mental health outcomes, a burden likely to grow with climate change.",
+     "refs": [
+      {
+       "pmid": "33799230",
+       "label": "Liu et al. Environ Int 2021",
+       "title": "Is there an association between hot weather and poor mental health outcomes? A systematic review and meta-analysis."
       }
      ]
     }
@@ -1659,6 +1799,26 @@
        "title": "Hyperbaric or normobaric oxygen for acute carbon monoxide poisoning: a randomised controlled clinical trial."
       }
      ]
+    },
+    {
+     "text": "Crush injuries: in a double-blind RCT, adjunctive HBO after surgery improved complete wound healing (17/18 vs 10/18) and reduced repeat surgery, especially in patients over 40 with grade III soft-tissue injury.",
+     "refs": [
+      {
+       "pmid": "8760546",
+       "label": "Bouachour et al. J Trauma 1996",
+       "title": "Hyperbaric oxygen therapy in the management of crush injuries: a randomized double-blind placebo-controlled clinical trial."
+      }
+     ]
+    },
+    {
+     "text": "Central retinal artery occlusion: HBOT does not appear to improve final visual outcome, with concerns about barotrauma and seizures.",
+     "refs": [
+      {
+       "pmid": "34743490",
+       "label": "Rosignoli et al. Korean J Ophthalmol 2022",
+       "title": "The Effects of Hyperbaric Oxygen Therapy in Patients with Central Retinal Artery Occlusion: A Retrospective Study, Systematic Review, and Meta-analysis."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1856,6 +2016,26 @@
        "pmid": "36797133",
        "label": "Gonai et al. Ann Emerg Med 2023",
        "title": "A Systematic Review With Pairwise and Network Meta-analysis of Closed Reduction Methods for Anterior Shoulder Dislocation."
+      }
+     ]
+    },
+    {
+     "text": "Sports-related sudden death in the general population is more common than previously thought; most cases are witnessed, but bystander CPR was started in only one third.",
+     "refs": [
+      {
+       "pmid": "21788587",
+       "label": "Marijon et al. Circulation 2011",
+       "title": "Sports-related sudden death in the general population."
+      }
+     ]
+    },
+    {
+     "text": "Uncomplicated closed fifth metacarpal neck (boxer's) fractures: buddy taping improved pain, range of motion and strength versus reduction and casting.",
+     "refs": [
+      {
+       "pmid": "36176848",
+       "label": "Mohamed et al. Cureus 2022",
+       "title": "A Systematic Review and Meta-Analysis of the Efficacy of Buddy Taping Versus Reduction and Casting for Non-operative Management of Closed Fifth Metacarpal Neck Fractures."
       }
      ]
     }
@@ -2065,6 +2245,26 @@
        "pmid": "10522957",
        "label": "McCusker et al. J Am Geriatr Soc 1999",
        "title": "Detection of older people at increased risk of adverse health outcomes after an emergency visit: the ISAR screening tool."
+      }
+     ]
+    },
+    {
+     "text": "IDSA 2019: do not screen for or treat asymptomatic bacteriuria in older women or men, people with diabetes, indwelling catheters or spinal cord injury; exceptions include pregnancy and invasive urologic procedures.",
+     "refs": [
+      {
+       "pmid": "30895288",
+       "label": "Nicolle et al. Clin Infect Dis 2019",
+       "title": "Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the Infectious Diseases Society of America."
+      }
+     ]
+    },
+    {
+     "text": "Acute abdominal pain in older adults: surgery and mortality rates rise with age, and prompt imaging in the ED is crucial to identify those needing immediate surgery.",
+     "refs": [
+      {
+       "pmid": "32550726",
+       "label": "Sangiorgio et al. Minerva Chir 2020",
+       "title": "Acute abdominal pain in older adults: a clinical and diagnostic challenge."
       }
      ]
     }
@@ -2301,6 +2501,26 @@
        "title": "Sensitivity of computed tomography performed within six hours of onset of headache for diagnosis of subarachnoid haemorrhage: prospective cohort study."
       }
      ]
+    },
+    {
+     "text": "WAKE-UP: in stroke of unknown onset time, MRI DWI-FLAIR mismatch-guided alteplase improved 90-day functional outcome versus placebo, with numerically more ICH.",
+     "refs": [
+      {
+       "pmid": "29766770",
+       "label": "Thomalla et al. N Engl J Med 2018",
+       "title": "MRI-Guided Thrombolysis for Stroke with Unknown Time of Onset."
+      }
+     ]
+    },
+    {
+     "text": "EXTEND: perfusion imaging-guided alteplase 4.5–9 h after onset or on waking improved outcomes versus placebo, with more symptomatic hemorrhage.",
+     "refs": [
+      {
+       "pmid": "31067369",
+       "label": "Ma et al. N Engl J Med 2019",
+       "title": "Thrombolysis Guided by Perfusion Imaging up to 9 Hours after Onset of Stroke."
+      }
+     ]
     }
    ],
    "recent": [
@@ -2513,6 +2733,26 @@
        "pmid": "25807399",
        "label": "Schreiber et al. J Trauma Acute Care Surg 2015",
        "title": "A controlled resuscitation strategy is feasible and safe in hypotensive trauma patients: results of a prospective randomized pilot trial."
+      }
+     ]
+    },
+    {
+     "text": "Surgical stabilization of rib fractures within 72 h improved 2-week pain scores in patients with ≥3 displaced fractures without flail chest.",
+     "refs": [
+      {
+       "pmid": "31804414",
+       "label": "Pieracci et al. J Trauma Acute Care Surg 2020",
+       "title": "A multicenter, prospective, controlled clinical trial of surgical stabilization of rib fractures in patients with severe, nonflail fracture patterns (Chest Wall Injury Society NONFLAIL)."
+      }
+     ]
+    },
+    {
+     "text": "PROMMTT: higher early plasma and platelet ratios were associated with lower early mortality in patients transfused ≥3 units within 24 h.",
+     "refs": [
+      {
+       "pmid": "23560283",
+       "label": "Holcomb et al. JAMA Surg 2013",
+       "title": "The prospective, observational, multicenter, major trauma transfusion (PROMMTT) study: comparative effectiveness of a time-varying treatment with competing risks."
       }
      ]
     }
