@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "version": 5,
+ "version": 6,
  "categories": [
   {
    "id": "general",
@@ -124,6 +124,26 @@
        "pmid": "33017106",
        "label": "CODA Collaborative et al. N Engl J Med 2020",
        "title": "A Randomized Trial Comparing Antibiotics with Appendectomy for Appendicitis."
+      }
+     ]
+    },
+    {
+     "text": "RAFF2: for acute AF in the ED, both drug-then-shock (procainamide infusion) and shock-only strategies were highly effective, rapid and safe; the drug worked in about half and avoided procedural sedation.",
+     "refs": [
+      {
+       "pmid": "32007169",
+       "label": "Stiell et al. Lancet 2020",
+       "title": "Electrical versus pharmacological cardioversion for emergency department patients with acute atrial fibrillation (RAFF2): a partial factorial randomised trial."
+      }
+     ]
+    },
+    {
+     "text": "Upper GI bleeding: the Glasgow-Blatchford score best predicts need for hospital intervention or death; a score ≤1 is the optimal threshold for outpatient management.",
+     "refs": [
+      {
+       "pmid": "28053181",
+       "label": "Stanley et al. BMJ 2017",
+       "title": "Comparison of risk scoring systems for patients presenting with upper gastrointestinal bleeding: international multicentre prospective study."
       }
      ]
     }
@@ -290,6 +310,26 @@
        "title": "Effect of Early Vasopressin vs Norepinephrine on Kidney Failure in Patients With Septic Shock: The VANISH Randomized Clinical Trial."
       }
      ]
+    },
+    {
+     "text": "FLORALI: in non-hypercapnic acute hypoxemic respiratory failure, high-flow nasal oxygen did not significantly change intubation rates versus standard oxygen or NIV but was associated with lower 90-day mortality.",
+     "refs": [
+      {
+       "pmid": "25981908",
+       "label": "Frat et al. N Engl J Med 2015",
+       "title": "High-flow oxygen through nasal cannula in acute hypoxemic respiratory failure."
+      }
+     ]
+    },
+    {
+     "text": "NIV as first-line therapy with usual care reduces mortality and intubation in acute hypercapnic respiratory failure from COPD exacerbation, with similar benefit for mild (pH 7.30–7.35) and more severe acidosis.",
+     "refs": [
+      {
+       "pmid": "28702957",
+       "label": "Osadnik et al. Cochrane Database Syst Rev 2017",
+       "title": "Non-invasive ventilation for the management of acute hypercapnic respiratory failure due to exacerbation of chronic obstructive pulmonary disease."
+      }
+     ]
     }
    ],
    "recent": [
@@ -417,6 +457,26 @@
        "pmid": "30462938",
        "label": "Schnadower et al. N Engl J Med 2018",
        "title": "Lactobacillus rhamnosus GG versus Placebo for Acute Gastroenteritis in Children."
+      }
+     ]
+    },
+    {
+     "text": "Pediatric asthma exacerbations: single- or two-dose dexamethasone is a viable alternative to a 5-day course of prednisone/prednisolone.",
+     "refs": [
+      {
+       "pmid": "24515516",
+       "label": "Keeney et al. Pediatrics 2014",
+       "title": "Dexamethasone for acute asthma exacerbations in children: a meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "PARIS: in infants with bronchiolitis treated outside the ICU, high-flow oxygen reduced escalation of care for treatment failure compared with standard oxygen.",
+     "refs": [
+      {
+       "pmid": "29562151",
+       "label": "Franklin et al. N Engl J Med 2018",
+       "title": "A Randomized Trial of High-Flow Oxygen Therapy in Infants with Bronchiolitis."
       }
      ]
     }
@@ -566,6 +626,26 @@
        "pmid": "26550795",
        "label": "Nichol et al. N Engl J Med 2015",
        "title": "Trial of Continuous or Interrupted Chest Compressions during CPR."
+      }
+     ]
+    },
+    {
+     "text": "Prehospital cooling with cold IV fluid after OHCA lowered temperature sooner but did not improve survival or neurological status.",
+     "refs": [
+      {
+       "pmid": "24240712",
+       "label": "Kim et al. JAMA 2014",
+       "title": "Effect of prehospital induction of mild hypothermia on survival and neurological status among adults with cardiac arrest: a randomized clinical trial."
+      }
+     ]
+    },
+    {
+     "text": "DETO2X-AMI: routine supplemental oxygen in suspected MI without hypoxemia did not reduce 1-year mortality.",
+     "refs": [
+      {
+       "pmid": "28844200",
+       "label": "Hofmann et al. N Engl J Med 2017",
+       "title": "Oxygen Therapy in Suspected Acute Myocardial Infarction."
       }
      ]
     }
@@ -727,6 +807,26 @@
        "title": "Fomepizole for the treatment of ethylene glycol poisoning. Methylpyrazole for Toxic Alcohols Study Group."
       }
      ]
+    },
+    {
+     "text": "Pralidoxime in organophosphorus insecticide poisoning reactivated red-cell acetylcholinesterase but did not improve survival or reduce intubation.",
+     "refs": [
+      {
+       "pmid": "19564902",
+       "label": "Eddleston et al. PLoS Med 2009",
+       "title": "Pralidoxime in acute organophosphorus insecticide poisoning--a randomised controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "Intravenous lipid emulsion for non-local-anesthetic poisonings has heterogeneous effects and low to very low quality evidence.",
+     "refs": [
+      {
+       "pmid": "26852931",
+       "label": "Levine et al. Clin Toxicol (Phila) 2016",
+       "title": "Systematic review of the effect of intravenous lipid emulsion therapy for non-local anesthetics toxicity."
+      }
+     ]
     }
    ],
    "recent": [
@@ -864,6 +964,26 @@
        "pmid": "25780071",
        "label": "Pereda et al. Pediatrics 2015",
        "title": "Lung ultrasound for the diagnosis of pneumonia in children: a meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "Serial 2-point compression ultrasound plus D-dimer is equivalent to whole-leg color Doppler ultrasound for managing outpatients with suspected DVT.",
+     "refs": [
+      {
+       "pmid": "18840838",
+       "label": "Bernardi et al. JAMA 2008",
+       "title": "Serial 2-point ultrasonography plus D-dimer vs whole-leg color-coded Doppler ultrasonography for diagnosing suspected symptomatic deep vein thrombosis: a randomized controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "POCUS helps differentiate abscess from cellulitis in ED patients with skin and soft tissue infection.",
+     "refs": [
+      {
+       "pmid": "28073795",
+       "label": "Barbic et al. BMJ Open 2017",
+       "title": "In patients presenting to the emergency department with skin and soft tissue infections what is the diagnostic accuracy of point-of-care ultrasonography for the diagnosis of abscess compared to the current standard of care? A systematic review and meta-analysis."
       }
      ]
     }
@@ -1013,6 +1133,26 @@
        "pmid": "25710432",
        "label": "King et al. J Trauma Acute Care Surg 2015",
        "title": "Tourniquet use at the Boston Marathon bombing: Lost in translation."
+      }
+     ]
+    },
+    {
+     "text": "A household survey after Hurricane Maria estimated excess deaths in Puerto Rico at more than 70 times the official count, much of it from interrupted medical care.",
+     "refs": [
+      {
+       "pmid": "29809109",
+       "label": "Kishore et al. N Engl J Med 2018",
+       "title": "Mortality in Puerto Rico after Hurricane Maria."
+      }
+     ]
+    },
+    {
+     "text": "Wildfire smoke PM2.5 is associated with increased all-cause mortality and respiratory hospital admissions and ED visits (RR ~1.04 per 10 µg/m³).",
+     "refs": [
+      {
+       "pmid": "40020860",
+       "label": "Wang et al. Environ Res 2025",
+       "title": "Associations of wildfire-derived particulate matter with hospitalization, emergency department visits and mortality: A systematic review and meta-analysis."
       }
      ]
     }
@@ -1179,6 +1319,16 @@
        "title": "Scarce evidence of efficacy of hyperbaric oxygen therapy in necrotizing soft tissue infection: a systematic review."
       }
      ]
+    },
+    {
+     "text": "Recreational open-circuit diving fatalities: drowning is the most common recorded cause of death (70%), followed by arterial gas embolism (14%) and cardiac events (13%); drowning is often secondary to a disabling injury such as running out of gas or entrapment.",
+     "refs": [
+      {
+       "pmid": "19175195",
+       "label": "Denoble et al. Undersea Hyperb Med 2008",
+       "title": "Common causes of open-circuit recreational diving fatalities."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1316,6 +1466,26 @@
        "pmid": "25560444",
        "label": "Thomas et al. Pediatrics 2015",
        "title": "Benefits of strict rest after acute concussion: a randomized controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "Cardiac arrest during marathons and half-marathons is rare; it occurs mainly in male marathon runners and is most often due to hypertrophic cardiomyopathy or atherosclerotic coronary disease.",
+     "refs": [
+      {
+       "pmid": "22236223",
+       "label": "Kim et al. N Engl J Med 2012",
+       "title": "Cardiac arrest during long-distance running races."
+      }
+     ]
+    },
+    {
+     "text": "Acute Achilles tendon rupture: open or minimally invasive surgery did not give better 12-month outcomes than nonoperative treatment.",
+     "refs": [
+      {
+       "pmid": "35417636",
+       "label": "Myhrvold et al. N Engl J Med 2022",
+       "title": "Nonoperative or Surgical Treatment of Acute Achilles' Tendon Rupture."
       }
      ]
     }
@@ -1465,6 +1635,26 @@
        "pmid": "35191799",
        "label": "Lupton et al. Prehosp Emerg Care 2023",
        "title": "Under-Triage and Over-Triage Using the Field Triage Guidelines for Injured Patients: A Systematic Review."
+      }
+     ]
+    },
+    {
+     "text": "Older adults with rib fractures have twice the mortality and thoracic morbidity of younger patients; each additional rib fracture increases mortality by 19% and pneumonia risk by 27%.",
+     "refs": [
+      {
+       "pmid": "10866248",
+       "label": "Bulger et al. J Trauma 2000",
+       "title": "Rib fractures in the elderly."
+      }
+     ]
+    },
+    {
+     "text": "Hip fracture surgery within 24–48 hours was associated with lower mortality (OR 0.74) and fewer pressure sores in a meta-analysis of over 190,000 patients.",
+     "refs": [
+      {
+       "pmid": "23056256",
+       "label": "Moja et al. PLoS One 2012",
+       "title": "Timing matters in hip fracture surgery: patients operated within 48 hours have better outcomes. A meta-analysis and meta-regression of over 190,000 patients."
       }
      ]
     }
@@ -1641,6 +1831,26 @@
        "title": "Antiplatelet treatment compared with anticoagulation treatment for cervical artery dissection (CADISS): a randomised trial."
       }
      ]
+    },
+    {
+     "text": "POINT: clopidogrel plus aspirin after minor ischemic stroke or high-risk TIA lowered major ischemic events but increased major hemorrhage at 90 days versus aspirin alone.",
+     "refs": [
+      {
+       "pmid": "29766750",
+       "label": "Johnston et al. N Engl J Med 2018",
+       "title": "Clopidogrel and Aspirin in Acute Ischemic Stroke and High-Risk TIA."
+      }
+     ]
+    },
+    {
+     "text": "Acute migraine in the ED: IV hydromorphone is substantially less effective than IV prochlorperazine plus diphenhydramine and should not be first-line.",
+     "refs": [
+      {
+       "pmid": "29046364",
+       "label": "Friedman et al. Neurology 2017",
+       "title": "Randomized study of IV prochlorperazine plus diphenhydramine vs IV hydromorphone for migraine."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1793,6 +2003,26 @@
        "pmid": "34991126",
        "label": "McDonogh et al. J Trauma Acute Care Surg 2022",
        "title": "Preperitoneal packing versus angioembolization for the initial management of hemodynamically unstable pelvic fracture: A systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "Severe TBI without shock: prehospital hypertonic saline (± dextran) did not improve 6-month neurologic outcome or survival versus normal saline.",
+     "refs": [
+      {
+       "pmid": "20924011",
+       "label": "Bulger et al. JAMA 2010",
+       "title": "Out-of-hospital hypertonic resuscitation following severe traumatic brain injury: a randomized controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "Ketamine did not increase ICP in sedated, ventilated patients with severe TBI, and some studies showed ICP reduction after a bolus.",
+     "refs": [
+      {
+       "pmid": "24515638",
+       "label": "Zeiler et al. Neurocrit Care 2014",
+       "title": "The ketamine effect on ICP in traumatic brain injury."
       }
      ]
     }
