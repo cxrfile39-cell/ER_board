@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "version": 2,
+ "version": 3,
  "categories": [
   {
    "id": "general",
@@ -84,6 +84,36 @@
        "pmid": "28549662",
        "label": "van der Hulle et al. Lancet 2017",
        "title": "Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study."
+      }
+     ]
+    },
+    {
+     "text": "ADA/EASD/JBDS/AACE/DTS 2024 consensus on hyperglycemic crises: DKA is diagnosed by glucose ≥200 mg/dL (or known diabetes), β-hydroxybutyrate ≥3.0 mmol/L (or urine ketones ≥2+), and pH <7.3 and/or bicarbonate <18 mmol/L.",
+     "refs": [
+      {
+       "pmid": "39052901",
+       "label": "Umpierrez et al. Diabetes Care 2024",
+       "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report."
+      }
+     ]
+    },
+    {
+     "text": "Anaphylaxis practice parameter (2023): diagnostic criteria were revised and serum tryptase supports diagnosis; if epinephrine is given promptly with a complete, durable response, immediate EMS activation may not be required; continuing β-blockers/ACE inhibitors is usually lower risk than stopping them.",
+     "refs": [
+      {
+       "pmid": "38108678",
+       "label": "Golden et al. Ann Allergy Asthma Immunol 2024",
+       "title": "Anaphylaxis: A 2023 practice parameter update."
+      }
+     ]
+    },
+    {
+     "text": "ADvISED: Aortic Dissection Detection Risk Score (ADD-RS 0, or ≤1) combined with a negative D-dimer may be used to standardize rule-out of acute aortic syndrome.",
+     "refs": [
+      {
+       "pmid": "29030346",
+       "label": "Nazerian et al. Circulation 2018",
+       "title": "Diagnostic Accuracy of the Aortic Dissection Detection Risk Score Plus D-Dimer for Acute Aortic Syndromes: The ADvISED Prospective Multicenter Study."
       }
      ]
     }
@@ -210,6 +240,26 @@
        "title": "Effect of Use of a Bougie vs Endotracheal Tube With Stylet on Successful Intubation on the First Attempt Among Critically Ill Patients Undergoing Tracheal Intubation: A Randomized Clinical Trial."
       }
      ]
+    },
+    {
+     "text": "PRISM individual-patient meta-analysis: early goal-directed therapy for septic shock did not improve outcomes versus usual care and increased hospitalization costs.",
+     "refs": [
+      {
+       "pmid": "28320242",
+       "label": "PRISM Investigators et al. N Engl J Med 2017",
+       "title": "Early, Goal-Directed Therapy for Septic Shock - A Patient-Level Meta-Analysis."
+      }
+     ]
+    },
+    {
+     "text": "APROCCHSS: hydrocortisone plus fludrocortisone lowered 90-day all-cause mortality in septic shock compared with placebo.",
+     "refs": [
+      {
+       "pmid": "29490185",
+       "label": "Annane et al. N Engl J Med 2018",
+       "title": "Hydrocortisone plus Fludrocortisone for Adults with Septic Shock."
+      }
+     ]
     }
    ],
    "recent": [
@@ -297,6 +347,26 @@
        "pmid": "25913022",
        "label": "Moler et al. N Engl J Med 2015",
        "title": "Therapeutic hypothermia after out-of-hospital cardiac arrest in children."
+      }
+     ]
+    },
+    {
+     "text": "PECARN DKA FLUID: neither the infusion rate nor the sodium chloride content of IV fluids significantly affected neurologic outcomes in pediatric DKA.",
+     "refs": [
+      {
+       "pmid": "29897851",
+       "label": "Kuppermann et al. N Engl J Med 2018",
+       "title": "Clinical Trial of Fluid Infusion Rates for Pediatric Diabetic Ketoacidosis."
+      }
+     ]
+    },
+    {
+     "text": "Emergency physician POCUS has excellent diagnostic accuracy for intussusception in children presenting to the ED.",
+     "refs": [
+      {
+       "pmid": "35749802",
+       "label": "Lin-Martore et al. Am J Emerg Med 2022",
+       "title": "Diagnostic accuracy of point-of-care ultrasonography for intussusception in children: A systematic review and meta-analysis."
       }
      ]
     }
@@ -406,6 +476,26 @@
        "pmid": "35510397",
        "label": "Pérez de la Ossa et al. JAMA 2022",
        "title": "Effect of Direct Transportation to Thrombectomy-Capable Center vs Local Stroke Center on Neurological Outcomes in Patients With Suspected Large-Vessel Occlusion Stroke in Nonurban Areas: The RACECAT Randomized Clinical Trial."
+      }
+     ]
+    },
+    {
+     "text": "The BLS termination-of-resuscitation rule (arrest not witnessed by EMS, no AED shock, no ROSC before transport) was validated to help decide when to stop BLS resuscitation in OHCA.",
+     "refs": [
+      {
+       "pmid": "16885551",
+       "label": "Morrison et al. N Engl J Med 2006",
+       "title": "Validation of a rule for termination of resuscitation in out-of-hospital cardiac arrest."
+      }
+     ]
+    },
+    {
+     "text": "Adding out-of-hospital pediatric endotracheal intubation to bag-valve-mask ventilation did not improve survival or neurological outcome in an urban EMS system.",
+     "refs": [
+      {
+       "pmid": "10683058",
+       "label": "Gausche et al. JAMA 2000",
+       "title": "Effect of out-of-hospital pediatric endotracheal intubation on survival and neurological outcome: a controlled clinical trial."
       }
      ]
     }
@@ -527,6 +617,26 @@
        "title": "Extracorporeal Treatment for Metformin Poisoning: Systematic Review and Recommendations From the Extracorporeal Treatments in Poisoning Workgroup."
       }
      ]
+    },
+    {
+     "text": "Single-dose activated charcoal should not be given routinely; it may be considered within 1 hour of ingesting a potentially toxic amount of a charcoal-adsorbed poison, though benefit after 1 hour cannot be excluded.",
+     "refs": [
+      {
+       "pmid": "15822758",
+       "label": "Chyka et al. Clin Toxicol (Phila) 2005",
+       "title": "Position paper: Single-dose activated charcoal."
+      }
+     ]
+    },
+    {
+     "text": "Digoxin-Fab is safe and indicated for life-threatening arrhythmias with elevated digoxin concentration; titrated small doses (e.g., 80 mg bolus in acute, 40 mg in chronic poisoning, repeated as needed) may replace full neutralizing doses.",
+     "refs": [
+      {
+       "pmid": "25089630",
+       "label": "Chan et al. Clin Toxicol (Phila) 2014",
+       "title": "Digoxin-specific antibody fragments in the treatment of digoxin toxicity."
+      }
+     ]
     }
    ],
    "recent": [
@@ -626,6 +736,26 @@
        "title": "Point-of-care ultrasonography for the diagnosis of acute cardiogenic pulmonary edema in patients presenting with acute dyspnea: a systematic review and meta-analysis."
       }
      ]
+    },
+    {
+     "text": "Emergency physician bedside ultrasound for suspected ectopic pregnancy has excellent sensitivity and negative predictive value; visualizing an intrauterine pregnancy generally rules out ectopic pregnancy.",
+     "refs": [
+      {
+       "pmid": "20828874",
+       "label": "Stein et al. Ann Emerg Med 2010",
+       "title": "Emergency physician ultrasonography for evaluating patients at risk for ectopic pregnancy: a meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "SHoC-ED RCT: adding a POCUS protocol to standard care in undifferentiated hypotension did not improve survival, length of stay, CT use, inotrope use or fluid administration.",
+     "refs": [
+      {
+       "pmid": "29866583",
+       "label": "Atkinson et al. Ann Emerg Med 2018",
+       "title": "Does Point-of-Care Ultrasonography Improve Clinical Outcomes in Emergency Department Patients With Undifferentiated Hypotension? An International Randomized Controlled Trial From the SHoC-ED Investigators."
+      }
+     ]
     }
    ],
    "recent": [
@@ -723,6 +853,16 @@
        "pmid": "32574190",
        "label": "Van Remoortel et al. PLoS One 2020",
        "title": "Prediction modelling studies for medical usage rates in mass gatherings: A systematic review."
+      }
+     ]
+    },
+    {
+     "text": "Tokyo sarin attack: 13 of 15 ED doctors developed symptoms (mostly miosis and dim vision) from secondary sarin vapor exposure while resuscitating victims—decontamination, ventilation and sealing patients' belongings are essential.",
+     "refs": [
+      {
+       "pmid": "8750130",
+       "label": "Nozaki et al. Intensive Care Med 1995",
+       "title": "Secondary exposure of medical staff to sarin vapor in the emergency room."
       }
      ]
     }
@@ -1042,6 +1182,16 @@
        "title": "Clinical Frailty Scale as a predictor of short-term mortality: A systematic review and meta-analysis of studies on diagnostic test accuracy."
       }
      ]
+    },
+    {
+     "text": "Delirium in older ED patients is an independent predictor of 6-month mortality, regardless of nursing-home status.",
+     "refs": [
+      {
+       "pmid": "20363527",
+       "label": "Han et al. Ann Emerg Med 2010",
+       "title": "Delirium in the emergency department: an independent predictor of death within 6 months."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1176,6 +1326,26 @@
        "title": "Andexanet for Factor Xa Inhibitor-Associated Acute Intracerebral Hemorrhage."
       }
      ]
+    },
+    {
+     "text": "Bell's palsy: early prednisolone significantly improves complete recovery at 3 and 9 months; acyclovir alone or added to prednisolone shows no benefit.",
+     "refs": [
+      {
+       "pmid": "17942873",
+       "label": "Sullivan et al. N Engl J Med 2007",
+       "title": "Early treatment with prednisolone or acyclovir in Bell's palsy."
+      }
+     ]
+    },
+    {
+     "text": "RAMPART: for prehospital status epilepticus, IM midazolam is at least as safe and effective as IV lorazepam for seizure cessation.",
+     "refs": [
+      {
+       "pmid": "22335736",
+       "label": "Silbergleit et al. N Engl J Med 2012",
+       "title": "Intramuscular versus intravenous therapy for prehospital status epilepticus."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1288,6 +1458,26 @@
        "pmid": "33843831",
        "label": "Kulvatunyou et al. J Trauma Acute Care Surg 2021",
        "title": "The small (14 Fr) percutaneous catheter (P-CAT) versus large (28-32 Fr) open chest tube for traumatic hemothorax: A multicenter randomized clinical trial."
+      }
+     ]
+    },
+    {
+     "text": "PAMPer: prehospital thawed plasma during air medical transport in patients at risk of hemorrhagic shock lowered 30-day mortality.",
+     "refs": [
+      {
+       "pmid": "30044935",
+       "label": "Sperry et al. N Engl J Med 2018",
+       "title": "Prehospital Plasma during Air Medical Transport in Trauma Patients at Risk for Hemorrhagic Shock."
+      }
+     ]
+    },
+    {
+     "text": "COMBAT: prehospital plasma during short urban ground transport did not improve survival; benefit may depend on longer transport times.",
+     "refs": [
+      {
+       "pmid": "30032977",
+       "label": "Moore et al. Lancet 2018",
+       "title": "Plasma-first resuscitation to treat haemorrhagic shock during emergency ground transportation in an urban area: a randomised trial."
       }
      ]
     }
