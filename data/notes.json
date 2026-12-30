@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "version": 3,
+ "version": 4,
  "categories": [
   {
    "id": "general",
@@ -114,6 +114,16 @@
        "pmid": "29030346",
        "label": "Nazerian et al. Circulation 2018",
        "title": "Diagnostic Accuracy of the Aortic Dissection Detection Risk Score Plus D-Dimer for Acute Aortic Syndromes: The ADvISED Prospective Multicenter Study."
+      }
+     ]
+    },
+    {
+     "text": "CODA: for appendicitis, antibiotics were noninferior to appendectomy on a health-status measure, but nearly 3 in 10 had appendectomy by 90 days, with higher risk when an appendicolith was present.",
+     "refs": [
+      {
+       "pmid": "33017106",
+       "label": "CODA Collaborative et al. N Engl J Med 2020",
+       "title": "A Randomized Trial Comparing Antibiotics with Appendectomy for Appendicitis."
       }
      ]
     }
@@ -865,6 +875,26 @@
        "title": "Secondary exposure of medical staff to sarin vapor in the emergency room."
       }
      ]
+    },
+    {
+     "text": "Terrorist bombings (Belfast to Beirut): overtriage correlated linearly with critical mortality (r² = 0.845), showing accurate triage is a key survival determinant; abdominal injury had the highest specific mortality among immediate survivors.",
+     "refs": [
+      {
+       "pmid": "3056287",
+       "label": "Frykberg et al. Ann Surg 1988",
+       "title": "Terrorist bombings. Lessons learned from Belfast to Beirut."
+      }
+     ]
+    },
+    {
+     "text": "A disposition classification for 'reverse triage' identifies inpatients safe for early discharge to create hospital surge capacity during disasters.",
+     "refs": [
+      {
+       "pmid": "17141705",
+       "label": "Kelen et al. Lancet 2006",
+       "title": "Inpatient disposition classification for the creation of hospital surge capacity: a multiphase study."
+      }
+     ]
     }
    ],
    "recent": [
@@ -984,6 +1014,26 @@
        "title": "Hyperbaric oxygen for idiopathic sudden sensorineural hearing loss and tinnitus."
       }
      ]
+    },
+    {
+     "text": "RICH-ART: hyperbaric oxygen relieved symptoms of late radiation cystitis and was safe and well tolerated.",
+     "refs": [
+      {
+       "pmid": "31537473",
+       "label": "Oscarsson et al. Lancet Oncol 2019",
+       "title": "Radiation-induced cystitis treated with hyperbaric oxygen therapy (RICH-ART): a randomised, controlled, phase 2-3 trial."
+      }
+     ]
+    },
+    {
+     "text": "Cochrane 2023: HBOT may improve outcomes of late radiation tissue injury of the head and neck, bladder and rectum (low–moderate certainty) but carries risks such as ear barotrauma and temporary reduction in visual acuity.",
+     "refs": [
+      {
+       "pmid": "37585677",
+       "label": "Lin et al. Cochrane Database Syst Rev 2023",
+       "title": "Hyperbaric oxygen therapy for late radiation tissue injury."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1081,6 +1131,26 @@
        "pmid": "25977310",
        "label": "Harmon et al. Circulation 2015",
        "title": "Incidence, Cause, and Comparative Frequency of Sudden Cardiac Death in National Collegiate Athletic Association Athletes: A Decade in Review."
+      }
+     ]
+    },
+    {
+     "text": "Exercise-associated hyponatremia occurs in up to 2–7% of endurance participants; most cases need only monitoring and fluid restriction, but severe cases with cerebral edema require rapid hypertonic saline.",
+     "refs": [
+      {
+       "pmid": "19523574",
+       "label": "Rosner et al. Semin Nephrol 2009",
+       "title": "Exercise-associated hyponatremia."
+      }
+     ]
+    },
+    {
+     "text": "HOPE score (age, sex, core temperature, potassium, mechanism of cooling, CPR duration) predicted survival after ECLS rewarming for hypothermic cardiac arrest better than serum potassium alone (AUC 0.895 vs 0.774).",
+     "refs": [
+      {
+       "pmid": "29481910",
+       "label": "Pasquier et al. Resuscitation 2018",
+       "title": "Hypothermia outcome prediction after extracorporeal life support for hypothermic cardiac arrest patients: The HOPE score."
       }
      ]
     }
@@ -1190,6 +1260,26 @@
        "pmid": "20363527",
        "label": "Han et al. Ann Emerg Med 2010",
        "title": "Delirium in the emergency department: an independent predictor of death within 6 months."
+      }
+     ]
+    },
+    {
+     "text": "HIP ATTACK: accelerated hip fracture surgery did not lower mortality or a composite of major complications compared with standard care.",
+     "refs": [
+      {
+       "pmid": "32050090",
+       "label": "HIP ATTACK Investigators et al. Lancet 2020",
+       "title": "Accelerated surgery versus standard care in hip fracture (HIP ATTACK): an international, randomised, controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "A multicomponent risk-factor intervention (Hospital Elder Life Program) reduced the number and duration of delirium episodes in hospitalized older patients; primary prevention is the most effective strategy.",
+     "refs": [
+      {
+       "pmid": "10053175",
+       "label": "Inouye et al. N Engl J Med 1999",
+       "title": "A multicomponent intervention to prevent delirium in hospitalized older patients."
       }
      ]
     }
