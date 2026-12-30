@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "version": 9,
+ "version": 10,
  "categories": [
   {
    "id": "general",
@@ -204,6 +204,26 @@
        "pmid": "23935011",
        "label": "Sarode et al. Circulation 2013",
        "title": "Efficacy and safety of a 4-factor prothrombin complex concentrate in patients on vitamin K antagonists presenting with major bleeding: a randomized, plasma-controlled, phase IIIb study."
+      }
+     ]
+    },
+    {
+     "text": "Acute mesenteric ischemia: signs, symptoms and labs are insufficiently diagnostic; only CT angiography is accurate enough to establish the diagnosis without laparotomy.",
+     "refs": [
+      {
+       "pmid": "24238311",
+       "label": "Cudnik et al. Acad Emerg Med 2013",
+       "title": "The diagnosis of acute mesenteric ischemia: A systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "HEART Pathway RCT: reduced 30-day objective cardiac testing, shortened length of stay and increased early discharge, with no MACE at 30 days among those identified for early discharge.",
+     "refs": [
+      {
+       "pmid": "25737484",
+       "label": "Mahler et al. Circ Cardiovasc Qual Outcomes 2015",
+       "title": "The HEART Pathway randomized trial: identifying emergency department patients with acute chest pain for early discharge."
       }
      ]
     }
@@ -450,6 +470,26 @@
        "title": "Noninvasive ventilation in acute cardiogenic pulmonary edema."
       }
      ]
+    },
+    {
+     "text": "ARREST: early ECMO-facilitated resuscitation for OHCA with refractory VF improved survival to discharge versus standard ACLS (phase II, single system).",
+     "refs": [
+      {
+       "pmid": "33197396",
+       "label": "Yannopoulos et al. Lancet 2020",
+       "title": "Advanced reperfusion strategies for patients with out-of-hospital cardiac arrest and refractory ventricular fibrillation (ARREST): a phase 2, single centre, open-label, randomised controlled trial."
+      }
+     ]
+    },
+    {
+     "text": "Prague OHCA: a bundle of intra-arrest transport, ECPR and invasive treatment did not significantly improve 180-day neurologically favorable survival in refractory OHCA (possibly underpowered).",
+     "refs": [
+      {
+       "pmid": "35191923",
+       "label": "Belohlavek et al. JAMA 2022",
+       "title": "Effect of Intra-arrest Transport, Extracorporeal Cardiopulmonary Resuscitation, and Immediate Invasive Assessment and Treatment on Functional Neurologic Outcome in Refractory Out-of-Hospital Cardiac Arrest: A Randomized Clinical Trial."
+      }
+     ]
     }
    ],
    "recent": [
@@ -657,6 +697,26 @@
        "pmid": "19201064",
        "label": "Green et al. Ann Emerg Med 2009",
        "title": "Predictors of airway and respiratory adverse events with ketamine sedation in the emergency department: an individual-patient data meta-analysis of 8,282 children."
+      }
+     ]
+    },
+    {
+     "text": "Pediatric DKA cerebral edema risk factors at presentation: low PaCO2, high BUN, and bicarbonate treatment.",
+     "refs": [
+      {
+       "pmid": "11172153",
+       "label": "Glaser et al. N Engl J Med 2001",
+       "title": "Risk factors for cerebral edema in children with diabetic ketoacidosis. The Pediatric Emergency Medicine Collaborative Research Committee of the American Academy of Pediatrics."
+      }
+     ]
+    },
+    {
+     "text": "Appendicitis meta-analysis: CT is more sensitive than ultrasound in children and adults, but CT radiation must be weighed, especially in children.",
+     "refs": [
+      {
+       "pmid": "16928974",
+       "label": "Doria et al. Radiology 2006",
+       "title": "US or CT for Diagnosis of Appendicitis in Children and Adults? A Meta-Analysis."
       }
      ]
     }
@@ -886,6 +946,26 @@
        "pmid": "20818864",
        "label": "Svensson et al. N Engl J Med 2010",
        "title": "Compression-only CPR or standard CPR in out-of-hospital cardiac arrest."
+      }
+     ]
+    },
+    {
+     "text": "PART: in adult OHCA, initial laryngeal tube insertion was associated with higher 72-hour survival than initial endotracheal intubation.",
+     "refs": [
+      {
+       "pmid": "30167699",
+       "label": "Wang et al. JAMA 2018",
+       "title": "Effect of a Strategy of Initial Laryngeal Tube Insertion vs Endotracheal Intubation on 72-Hour Survival in Adults With Out-of-Hospital Cardiac Arrest: A Randomized Clinical Trial."
+      }
+     ]
+    },
+    {
+     "text": "Higher chest compression fraction independently predicts survival in prehospital VF/VT cardiac arrest.",
+     "refs": [
+      {
+       "pmid": "19752324",
+       "label": "Christenson et al. Circulation 2009",
+       "title": "Chest compression fraction determines survival in patients with out-of-hospital ventricular fibrillation."
       }
      ]
     }
@@ -1127,6 +1207,26 @@
        "title": "High-dose insulin therapy in beta-blocker and calcium channel-blocker poisoning."
       }
      ]
+    },
+    {
+     "text": "IM droperidol and midazolam gave similar durations of violent behavioral disturbance, but midazolam needed more additional sedation and caused more oversedation; droperidol showed no excess QT prolongation.",
+     "refs": [
+      {
+       "pmid": "20868907",
+       "label": "Isbister et al. Ann Emerg Med 2010",
+       "title": "Randomized controlled trial of intramuscular droperidol versus midazolam for violence and acute behavioral disturbance: the DORM study."
+      }
+     ]
+    },
+    {
+     "text": "Severe prehospital agitation: ketamine achieved adequate sedation faster than haloperidol but had more complications and a higher intubation rate.",
+     "refs": [
+      {
+       "pmid": "27102743",
+       "label": "Cole et al. Clin Toxicol (Phila) 2016",
+       "title": "A prospective study of ketamine versus haloperidol for severe prehospital agitation."
+      }
+     ]
     }
    ],
    "recent": [
@@ -1344,6 +1444,26 @@
        "pmid": "29343170",
        "label": "Orso et al. J Intensive Care Med 2020",
        "title": "Accuracy of Ultrasonographic Measurements of Inferior Vena Cava to Determine Fluid Responsiveness: A Systematic Review and Meta-Analysis."
+      }
+     ]
+    },
+    {
+     "text": "POCUS ocular ultrasound is sensitive and specific for retinal detachment.",
+     "refs": [
+      {
+       "pmid": "30636351",
+       "label": "Gottlieb et al. Acad Emerg Med 2019",
+       "title": "Point-of-Care Ocular Ultrasound for the Diagnosis of Retinal Detachment: A Systematic Review and Meta-Analysis."
+      }
+     ]
+    },
+    {
+     "text": "Lung ultrasound performs well for community- and hospital-acquired pneumonia (BLUE protocol sensitivity 0.88; dynamic air bronchograms specificity 0.96) but is limited for VAP.",
+     "refs": [
+      {
+       "pmid": "40810585",
+       "label": "Padrao et al. Crit Care Med 2025",
+       "title": "Lung Ultrasound Findings and Algorithms to Detect Pneumonia: A Systematic Review and Diagnostic Testing Meta-Analysis."
       }
      ]
     }
@@ -1573,6 +1693,26 @@
        "pmid": "33799230",
        "label": "Liu et al. Environ Int 2021",
        "title": "Is there an association between hot weather and poor mental health outcomes? A systematic review and meta-analysis."
+      }
+     ]
+    },
+    {
+     "text": "Earthquake orthopedic injuries mostly involve the lower limbs; spinal cord injury after spine fractures is important, and conservative fracture treatment is encouraged where possible in disaster settings.",
+     "refs": [
+      {
+       "pmid": "28134070",
+       "label": "Bortolin et al. Prehosp Disaster Med 2017",
+       "title": "Earthquake-Related Orthopedic Injuries in Adult Population: A Systematic Review."
+      }
+     ]
+    },
+    {
+     "text": "Extreme heat and cold, droughts, wildfires and floods in Europe are associated with negative physical and mental health impacts.",
+     "refs": [
+      {
+       "pmid": "33530011",
+       "label": "Weilnhammer et al. Int J Hyg Environ Health 2021",
+       "title": "Extreme weather events in europe and their health consequences - A systematic review."
       }
      ]
     }
@@ -1819,6 +1959,26 @@
        "title": "The Effects of Hyperbaric Oxygen Therapy in Patients with Central Retinal Artery Occlusion: A Retrospective Study, Systematic Review, and Meta-analysis."
       }
      ]
+    },
+    {
+     "text": "Seizures during HBO therapy are extremely rare (0.011% of 62,614 sessions; one clear oxygen-toxicity seizure); HBO is considered safe in chronic neurological disorders except uncontrolled epilepsy.",
+     "refs": [
+      {
+       "pmid": "27000010",
+       "label": "Hadanny et al. Undersea Hyperb Med 2016",
+       "title": "Seizures during hyperbaric oxygen therapy: retrospective analysis of 62,614 treatment sessions."
+      }
+     ]
+    },
+    {
+     "text": "Middle ear barotrauma was recorded in 549 events (reported as 9.2%) over 8 years of HBO treatment, mostly minor (Wallace-Teed grade 1), and more common in women over 50 and those with equalization difficulty.",
+     "refs": [
+      {
+       "pmid": "31051054",
+       "label": "Nasole et al. Undersea Hyperb Med 2019",
+       "title": "Middle ear barotrauma during hyperbaric oxygen therapy; a review of occurrences in 5,962 patients."
+      }
+     ]
     }
    ],
    "recent": [
@@ -2036,6 +2196,26 @@
        "pmid": "36176848",
        "label": "Mohamed et al. Cureus 2022",
        "title": "A Systematic Review and Meta-Analysis of the Efficacy of Buddy Taping Versus Reduction and Casting for Non-operative Management of Closed Fifth Metacarpal Neck Fractures."
+      }
+     ]
+    },
+    {
+     "text": "Commotio cordis survival has risen from 10% (1970–1993) to 58% in recent years, linked to resuscitation within 3 minutes.",
+     "refs": [
+      {
+       "pmid": "23107651",
+       "label": "Maron et al. Heart Rhythm 2013",
+       "title": "Increasing survival rate from commotio cordis."
+      }
+     ]
+    },
+    {
+     "text": "Lightning strike patients should be managed with standard trauma guidelines while anticipating lightning-specific sequelae.",
+     "refs": [
+      {
+       "pmid": "36038387",
+       "label": "van Ruler et al. Injury 2022",
+       "title": "A shocking injury: A clinical review of lightning injuries highlighting pitfalls and a treatment protocol."
       }
      ]
     }
@@ -2265,6 +2445,26 @@
        "pmid": "32550726",
        "label": "Sangiorgio et al. Minerva Chir 2020",
        "title": "Acute abdominal pain in older adults: a clinical and diagnostic challenge."
+      }
+     ]
+    },
+    {
+     "text": "Decision analysis: for older adults with atrial fibrillation, risk of falling is not an important factor in choosing anticoagulation; baseline stroke risk matters most.",
+     "refs": [
+      {
+       "pmid": "10218746",
+       "label": "Man-Son-Hing et al. Arch Intern Med 1999",
+       "title": "Choosing antithrombotic therapy for elderly patients with atrial fibrillation who are at risk for falls."
+      }
+     ]
+    },
+    {
+     "text": "Meta-analysis: current evidence does not support antipsychotics for preventing or treating delirium in hospitalized adults.",
+     "refs": [
+      {
+       "pmid": "27004732",
+       "label": "Neufeld et al. J Am Geriatr Soc 2016",
+       "title": "Antipsychotic Medication for Prevention and Treatment of Delirium in Hospitalized Adults: A Systematic Review and Meta-Analysis."
       }
      ]
     }
@@ -2521,6 +2721,26 @@
        "title": "Thrombolysis Guided by Perfusion Imaging up to 9 Hours after Onset of Stroke."
       }
      ]
+    },
+    {
+     "text": "EXTEND-IA TNK: tenecteplase before thrombectomy within 4.5 h gave more reperfusion and better functional outcome than alteplase.",
+     "refs": [
+      {
+       "pmid": "29694815",
+       "label": "Campbell et al. N Engl J Med 2018",
+       "title": "Tenecteplase versus Alteplase before Thrombectomy for Ischemic Stroke."
+      }
+     ]
+    },
+    {
+     "text": "Spinal epidural abscess: diagnostic delay occurred in 75% and was linked to residual weakness; the classic triad was present in only 13%, whereas ≥1 risk factor was present in 98%, and ESR outperformed WBC as a screen.",
+     "refs": [
+      {
+       "pmid": "15028325",
+       "label": "Davis et al. J Emerg Med 2004",
+       "title": "The clinical presentation and impact of diagnostic delays on emergency department patients with spinal epidural abscess."
+      }
+     ]
     }
    ],
    "recent": [
@@ -2753,6 +2973,26 @@
        "pmid": "23560283",
        "label": "Holcomb et al. JAMA Surg 2013",
        "title": "The prospective, observational, multicenter, major trauma transfusion (PROMMTT) study: comparative effectiveness of a time-varying treatment with competing risks."
+      }
+     ]
+    },
+    {
+     "text": "Selective nonoperative management of abdominal gunshot wounds was safe at a Level I center with in-house trauma surgeons and reduced unnecessary laparotomy.",
+     "refs": [
+      {
+       "pmid": "11524592",
+       "label": "Velmahos et al. Ann Surg 2001",
+       "title": "Selective nonoperative management in 1,856 patients with abdominal gunshot wounds: should routine laparotomy still be the standard of care?"
+      }
+     ]
+    },
+    {
+     "text": "Severe TBI: hypotension (in 34.6%) was associated with a 150% increase in mortality, and hypoxia also independently worsened outcome — avoid secondary brain injury.",
+     "refs": [
+      {
+       "pmid": "8459458",
+       "label": "Chesnut et al. J Trauma 1993",
+       "title": "The role of secondary brain injury in determining outcome from severe head injury."
       }
      ]
     }
